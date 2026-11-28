@@ -172,22 +172,18 @@ for base_repo_url in cfg["repos"]:
                                 uid = "vegamovies_raghav"
                                 p["name"] = "VegaMovies (Raghav)"
                                 p["internalName"] = "VegaMovies"
-                        elif p.get("name", "").strip().lower() == "vegamovies":
-                            elif p.get("name", "").strip().lower() == "vegamovies":
-                                uid = "vegamovies_desi"
-                            else:
-                                continue
-                        p = dict(p)
-                        _nlow = p.get("name", "").strip().lower()
-                        _purl = plist_url.lower()
-                        if "faisal0786/desi" in _purl and _nlow == "vegamovies":
+                        elif "Faisal0786/Desi" in plist_url and p.get("name", "").strip().lower() == "vegamovies":
                             uid = "vegamovies_desi"
+                            p = dict(p)
                             p["name"] = "VegaMovies (Desi)"
                             p["internalName"] = "VegaMoviesDesi"
-                        elif "faisal0786/desi" in _purl and _nlow == "moviebox":
+                        elif "Faisal0786/Desi" in plist_url and p.get("name", "").strip().lower() == "moviebox":
                             uid = "moviebox_desi"
+                            p = dict(p)
                             p["name"] = "MovieBox (Desi)"
                             p["internalName"] = "MovieBoxDesi"
+                        else:
+                            continue
                         elif "nivincnc" in _purl and _nlow == "movieboxproviderin":
                             uid = "moviebox_cnc"
                             p["name"] = "MovieBox (CNC India)"
