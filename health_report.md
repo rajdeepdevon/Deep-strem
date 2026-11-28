@@ -1,8 +1,16 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-11-28 16:07 UTC
+- **Last Sync:** 2026-11-28 16:46 UTC
 - **Active Clean Mirrored Plugins:** 32
+- **Smali Shield Revision:** v2
 
 ## Active Extensions
+- `VegaMovies (Raghav)` (v11)
+- `VegaMovies (Desi)` (v21)
+- `MovieBox (CNC India)` (v57)
+- `MovieBox (Desi)` (v14)
+- `CNC Verse` (v116)
+- `SKTechProvider` (v65)
+- `StreamHubOne` (v91)
 - `CineStream` (v487)
 - `NetMirror` (v10)
 - `IndStream` (v127)
@@ -11,13 +19,10 @@
 - `Streamed` (v30)
 - `TVGarden` (v12)
 - `LiveSports` (v10)
-- `VegaMovies (Raghav)` (v11)
-- `VegaMovies (Desi)` (v21)
 - `MoviesDrive` (v33)
 - `Bollyflix` (v33)
 - `Moviesmod` (v33)
 - `Multimovies` (v51)
-- `StreamHubOne` (v91)
 - `WatchWrestling` (v19)
 - `Wcoflix` (v10)
 - `EclipsiaAnime` (v12)
@@ -31,13 +36,9 @@
 - `KmMovies` (v4)
 - `ReelFren` (v5)
 - `OnShort` (v4)
-- `CNC Verse` (v116)
-- `MovieBox (CNC India)` (v57)
-- `MovieBox (Desi)` (v14)
-- `SKTechProvider` (v65)
 
 ## Blocked Popups / Unsafe Updates
-- **AllOtt (v11)**: Blocked Dialog+Funding: buymeacoffee
+- **AllOtt (v11)**: Blocked keyword: t.me/
 - **AniKoto (v12)**: Blocked keyword: keep it alive
 - **AniKotoAnime (v22)**: Blocked keyword: donationmanager
 - **AniSuge (v11)**: Blocked keyword: donationmanager
@@ -47,12 +48,15 @@
 - **CNC Verse Mobile (v14)**: Blocked keyword: keep it alive
 - **CricifyProvider (v78)**: Blocked keyword: keep it alive
 - **DaddyLiveProvider (v8)**: Blocked keyword: keep it alive
-- **JioTV (v52)**: Blocked Dialog+Funding: buymeacoffee
+- **JioTV (v52)**: Blocked keyword: t.me/
 - **JioTVPlusProvider (v2)**: Blocked keyword: keep it alive
 - **LivXowProvider (v27)**: Blocked keyword: keep it alive
-- **MovieBox (v96)**: Blocked Dialog+Funding: buymeacoffee
+- **MovieBox (v96)**: Blocked keyword: t.me/
 - **MovieBoxProvider (v55)**: Blocked keyword: keep it alive
+- **OttSource (v9)**: Blocked keyword: join desi repo
 - **PlayZTVProvider (v49)**: Blocked keyword: keep it alive
 - **SonyLIVProvider (v2)**: Blocked keyword: keep it alive
 - **SportzxProvider (v33)**: Blocked keyword: keep it alive
+- **The Movie Flix (v29)**: Blocked keyword: join desi repo
 - **VegaMoviesProvider (v2)**: Blocked keyword: keep it alive
+- **WatchDrama (v1)**: Blocked keyword: join desi repo

@@ -1,12 +1,12 @@
 {
   "repos": [
-    "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/repo.json",
+    "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/plugins.json",
     "https://raw.githubusercontent.com/dipender98/Indflix/builds/repo.json",
     "https://cs.eclipsia.dpdns.org/repo.json",
-    "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/repo.json",
+    "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/plugins.json",
     "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/repo.json",
     "https://raw.githubusercontent.com/Faisal0786/Desi/builds/plugins.json",
-    "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/repo.json",
+    "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/plugins.json",
     "https://raw.githubusercontent.com/rajdeepdevon/Forked/builds/repo.json"
   ],
   "match_keywords": [
