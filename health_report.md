@@ -1,6 +1,6 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-11-28 12:01 UTC
-- **Active Clean Mirrored Plugins:** 31
+- **Last Sync:** 2026-11-28 12:13 UTC
+- **Active Clean Mirrored Plugins:** 25
 
 ## Active Extensions
 - `CineStream` (v487)
@@ -11,15 +11,11 @@
 - `Streamed` (v30)
 - `TVGarden` (v12)
 - `LiveSports` (v10)
-- `VegaMovies (Desi)` (v21)
 - `MoviesDrive` (v33)
-- `The Movie Flix` (v29)
 - `Bollyflix` (v33)
 - `Moviesmod` (v33)
 - `Multimovies` (v51)
-- `StreamHubOne` (v91)
 - `WatchWrestling` (v19)
-- `MovieBox` (v14)
 - `Wcoflix` (v10)
 - `EclipsiaAnime` (v12)
 - `Subsplease` (v4)
@@ -28,12 +24,10 @@
 - `Anizone` (v4)
 - `DocumentaryArea` (v2)
 - `Eclipsia` (v16)
-- `OttSource` (v9)
 - `MoviesHunt` (v4)
 - `KmMovies` (v4)
 - `ReelFren` (v5)
 - `OnShort` (v4)
-- `WatchDrama` (v1)
 
 ## Blocked Popups / Unsafe Updates
 - **AllOtt (v11)**: Blocked Dialog+Funding: buymeacoffee

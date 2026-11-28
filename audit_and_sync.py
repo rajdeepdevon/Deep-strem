@@ -151,7 +151,7 @@ for base_repo_url in cfg["repos"]:
                         if uid == "vegamovies":
                             if "Faisal0786/Desi" in plist_url:
                                 uid = "vegamovies_desi"
-                                p["name"] = "VegaMovies (Desi)"
+                                p["name"] = "VegaMovies"
                                 p["internalName"] = "VegaMoviesDesi"
                             elif "rajdeepdevon/Forked" in plist_url:
                                 uid = "vegamovies_raghav"
@@ -272,6 +272,22 @@ for _p in _dedup_map.values():
     if len(_raw_bytes) < 2048:
         print(f"[SHIELD DROP - CORRUPT/HTML] {_p.get('name')} ({len(_raw_bytes)} B)")
         continue
+
+    # Layer 1.5: Strict Telegram / Discord / Community Promo Dialog Blocker
+    try:
+        with _zf.ZipFile(_fpath, "r") as _zp:
+            _dex_raw = _zp.read("classes.dex") if "classes.dex" in _zp.namelist() else b""
+        _dex_txt = b"\n".join(_re.findall(b"[ -~]{5,}", _dex_raw)).decode("latin1", errors="ignore")
+        _promo_m = _re.search(
+            r"(join desi repo|need help with a plugin|join telegram|join discord|t\.me/|telegram\.me/|discord\.gg/|discord\.com/invite)",
+            _dex_txt,
+            flags=_re.I
+        )
+        if _promo_m:
+            print(f"[BLOCKED PROMO POPUP] {_p.get('name')} -> Matched: {_promo_m.group(0)}")
+            continue
+    except Exception:
+        pass
 
     # Layer 2: ZIP integrity, duplicate entry check & Android 15 DEX magic bytes
     try:
