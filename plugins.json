@@ -1,0 +1,706 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/4khdhub.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "4khdHub",
+    "internalName": "4khdHub",
+    "authors": [
+      "Faisal"
+    ],
+    "description": "4khdHub: Download & Stream Latest Bollywood, Hollywood, South Hindi, Hindi Dubbed Movies & Web Series in 4K —",
+    "fileSize": 70937,
+    "repositoryUrl": "https://github.com/Faisal0786/Desi",
+    "language": "hi",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/4khdhub.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-3169be247dfdb280c0398c2ca41fe0c2fc25752a9c2fbec5eb39010f181ee1ed"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/animedubhindi.cs3",
+    "status": 1,
+    "version": 5,
+    "name": "AnimeDubHindi",
+    "internalName": "AnimeDubHindi",
+    "authors": [
+      "Faisal"
+    ],
+    "description": "Hindi Dubbed Anime & Donghua Provider",
+    "fileSize": 40166,
+    "repositoryUrl": "https://github.com/Faisal0786/Desi",
+    "language": "hi",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://www.animedubhindi.link/favicon.ico",
+    "apiVersion": 1,
+    "fileHash": "sha256-7c94cd6ad74a7b65d87e3a9dc6e5d0b4c9fb50cfb83212daf3f6d82db8ab1368"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/anizone.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "Anizone",
+    "internalName": "Anizone",
+    "authors": [
+      "Faisal"
+    ],
+    "description": "Anizone- Multi Language Anime Provider",
+    "fileSize": 34822,
+    "repositoryUrl": "https://github.com/Faisal0786/Desi",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://anizone.to&size=256",
+    "apiVersion": 1,
+    "fileHash": "sha256-8003607355d570426749d919c7f8546b272c7c257e453960f76fdc94f46045f1"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/bollyflix.cs3",
+    "status": 1,
+    "version": 33,
+    "name": "Bollyflix",
+    "internalName": "Bollyflix",
+    "authors": [
+      "megix"
+    ],
+    "description": "Movies and Series upto 4K",
+    "fileSize": 38129,
+    "repositoryUrl": "https://github.com/SaurabhKaperwan/CSX",
+    "language": "hi",
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "AsianDrama",
+      "Anime"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/refs/heads/master/Bollyflix/icon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-507b486b195b98903b0cec0fca811c27fdff6cf200f6f94a662c64dd8abe0e59"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/cinestream.cs3",
+    "status": 1,
+    "version": 487,
+    "name": "CineStream",
+    "internalName": "CineStream",
+    "authors": [
+      "megix"
+    ],
+    "description": "One stop solution for Movies, Series, Anime, AsianDrama and Torrents",
+    "fileSize": 695013,
+    "repositoryUrl": "https://github.com/SaurabhKaperwan/CSX",
+    "language": "en",
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "AsianDrama",
+      "Anime",
+      "Torrent"
+    ],
+    "iconUrl": "https://github.com/SaurabhKaperwan/CSX/raw/refs/heads/master/CineStream/icon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-30dc643628702d6b2fe139339e59996783c95a0c1d41efe0a31872ae4d10908b"
+  },
+  {
+    "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/CNC%20Verse/icon.png",
+    "fileHash": "sha256-e4c76eff428c1c78459a931f92da4563963a81b4c5d70ecfa3e73700e00bb295",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+    "fileSize": 94463,
+    "status": 1,
+    "language": "ta",
+    "authors": [
+      "NivinCNC"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 117,
+    "internalName": "CNC Verse",
+    "description": "Netflix, PrimeVideo, Disney+ Hotstar Contents in Multiple Languages",
+    "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/cnc_verse.cs3",
+    "name": "CNC Verse"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/documentaryarea.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "DocumentaryArea",
+    "internalName": "DocumentaryArea",
+    "authors": [
+      "ByAyzen"
+    ],
+    "description": "Watch the best online documentary films.Stunning collection of awesome, eyeopening, interesting, just released, full documentaries.",
+    "fileSize": 15657,
+    "repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+    "language": "en",
+    "tvTypes": [
+      "Documentary"
+    ],
+    "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://documentaryarea.com&size=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-b34a115d23604a0edeca8bf8ffd2c08b81700c2ffe93700686e09ba3687b3b8a"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/eclipsia.cs3",
+    "status": 1,
+    "version": 25,
+    "name": "Eclipsia",
+    "internalName": "Eclipsia",
+    "authors": [
+      "Eclipsia"
+    ],
+    "description": "Curated collection of Providers",
+    "fileSize": 1136887,
+    "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://cs.eclipsia.dpdns.org/img/47cdacc9a3f2f869.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-d506a33a96c68db8f3f6c6e768c1676df4185e0282917338af411474575b9f10"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/eclipsiaanime.cs3",
+    "status": 1,
+    "version": 16,
+    "name": "EclipsiaAnime",
+    "internalName": "EclipsiaAnime",
+    "authors": [
+      "Eclipsia"
+    ],
+    "description": "AniList & Kitsu Catalog with Anime Providers",
+    "fileSize": 1062530,
+    "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://cs.eclipsia.dpdns.org/img/47cdacc9a3f2f869.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-4c0ba86c75b12ac96f22d9d584b98f0bb7979ae587e481149fec9290829015d4"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/hdhub4u.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "Hdhub4u",
+    "internalName": "Hdhub4u",
+    "authors": [
+      "Faisal"
+    ],
+    "description": "HDHub4u: Download & Stream Latest Bollywood, Hollywood, South Hindi, Hindi Dubbed Movies & Web Series in 480p, 720p, 1080p & 4K — with direct HubCloud, HubDrive & PlayDrive links.",
+    "fileSize": 63430,
+    "repositoryUrl": "https://github.com/Faisal0786/Desi",
+    "language": "hi",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/hdhub4u.png?utm_source=chatgpt.com⁠",
+    "apiVersion": 1,
+    "fileHash": "sha256-ef73fc7b753514830528b342503fe8d4a025e1edcec85520dd45d0dcc92abffc"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/HiAnime.cs3",
+    "status": 1,
+    "version": 5,
+    "name": "HiAnime",
+    "internalName": "HiAnime",
+    "authors": [
+      "Phisher98"
+    ],
+    "fileSize": 213781,
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "OVA"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=hianime.at&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-bddcafc61df3fe088a506bb8a21316112e75d4a16335c075a2fcd9cd91e82130"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/indstream.cs3",
+    "status": 1,
+    "version": 143,
+    "name": "IndStream",
+    "internalName": "IndStream",
+    "authors": [
+      "Indflix"
+    ],
+    "description": "Federated embed-server resolver keyed by TMDB/IMDB id. Races dozens of independent HLS/DASH servers, picks the fastest CDN per title, and exposes multi-language audio + per-quality links.",
+    "fileSize": 525024,
+    "repositoryUrl": "https://github.com/dipender98/Indflix",
+    "language": "hi",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/dipender98/Indflix/main/IndStream/icon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-462969046854b9a397e6f9b882e020a56a0fa3679cd5ae6486598d5a9d595013"
+  },
+  {
+    "version": 52,
+    "internalName": "JioTV",
+    "name": "JioTV",
+    "pluginClassName": "com.allforu.JioTvPlugin",
+    "status": 1,
+    "apiVersion": 1,
+    "language": "hi",
+    "authors": [
+      "AllForU"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+    "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/jiotv.cs3",
+    "description": "JioTV - Live JioTV channels + Live Sports (live events, sports channels & highlights)",
+    "fileHash": "sha256-b04a5c55623c68b1722777f3192c291c11022ee2473daefe3ec08ae511d33d03",
+    "fileSize": 108312,
+    "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/jiotv.png"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/master/Logos/JioTVPlusProvider/logo.png",
+    "fileHash": "sha256-c7db74e58708c87772f74a9dc63fc11be14ae496b25e2afac4f0873513400639",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+    "fileSize": 59961,
+    "status": 1,
+    "language": "ta",
+    "authors": [
+      "NivinCNC"
+    ],
+    "tvTypes": [
+      "Live"
+    ],
+    "version": 2,
+    "internalName": "JioTVPlusProvider",
+    "description": "Jio TV+ premium live channels (Sun bouquet, sports & more)",
+    "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/jiotvplusprovider.cs3",
+    "name": "JioTVPlusProvider"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/kmmovies.cs3",
+    "status": 1,
+    "version": 5,
+    "name": "KmMovies",
+    "internalName": "KmMovies",
+    "authors": [
+      "Faisal"
+    ],
+    "description": "KMMovies: Download & Stream Free Latest Hindi, English & Dubbed Movies in 480p, 720p, 1080p & 4K – Formerly Khatrimaza.",
+    "fileSize": 68701,
+    "repositoryUrl": "https://github.com/Faisal0786/Desi",
+    "language": "hi",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/kmmovies.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-9fe01cae105399d9652722ca89bba47a28277c4a1b69f34ca41d5533cee73432"
+  },
+  {
+    "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/MovieBoxProviderIN/icon.png",
+    "fileHash": "sha256-00a5fe29795757e69ef972891f57991e7ac8769ab232423c2f9b97ca75327c8b",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+    "fileSize": 93596,
+    "status": 1,
+    "language": "ta",
+    "authors": [
+      "NivinCNC"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 58,
+    "internalName": "MovieBoxProviderIN",
+    "description": "Multi Language Movies and Series Provider (Local homepage based on region)",
+    "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/moviebox_cnc.cs3",
+    "name": "MovieBox (CNC India)"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/moviebox_desi.cs3",
+    "status": 1,
+    "version": 14,
+    "name": "MovieBox (Desi)",
+    "internalName": "MovieBoxDesi",
+    "authors": [
+      "Faisal"
+    ],
+    "description": "MovieBox Native - Pure API Provider with Crypto Bypass",
+    "fileSize": 92388,
+    "repositoryUrl": "https://github.com/Faisal0786/Desi",
+    "language": "hi",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/IMG-20260920-WA0000.jpg",
+    "apiVersion": 1,
+    "fileHash": "sha256-1b987d2b13d8fb66628e84d79d11d1ad49c05b0797faffee8b7a937fb73e2514"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/MovieBoxPhisher.cs3",
+    "status": 1,
+    "version": 49,
+    "name": "MovieBox (Phisher)",
+    "internalName": "MovieBoxPhisher",
+    "authors": [
+      "NivinCNC,Phisher98"
+    ],
+    "description": "Multi Language Movies and Series Provider",
+    "fileSize": 372917,
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "language": "hi",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/moviebox.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-949fdb495a1633b2034277ff086887cc2e6faf595961eb93016567fa5a27beb5"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/moviesdrive.cs3",
+    "status": 1,
+    "version": 33,
+    "name": "MoviesDrive",
+    "internalName": "MoviesDrive",
+    "authors": [
+      "megix"
+    ],
+    "description": "High Quality Movies and TV Shows",
+    "fileSize": 47290,
+    "repositoryUrl": "https://github.com/SaurabhKaperwan/CSX",
+    "language": "hi",
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "AsianDrama",
+      "Anime"
+    ],
+    "iconUrl": "https://github.com/SaurabhKaperwan/CSX/raw/refs/heads/master/MoviesDrive/icon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-52758210caa1cf0a6dc929d0f73fec5919e0ab66e5eddf6386ed30f7c771980a"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/movieshunt.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "MoviesHunt",
+    "internalName": "MoviesHunt",
+    "authors": [
+      "Faisal"
+    ],
+    "description": "Movieshunt Provider for Hindi Dubbed, Bollywood, Hollywood Movies & Web Series.",
+    "fileSize": 44906,
+    "repositoryUrl": "https://github.com/Faisal0786/Desi",
+    "language": "hi",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://movieshunt.living/wp-content/uploads/2024/11/favicon-icon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-47b27fd4e9d22ca23c298172c32fa57ebcc6d38a343f4c55e0f36eed254db794"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/moviesmod.cs3",
+    "status": 1,
+    "version": 33,
+    "name": "Moviesmod",
+    "internalName": "Moviesmod",
+    "authors": [
+      "megix"
+    ],
+    "description": "Includes Topmovies",
+    "fileSize": 44518,
+    "repositoryUrl": "https://github.com/SaurabhKaperwan/CSX",
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "AsianDrama",
+      "Anime"
+    ],
+    "iconUrl": "https://github.com/SaurabhKaperwan/CSX/raw/refs/heads/master/Moviesmod/icon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-9433fd970480a53f52f3ec4b49d3213c7bda5a26b109dc80ef82cd2ec13a37a7"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/multimovies.cs3",
+    "status": 1,
+    "version": 52,
+    "name": "Multimovies",
+    "internalName": "Multimovies",
+    "authors": [
+      "Indflix"
+    ],
+    "description": "Fast and Multi-Language Provider",
+    "fileSize": 136152,
+    "repositoryUrl": "https://github.com/dipender98/Indflix",
+    "language": "hi",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "AnimeMovie",
+      "Cartoon"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/dipender98/Indflix/main/Multimovies/icon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-17bdbf60fc64f0dce7bc7816f6ce7326533af01368d6b07f05b750b8114e4144"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/netmirror.cs3",
+    "status": 1,
+    "version": 12,
+    "name": "NetMirror",
+    "internalName": "NetMirror",
+    "authors": [
+      "Eclipsia"
+    ],
+    "description": "Netflix, Prime Video, Disney+ & more",
+    "fileSize": 791767,
+    "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://cs.eclipsia.dpdns.org/img/66620f82ee5045fb.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-45e3ff12fff3265dc99fd96690079ce2e69c7500c67e718bcfe32d5a24606e75"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/onshort.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "OnShort",
+    "internalName": "OnShort",
+    "authors": [
+      "kraptor"
+    ],
+    "description": "Discover dubbed and subtitled short dramas from multiple platforms and open every available episode on ONShort.",
+    "fileSize": 18101,
+    "repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+    "language": "en",
+    "tvTypes": [
+      "AsianDrama"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=https://onshort.net",
+    "apiVersion": 1,
+    "fileHash": "sha256-ce7f50c2caf1eff1cf39b13589e68a434bda258fc252aa8a6fd36be340124c7f"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/streamhubone.cs3",
+    "status": 1,
+    "version": 98,
+    "name": "StreamHubOne",
+    "internalName": "StreamHubOne",
+    "authors": [
+      "Faisal"
+    ],
+    "description": "StreamHub -  Multilingual provider Non-Stop Solution For Streaming Movies/Tv series & Anime ",
+    "fileSize": 1672551,
+    "repositoryUrl": "https://github.com/Faisal0786/Desi",
+    "language": "hi",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "AnimeMovie",
+      "AsianDrama"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/images%20(1).jpeg",
+    "apiVersion": 1,
+    "fileHash": "sha256-146272666dc3f762e8d405196d55e12aed92a17eafbc070dd74658441227bc65"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/StreamPlay.cs3",
+    "status": 1,
+    "version": 746,
+    "name": "StreamPlay",
+    "internalName": "StreamPlay",
+    "authors": [
+      "Phisher98",
+      "Hexated"
+    ],
+    "description": "#1 best extension based on MultiAPI",
+    "fileSize": 2468903,
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "language": "en",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Anime",
+      "Movie",
+      "Cartoon",
+      "AnimeMovie"
+    ],
+    "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
+    "apiVersion": 1,
+    "fileHash": "sha256-059a7e10c538202ebc70643d683553c9e788b22c042d95484db6fd531b221c89"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/SuperStream.cs3",
+    "status": 1,
+    "version": 59,
+    "name": "SuperStream",
+    "internalName": "SuperStream",
+    "authors": [
+      "Phisher98"
+    ],
+    "description": "SuperStream (Retrieve the cookie using Login with Google to properly utilize SuperStream.",
+    "fileSize": 360681,
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "language": "en",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Anime",
+      "Movie",
+      "Cartoon",
+      "AnimeMovie"
+    ],
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.showbox.media/&size=256",
+    "apiVersion": 1,
+    "fileHash": "sha256-3ee96880d3e438cef9949f788b08e6a9e7ca8d76116ecf963fc0a81eded77c44"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/UHDmoviesProvider.cs3",
+    "status": 1,
+    "version": 52,
+    "name": "UHDmoviesProvider",
+    "internalName": "UHDmoviesProvider",
+    "authors": [
+      "Phisher98"
+    ],
+    "description": "Indian Multi-language 4K Provider",
+    "fileSize": 221212,
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LikDev-256/likdev256-tamil-providers/master/UHDmoviesProvider/icon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-75db33e01bbd061ebf6231e0d142939daf8b1934298a6c2a8aceed0e812af553"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/vegamovies_desi.cs3",
+    "status": 1,
+    "version": 21,
+    "name": "VegaMovies (Desi)",
+    "internalName": "VegaMoviesDesi",
+    "authors": [
+      "Faisal"
+    ],
+    "description": "VegaMovies Provider for Dual Audio, Bollywood and Hollywood Movies and TV Shows",
+    "fileSize": 85014,
+    "repositoryUrl": "https://github.com/Faisal0786/Desi",
+    "language": "hi",
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "Anime"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/images%20(2).jpeg",
+    "apiVersion": 1,
+    "fileHash": "sha256-bd719f2321e032a7b9ce0b9a36a370b103aa37198ea998140393f99dd1310087"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/VegaMoviesPhisher.cs3",
+    "status": 1,
+    "version": 88,
+    "name": "VegaMovies (Phisher)",
+    "internalName": "VegaMoviesPhisher",
+    "authors": [
+      "megix",
+      "Phisher98"
+    ],
+    "description": "Includes Rogmovies, GokuHD",
+    "fileSize": 225761,
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "language": "hi",
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "AsianDrama",
+      "Anime"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/VegaMovies.jpg",
+    "apiVersion": 1,
+    "fileHash": "sha256-1d163740b03db210a5cce3357b4ef8143c405437f26ae835af3c6e9e8589e2a8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/vegamovies_raghav.cs3",
+    "status": 1,
+    "version": 11,
+    "name": "VegaMovies (Raghav)",
+    "internalName": "VegaMovies",
+    "authors": [
+      "KSHITIJ8473"
+    ],
+    "description": "Movies and series from Vegamovies and Rogmovies in one place",
+    "fileSize": 92796,
+    "repositoryUrl": "https://github.com/rajdeepdevon/Forked",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://play-lh.googleusercontent.com/rU_X9wYHWc1V4OeSodaIhDRJF3cf7VNtc9zRcpP9Y2vHgAOttPcDqnbChe_Nx7M7KDt1oJ4hva6WXGjnPurQcuc",
+    "apiVersion": 1,
+    "fileHash": "sha256-c37483fd8a8750211f44a5d5a34d01916e3d0e72af07474ca4d24d8af347358c"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/WatchDrama.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "WatchDrama",
+    "internalName": "WatchDrama",
+    "authors": [
+      "Faisal"
+    ],
+    "description": "WatchDrama — Free Short Drama Streaming",
+    "fileSize": 34467,
+    "repositoryUrl": "https://github.com/Faisal0786/Desi",
+    "language": "en",
+    "tvTypes": [
+      "TvSeries",
+      "Anime",
+      "Movie"
+    ],
+    "iconUrl": "https://watchdrama.app/icon.png?utm_source=chatgpt.com",
+    "apiVersion": 1,
+    "fileHash": "sha256-0c7a74df43bff0be123ce1781bde9c6f478630c2c4a16fbbb2247acdf0494f69"
+  }
+]
