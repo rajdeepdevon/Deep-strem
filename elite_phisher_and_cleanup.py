@@ -112,17 +112,17 @@ def download_verified_jar(dest: str, urls: list) -> str:
 def ensure_jars():
     jdir = "/tmp/elite_smali_252"
     baksmali = download_verified_jar(
-        os.path.join(jdir, "baksmali-2.5.2.jar"),
+        os.path.join(jdir, "baksmali-2.5.2-all.jar"),
         [
-            "https://repo1.maven.org/maven2/org/smali/baksmali/2.5.2/baksmali-2.5.2.jar",
-            "https://maven-central.storage-download.googleapis.com/maven2/org/smali/baksmali/2.5.2/baksmali-2.5.2.jar",
+            "https://repo1.maven.org/maven2/org/smali/baksmali/2.5.2/baksmali-2.5.2-all.jar",
+            "https://maven-central.storage-download.googleapis.com/maven2/org/smali/baksmali/2.5.2/baksmali-2.5.2-all.jar",
         ],
     )
     smali = download_verified_jar(
-        os.path.join(jdir, "smali-2.5.2.jar"),
+        os.path.join(jdir, "smali-2.5.2-all.jar"),
         [
-            "https://repo1.maven.org/maven2/org/smali/smali/2.5.2/smali-2.5.2.jar",
-            "https://maven-central.storage-download.googleapis.com/maven2/org/smali/smali/2.5.2/smali-2.5.2.jar",
+            "https://repo1.maven.org/maven2/org/smali/smali/2.5.2/smali-2.5.2-all.jar",
+            "https://maven-central.storage-download.googleapis.com/maven2/org/smali/smali/2.5.2/smali-2.5.2-all.jar",
         ],
     )
     return baksmali, smali
