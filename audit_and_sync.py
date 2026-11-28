@@ -289,7 +289,7 @@ for _p in _dedup_map.values():
                 continue
             _mf = _json.loads(_z.read("manifest.json").decode("utf-8"))
             _cls = (_mf.get("pluginClassName") or "").strip()
-            if not _cls or "." not in _cls:
+            if not _cls or any(_ch.isspace() for _ch in _cls):
                 print(f"[SHIELD DROP - BAD CLASS] {_p.get('name')} -> {_cls}")
                 continue
             if _mf.get("requiresResources") is True:
