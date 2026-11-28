@@ -286,7 +286,7 @@ for _p in _dedup_map.values():
             _dex_txt,
             flags=_re.I
         )
-        if _promo_m and _key != "vegamoviesraghav":
+        if _promo_m and _fname != "vegamovies_raghav.cs3":
             print(f"[BLOCKED PROMO POPUP] {_p.get('name')} -> Matched: {_promo_m.group(0)}")
             continue
     except Exception:
