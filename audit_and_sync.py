@@ -162,6 +162,12 @@ for base_repo_url in cfg["repos"]:
                                 uid = "moviebox_cnc"
                                 p["name"] = "MovieBox (CNC India)"
                                 p["internalName"] = "MovieBoxProviderIN"
+                            elif "NivinCNC" in plist_url and name_low == "cnc verse":
+                                uid = "cnc_verse"
+                            elif "NivinCNC" in plist_url and name_low == "sktechprovider":
+                                uid = "sktechprovider"
+                            elif "Faisal0786/Desi" in plist_url and name_low == "streamhubone":
+                                uid = "streamhubone"
                             elif "rajdeepdevon/Forked" in plist_url:
                                 uid = "vegamovies_raghav"
                                 p["name"] = "VegaMovies (Raghav)"
@@ -210,7 +216,7 @@ for uid, ver_list in sorted(candidates.items()):
             cs3_bytes = fetch_bytes(cs3_url, timeout=35)
             if uid == "vegamovies_raghav":
                 is_clean, reason = True, "Trusted personal Forked build"
-            elif uid in ("vegamovies_desi", "moviebox_desi", "moviebox_cnc", "cnc verse", "sktechprovider", "streamhubone"):
+            elif uid in ("vegamovies_desi", "moviebox_desi", "moviebox_cnc", "cnc_verse", "cnc verse", "sktechprovider", "streamhubone"):
                 cs3_bytes = neutralize_desi_cs3(cs3_bytes, p["internalName"])
                 is_clean, reason = True, "Smali popup-neutralized GOAT build"
             else:
