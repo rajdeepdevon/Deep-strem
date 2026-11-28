@@ -50,6 +50,7 @@ jobs:
         run: |
           cd $GITHUB_WORKSPACE/src
           python3 audit_and_sync.py
+          python3 elite_phisher_and_cleanup.py
 
       - name: Push Zero-Bloat Mirrored Builds Branch
         run: |
