@@ -228,6 +228,24 @@ for fname in os.listdir(BUILDS_DIR):
     if fname.endswith(".cs3") and fname not in active_files:
         os.remove(os.path.join(BUILDS_DIR, fname))
 
+GOAT_ORDER = [
+    "cinestream", "netmirror", "indstream", "4khdhub", "hdhub4u",
+    "streamed", "tvgarden", "livesports", "vegamoviesdesi", "moviesdrive",
+    "themovieflix", "bollyflix", "moviesmod", "multimovies", "streamhubone",
+    "watchwrestling", "moviebox", "wcoflix", "eclipsiaanime", "subsplease",
+    "animedubhindi", "tamiltoon", "anizone", "documentaryarea", "eclipsia",
+    "ottsource", "movieshunt", "kmmovies", "reelfren", "onshort", "watchdrama"
+]
+def _goat_rank(item):
+    k1 = re.sub(r"[^a-z0-9]", "", (item.get("internalName") or "").lower())
+    k2 = re.sub(r"[^a-z0-9]", "", (item.get("name") or "").lower())
+    for k in (k1, k2):
+        if k in GOAT_ORDER:
+            return (GOAT_ORDER.index(k), k2)
+    return (999, k2)
+
+final_plugins.sort(key=_goat_rank)
+
 with open(os.path.join(BUILDS_DIR, "plugins.json"), "w", encoding="utf-8") as f:
     json.dump(final_plugins, f, indent=2, ensure_ascii=False)
 
