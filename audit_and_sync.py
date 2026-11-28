@@ -173,7 +173,8 @@ for base_repo_url in cfg["repos"]:
                                 p["name"] = "VegaMovies (Raghav)"
                                 p["internalName"] = "VegaMovies"
                         elif p.get("name", "").strip().lower() == "vegamovies":
-                            uid = "vegamovies_desi"
+                            elif p.get("name", "").strip().lower() == "vegamovies":
+                                uid = "vegamovies_desi"
                             else:
                                 continue
                         p = dict(p)
