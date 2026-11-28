@@ -1,6 +1,6 @@
 # Deep Stream Auto-Audit Report
 - **Last Sync:** 2026-11-28 15:53 UTC
-- **Active Clean Mirrored Plugins:** 27
+- **Active Clean Mirrored Plugins:** 28
 
 ## Active Extensions
 - `CineStream` (v487)
@@ -30,6 +30,7 @@
 - `KmMovies` (v4)
 - `ReelFren` (v5)
 - `OnShort` (v4)
+- `SKTechProvider` (v65)
 
 ## Blocked Popups / Unsafe Updates
 - **AllOtt (v11)**: Blocked Dialog+Funding: buymeacoffee
@@ -50,7 +51,6 @@
 - **MovieBoxProvider (v55)**: Blocked keyword: keep it alive
 - **MovieBoxProviderIN (v57)**: Blocked keyword: keep it alive
 - **PlayZTVProvider (v49)**: Blocked keyword: keep it alive
-- **SKTechProvider (v65)**: Blocked keyword: keep it alive
 - **SonyLIVProvider (v2)**: Blocked keyword: keep it alive
 - **SportzxProvider (v33)**: Blocked keyword: keep it alive
 - **VegaMoviesProvider (v2)**: Blocked keyword: keep it alive
