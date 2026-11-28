@@ -146,7 +146,7 @@ for base_repo_url in cfg["repos"]:
                     if isinstance(p, dict) and matches_favorite(p):
                         p = dict(p)
                         uid = norm(p.get("internalName") or p.get("name"))
-                        if not uid:
+                        if not uid or uid in ("kisskh", "footreplays", "eclipsiabdix"):
                             continue
                         if uid == "vegamovies":
                             if "Faisal0786/Desi" in plist_url:

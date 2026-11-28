@@ -1,27 +1,39 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-11-28 10:34 UTC
-- **Active Clean Mirrored Plugins:** 19
+- **Last Sync:** 2026-11-28 10:54 UTC
+- **Active Clean Mirrored Plugins:** 31
 
 ## Active Extensions
+- `4khdHub` (v4)
+- `AnimeDubHindi` (v4)
+- `Anizone` (v4)
 - `Bollyflix` (v33)
 - `CineStream` (v487)
+- `DocumentaryArea` (v2)
 - `Eclipsia` (v16)
 - `EclipsiaAnime` (v12)
-- `EclipsiaBDIX` (v10)
-- `FootReplays` (v2)
-- `KissKH` (v5)
+- `Hdhub4u` (v4)
+- `IndStream` (v127)
+- `KmMovies` (v4)
+- `LiveSports` (v10)
 - `MovieBox` (v14)
 - `MoviesDrive` (v33)
+- `MoviesHunt` (v4)
 - `Moviesmod` (v33)
 - `Multimovies` (v51)
 - `NetMirror` (v10)
 - `OnShort` (v4)
 - `OttSource` (v9)
+- `ReelFren` (v5)
 - `Streamed` (v30)
 - `StreamHubOne` (v91)
+- `Subsplease` (v4)
+- `TamilToon` (v9)
+- `The Movie Flix` (v29)
+- `TVGarden` (v12)
 - `VegaMovies (Desi)` (v21)
 - `WatchDrama` (v1)
 - `WatchWrestling` (v19)
+- `Wcoflix` (v10)
 
 ## Blocked Popups / Unsafe Updates
 - **AllOtt (v11)**: Blocked Dialog+Funding: buymeacoffee
@@ -38,7 +50,6 @@
 - **JioTV (v52)**: Blocked Dialog+Funding: buymeacoffee
 - **JioTVPlusProvider (v2)**: Blocked keyword: keep it alive
 - **LivXowProvider (v27)**: Blocked keyword: keep it alive
-- **MicroTV (v7)**: Blocked Dialog+Funding: buymeacoffee
 - **MovieBox (v96)**: Blocked Dialog+Funding: buymeacoffee
 - **MovieBoxProvider (v55)**: Blocked keyword: keep it alive
 - **MovieBoxProviderIN (v57)**: Blocked keyword: keep it alive
