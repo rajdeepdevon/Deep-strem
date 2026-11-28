@@ -1,6 +1,6 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-11-28 13:26 UTC
-- **Active Clean Mirrored Plugins:** 28
+- **Last Sync:** 2026-11-28 13:28 UTC
+- **Active Clean Mirrored Plugins:** 30
 
 ## Active Extensions
 - `CineStream` (v487)
@@ -30,6 +30,8 @@
 - `KmMovies` (v4)
 - `ReelFren` (v5)
 - `OnShort` (v4)
+- `CNC Verse` (v116)
+- `MovieBox (CNC India)` (v57)
 - `SKTechProvider` (v65)
 
 ## Blocked Popups / Unsafe Updates
@@ -40,7 +42,6 @@
 - **CastleTvProvider (v48)**: Blocked keyword: keep it alive
 - **CineTvProvider (v37)**: Blocked keyword: keep it alive
 - **ClownIPTVProvider (v2)**: Blocked keyword: keep it alive
-- **CNC Verse (v116)**: Blocked keyword: keep it alive
 - **CNC Verse Mobile (v14)**: Blocked keyword: keep it alive
 - **CricifyProvider (v78)**: Blocked keyword: keep it alive
 - **DaddyLiveProvider (v8)**: Blocked keyword: keep it alive
@@ -49,11 +50,10 @@
 - **LivXowProvider (v27)**: Blocked keyword: keep it alive
 - **MovieBox (v96)**: Blocked Dialog+Funding: buymeacoffee
 - **MovieBoxProvider (v55)**: Blocked keyword: keep it alive
-- **MovieBoxProviderIN (v57)**: Blocked keyword: keep it alive
 - **PlayZTVProvider (v49)**: Blocked keyword: keep it alive
 - **SonyLIVProvider (v2)**: Blocked keyword: keep it alive
 - **SportzxProvider (v33)**: Blocked keyword: keep it alive
 - **VegaMoviesProvider (v2)**: Blocked keyword: keep it alive
 
 ## Upstream Warnings
-- Unreachable: https://raw.githubusercontent.com/Faisal0786/Desi/builds/repo.json
+- Unreachable: https://raw.githubusercontent.com/Faisal0786/Desi/builds/plugins.json
