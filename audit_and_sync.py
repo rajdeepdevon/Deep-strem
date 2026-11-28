@@ -161,6 +161,7 @@ repo_manifest = {
     "name": "Deep Stream (Ad-Free Mirror)",
     "description": "100% DEX-Audited, Zero-Popup & Auto-Synced Personal Repo",
     "manifestVersion": 1,
+    "iconUrl": f"https://raw.githubusercontent.com/{REPO_OWNER}/main/icon.png",
     "pluginLists": [
         f"https://raw.githubusercontent.com/{REPO_OWNER}/builds/plugins.json"
     ]
