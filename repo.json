@@ -1,0 +1,9 @@
+{
+  "name": "Deep Stream (Ad-Free Mirror)",
+  "description": "100% DEX-Audited, Zero-Popup & Auto-Synced Personal Repo",
+  "manifestVersion": 1,
+  "iconUrl": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/main/icon.png",
+  "pluginLists": [
+    "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/plugins.json"
+  ]
+}
