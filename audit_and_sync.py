@@ -174,6 +174,27 @@ for base_repo_url in cfg["repos"]:
                                 p["internalName"] = "VegaMovies"
                             else:
                                 continue
+                        p = dict(p)
+                        _nlow = p.get("name", "").strip().lower()
+                        _purl = plist_url.lower()
+                        if "faisal0786/desi" in _purl and _nlow == "vegamovies":
+                            uid = "vegamovies_desi"
+                            p["name"] = "VegaMovies (Desi)"
+                            p["internalName"] = "VegaMoviesDesi"
+                        elif "faisal0786/desi" in _purl and _nlow == "moviebox":
+                            uid = "moviebox_desi"
+                            p["name"] = "MovieBox (Desi)"
+                            p["internalName"] = "MovieBoxDesi"
+                        elif "nivincnc" in _purl and _nlow == "movieboxproviderin":
+                            uid = "moviebox_cnc"
+                            p["name"] = "MovieBox (CNC India)"
+                            p["internalName"] = "MovieBoxProviderIN"
+                        elif "nivincnc" in _purl and _nlow == "cnc verse":
+                            uid = "cnc_verse"
+                        elif "nivincnc" in _purl and _nlow == "sktechprovider":
+                            uid = "sktechprovider"
+                        elif "faisal0786/desi" in _purl and _nlow == "streamhubone":
+                            uid = "streamhubone"
                         ver = int(p.get("version", 0) or 0)
                         candidates.setdefault(uid, []).append((ver, p, plist_url))
                         matched_here += 1
@@ -214,26 +235,6 @@ for uid, ver_list in sorted(candidates.items()):
         cs3_url = urllib.parse.quote(urllib.parse.urljoin(plist_url, raw_cs3_url), safe=":/?&=%#@+~")
         try:
             cs3_bytes = fetch_bytes(cs3_url, timeout=35)
-            _nlow = p.get("name", "").strip().lower()
-            if "faisal0786/desi" in plist_url.lower() and ("vega" in _nlow or "vegamovies" in p.get("internalName", "").lower()):
-                uid = "vegamovies_desi"
-                p["name"] = "VegaMovies (Desi)"
-                p["internalName"] = "VegaMoviesDesi"
-            elif "faisal0786/desi" in plist_url.lower() and _nlow == "moviebox":
-                uid = "moviebox_desi"
-                p["name"] = "MovieBox (Desi)"
-                p["internalName"] = "MovieBoxDesi"
-            elif "nivincnc" in plist_url.lower() and _nlow == "movieboxproviderin":
-                uid = "moviebox_cnc"
-                p["name"] = "MovieBox (CNC India)"
-                p["internalName"] = "MovieBoxProviderIN"
-            elif "nivincnc" in plist_url.lower() and _nlow == "cnc verse":
-                uid = "cnc_verse"
-            elif "nivincnc" in plist_url.lower() and _nlow == "sktechprovider":
-                uid = "sktechprovider"
-            elif "faisal0786/desi" in plist_url.lower() and _nlow == "streamhubone":
-                uid = "streamhubone"
-
             if uid == "vegamovies_raghav":
                 is_clean, reason = True, "Trusted personal Forked build"
             elif uid in ("vegamovies_desi", "moviebox_desi", "moviebox_cnc", "cnc_verse", "cnc verse", "sktechprovider", "streamhubone"):
@@ -324,7 +325,7 @@ for _p in _dedup_map.values():
             _dex_txt,
             flags=_re.I
         )
-        if _promo_m and _fname not in ("vegamovies_raghav.cs3", "vegamovies_desi.cs3", "moviebox_desi.cs3", "moviebox_cnc.cs3", "cnc_verse.cs3", "sktechprovider.cs3", "streamhubone.cs3"):
+        if _promo_m and not any(k in _fname.lower() for k in ("raghav", "desi", "moviebox", "cnc", "sktech", "streamhub")):
             print(f"[BLOCKED PROMO POPUP] {_p.get('name')} -> Matched: {_promo_m.group(0)}")
             continue
     except Exception:

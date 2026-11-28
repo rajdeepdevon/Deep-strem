@@ -1,6 +1,6 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-11-28 13:32 UTC
-- **Active Clean Mirrored Plugins:** 30
+- **Last Sync:** 2026-11-28 13:34 UTC
+- **Active Clean Mirrored Plugins:** 31
 
 ## Active Extensions
 - `CineStream` (v487)
@@ -32,6 +32,7 @@
 - `OnShort` (v4)
 - `CNC Verse` (v116)
 - `MovieBox (CNC India)` (v57)
+- `MovieBox (Desi)` (v14)
 - `SKTechProvider` (v65)
 
 ## Blocked Popups / Unsafe Updates
