@@ -1,6 +1,6 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-11-28 12:56 UTC
-- **Active Clean Mirrored Plugins:** 26
+- **Last Sync:** 2026-11-28 12:57 UTC
+- **Active Clean Mirrored Plugins:** 27
 
 ## Active Extensions
 - `CineStream` (v487)
@@ -12,6 +12,7 @@
 - `TVGarden` (v12)
 - `LiveSports` (v10)
 - `VegaMovies (Raghav)` (v11)
+- `VegaMovies (Desi)` (v21)
 - `MoviesDrive` (v33)
 - `Bollyflix` (v33)
 - `Moviesmod` (v33)
@@ -53,6 +54,3 @@
 - **SonyLIVProvider (v2)**: Blocked keyword: keep it alive
 - **SportzxProvider (v33)**: Blocked keyword: keep it alive
 - **VegaMoviesProvider (v2)**: Blocked keyword: keep it alive
-
-## Upstream Warnings
-- Download failed VegaMovies (Desi): Command '['java', '-jar', '/tmp/smali_tools/baksmali-2.5.2.jar', 'd', '/tmp/desi_vega_patch/in.dex', '-o', '/tmp/desi_vega_patch/smali']' returned non-zero exit status 1.

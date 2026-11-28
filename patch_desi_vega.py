@@ -7,8 +7,8 @@ SMALI_JAR = os.path.join(TOOLS_DIR, "smali-2.5.2.jar")
 def ensure_smali_tools():
     os.makedirs(TOOLS_DIR, exist_ok=True)
     urls = {
-        BAKSMALI_JAR: "https://repo1.maven.org/maven2/org/smali/baksmali/2.5.2/baksmali-2.5.2.jar",
-        SMALI_JAR: "https://repo1.maven.org/maven2/org/smali/smali/2.5.2/smali-2.5.2.jar",
+        BAKSMALI_JAR: "https://bitbucket.org/JesusFreke/smali/downloads/baksmali-2.5.2.jar",
+        SMALI_JAR: "https://bitbucket.org/JesusFreke/smali/downloads/smali-2.5.2.jar",
     }
     for path, url in urls.items():
         if not os.path.exists(path) or os.path.getsize(path) < 100000:
