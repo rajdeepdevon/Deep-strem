@@ -1,5 +1,5 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-11-28 10:22 UTC
+- **Last Sync:** 2026-11-28 10:31 UTC
 - **Active Clean Mirrored Plugins:** 19
 
 ## Active Extensions
@@ -19,7 +19,7 @@
 - `OttSource` (v9)
 - `Streamed` (v30)
 - `StreamHubOne` (v91)
-- `VegaMovies` (v82)
+- `VegaMovies (Desi)` (v21)
 - `WatchDrama` (v1)
 - `WatchWrestling` (v19)
 
@@ -46,4 +46,5 @@
 - **SKTechProvider (v65)**: Blocked keyword: keep it alive
 - **SonyLIVProvider (v2)**: Blocked keyword: keep it alive
 - **SportzxProvider (v33)**: Blocked keyword: keep it alive
+- **VegaMovies (Raghav) (v11)**: Blocked keyword: buymeacoffee.com
 - **VegaMoviesProvider (v2)**: Blocked keyword: keep it alive

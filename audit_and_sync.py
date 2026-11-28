@@ -110,9 +110,21 @@ for base_repo_url in cfg["repos"]:
                 matched_here = 0
                 for p in plugins:
                     if isinstance(p, dict) and matches_favorite(p):
+                        p = dict(p)
                         uid = norm(p.get("internalName") or p.get("name"))
                         if not uid:
                             continue
+                        if uid == "vegamovies":
+                            if "Faisal0786/Desi" in plist_url:
+                                uid = "vegamovies_desi"
+                                p["name"] = "VegaMovies (Desi)"
+                                p["internalName"] = "VegaMoviesDesi"
+                            elif "rajdeepdevon/Forked" in plist_url:
+                                uid = "vegamovies_raghav"
+                                p["name"] = "VegaMovies (Raghav)"
+                                p["internalName"] = "VegaMoviesRaghav"
+                            else:
+                                continue
                         ver = int(p.get("version", 0) or 0)
                         candidates.setdefault(uid, []).append((ver, p, plist_url))
                         matched_here += 1
