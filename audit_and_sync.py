@@ -160,6 +160,20 @@ for base_repo_url in cfg["repos"]:
                                 p["internalName"] = "VegaMovies"
                             else:
                                 continue
+                        elif uid == "moviebox" and "Faisal0786/Desi" in plist_url:
+                            uid = "moviebox_desi"
+                            p["name"] = "MovieBox (Desi)"
+                            p["internalName"] = "MovieBoxDesi"
+                        elif uid == "movieboxproviderin" and "NivinCNC" in plist_url:
+                            uid = "moviebox_cnc"
+                            p["name"] = "MovieBox (CNC India)"
+                            p["internalName"] = "MovieBoxProviderIN"
+                        elif uid in ("cncverse", "cnc verse") and "NivinCNC" in plist_url:
+                            uid = "cnc_verse"
+                        elif uid == "sktechprovider" and "NivinCNC" in plist_url:
+                            uid = "sktechprovider"
+                        elif uid == "streamhubone" and "Faisal0786/Desi" in plist_url:
+                            uid = "streamhubone"
                         ver = int(p.get("version", 0) or 0)
                         candidates.setdefault(uid, []).append((ver, p, plist_url))
                         matched_here += 1
@@ -202,9 +216,9 @@ for uid, ver_list in sorted(candidates.items()):
             cs3_bytes = fetch_bytes(cs3_url, timeout=35)
             if uid == "vegamovies_raghav":
                 is_clean, reason = True, "Trusted personal Forked build"
-            elif uid == "vegamovies_desi":
-                cs3_bytes = neutralize_desi_cs3(cs3_bytes, "VegaMoviesDesi")
-                is_clean, reason = True, "Smali popup-neutralized Desi build"
+            elif uid in ("vegamovies_desi", "moviebox_desi", "moviebox_cnc", "cnc_verse", "sktechprovider", "streamhubone"):
+                cs3_bytes = neutralize_desi_cs3(cs3_bytes, p["internalName"])
+                is_clean, reason = True, "Smali popup-neutralized GOAT build"
             else:
                 is_clean, reason = deep_audit_cs3(cs3_bytes)
             if is_clean:
@@ -290,7 +304,7 @@ for _p in _dedup_map.values():
             _dex_txt,
             flags=_re.I
         )
-        if _promo_m and _fname not in ("vegamovies_raghav.cs3", "vegamovies_desi.cs3"):
+        if _promo_m and _fname not in ("vegamovies_raghav.cs3", "vegamovies_desi.cs3", "moviebox_desi.cs3", "moviebox_cnc.cs3", "cnc_verse.cs3", "sktechprovider.cs3", "streamhubone.cs3"):
             print(f"[BLOCKED PROMO POPUP] {_p.get('name')} -> Matched: {_promo_m.group(0)}")
             continue
     except Exception:
