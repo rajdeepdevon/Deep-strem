@@ -129,14 +129,49 @@ def independent_art_check(dex: bytes):
     return True, "ART_OK"
 
 def find_build_dir():
+    # 1. Explicit CLI arg or env vars
+    for cand in [
+        sys.argv[1] if len(sys.argv) > 1 else None,
+        os.environ.get("OUT_DIR"),
+        os.environ.get("BUILD_DIR"),
+        os.environ.get("OUTPUT_DIR"),
+    ]:
+        if cand and os.path.exists(os.path.join(cand, "plugins.json")):
+            return os.path.abspath(cand)
+
+    # 2. Check audit_and_sync.py configured output dir if present
+    try:
+        import audit_and_sync as aas
+        for attr in ("OUT_DIR", "BUILD_DIR", "OUTPUT_DIR", "BUILDS_DIR"):
+            val = getattr(aas, attr, None)
+            if isinstance(val, str) and os.path.exists(os.path.join(val, "plugins.json")):
+                return os.path.abspath(val)
+    except Exception:
+        pass
+
+    # 3. Search current dir AND parent / GITHUB_WORKSPACE (handles cd $GITHUB_WORKSPACE/src)
+    search_roots = [os.path.abspath(".")]
+    gh_ws = os.environ.get("GITHUB_WORKSPACE")
+    if gh_ws and os.path.isdir(gh_ws):
+        search_roots.append(os.path.abspath(gh_ws))
+    parent = os.path.abspath("..")
+    if os.path.basename(os.path.abspath(".")) == "src" and os.path.isdir(parent):
+        search_roots.append(parent)
+
     candidates = []
-    for root, dirs, files in os.walk("."):
-        dirs[:] = [d for d in dirs if d not in (".git", ".github", "__pycache__", "node_modules", ".venv")]
-        if "plugins.json" in files:
-            p = os.path.join(root, "plugins.json")
-            candidates.append((os.path.getmtime(p), root))
+    seen = set()
+    for base in search_roots:
+        for root, dirs, files in os.walk(base):
+            dirs[:] = [d for d in dirs if d not in (".git", ".github", "__pycache__", "node_modules", ".venv")]
+            if "plugins.json" in files:
+                abs_r = os.path.abspath(root)
+                if abs_r not in seen:
+                    seen.add(abs_r)
+                    pj = os.path.join(abs_r, "plugins.json")
+                    candidates.append((os.path.getmtime(pj), abs_r))
+
     if not candidates:
-        raise RuntimeError("Could not locate plugins.json build directory!")
+        raise RuntimeError(f"Could not locate plugins.json build directory! Searched: {search_roots}")
     candidates.sort(reverse=True)
     return candidates[0][1]
 
@@ -368,9 +403,13 @@ def main():
     existing_names_norm = {norm(p.get("name")) for p in kept}
     existing_files = {os.path.basename(urllib.parse.unquote(p.get("url", ""))) for p in kept}
 
-    # Load cached plugins.json for Outage Shield
+    # Load cached plugins.json for Outage Shield (origin/builds OR existing bdir fallback)
     cached_by_id = {}
     cpj = os.path.join(cache_dir, "plugins.json")
+    if not os.path.exists(cpj):
+        for fn in os.listdir(bdir):
+            if fn.endswith(".cs3") or fn == "plugins.json":
+                shutil.copy2(os.path.join(bdir, fn), os.path.join(cache_dir, fn))
     if os.path.exists(cpj):
         for cp in json.load(open(cpj, encoding="utf-8")):
             cached_by_id[cp.get("internalName")] = cp
