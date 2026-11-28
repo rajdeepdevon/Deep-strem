@@ -80,3 +80,13 @@ jobs:
           else
             echo "Main branch healthy and active."
           fi
+
+      - name: Anti-60-Day Keepalive (Prevent GitHub Cron Auto-Disable)
+        run: |
+          if [ "$(date +%u)" = "7" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add health_report.md || true
+            git commit -m "chore: weekly heartbeat to keep scheduled sync active" || true
+            git push origin main || true
+          fi

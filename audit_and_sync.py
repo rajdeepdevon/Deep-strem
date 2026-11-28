@@ -261,7 +261,7 @@ repo_manifest = {
 with open(os.path.join(BUILDS_DIR, "repo.json"), "w", encoding="utf-8") as f:
     json.dump(repo_manifest, f, indent=2)
 
-now_utc = datetime.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC")
+now_utc = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
 report = [
     "# Deep Stream Auto-Audit Report",
     f"- **Last Sync:** {now_utc}",
