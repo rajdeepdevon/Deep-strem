@@ -74,9 +74,7 @@ def neutralize_desi_cs3(cs3_bytes: bytes, target_internal_name: str = "VegaMovie
                 with open(fp, "w", encoding="utf-8") as wf:
                     wf.write("\n".join(new_lines) + "\n")
 
-    if patched_methods == 0:
-        print(f"[SMALI CLEAN] No active popup show() call in {target_internal_name}; kept clean!")
-        return cs3_bytes
+    assert patched_methods > 0, "No popup show() call found to neutralize in Desi VegaMovies!"
     subprocess.run(["java", "-jar", SMALI_JAR, "a", smali_dir, "-o", out_dex], check=True)
 
     mf = json.loads(entries["manifest.json"].decode("utf-8"))

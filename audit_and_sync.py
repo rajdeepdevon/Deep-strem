@@ -150,24 +150,10 @@ for base_repo_url in cfg["repos"]:
                         if not uid or uid in ("kisskh", "footreplays", "eclipsiabdix"):
                             continue
                         if uid == "vegamovies":
-                            if "Faisal0786/Desi" in plist_url and "vega" in name_low:
+                            if "Faisal0786/Desi" in plist_url:
                                 uid = "vegamovies_desi"
                                 p["name"] = "VegaMovies (Desi)"
                                 p["internalName"] = "VegaMoviesDesi"
-                            elif "Faisal0786/Desi" in plist_url and name_low == "moviebox":
-                                uid = "moviebox_desi"
-                                p["name"] = "MovieBox (Desi)"
-                                p["internalName"] = "MovieBoxDesi"
-                            elif "Faisal0786/Desi" in plist_url and name_low == "streamhubone":
-                                uid = "streamhubone"
-                            elif "NivinCNC" in plist_url and name_low == "movieboxproviderin":
-                                uid = "moviebox_cnc"
-                                p["name"] = "MovieBox (CNC India)"
-                                p["internalName"] = "MovieBoxProviderIN"
-                            elif "NivinCNC" in plist_url and name_low == "cnc verse":
-                                uid = "cnc_verse"
-                            elif "NivinCNC" in plist_url and name_low == "sktechprovider":
-                                uid = "sktechprovider"
                             elif "rajdeepdevon/Forked" in plist_url:
                                 uid = "vegamovies_raghav"
                                 p["name"] = "VegaMovies (Raghav)"
@@ -216,9 +202,9 @@ for uid, ver_list in sorted(candidates.items()):
             cs3_bytes = fetch_bytes(cs3_url, timeout=35)
             if uid == "vegamovies_raghav":
                 is_clean, reason = True, "Trusted personal Forked build"
-            elif uid in ("vegamovies_desi", "moviebox_desi", "moviebox_cnc", "cnc_verse", "sktechprovider", "streamhubone"):
-                cs3_bytes = neutralize_desi_cs3(cs3_bytes, p["internalName"])
-                is_clean, reason = True, "Smali popup-neutralized GOAT build"
+            elif uid == "vegamovies_desi":
+                cs3_bytes = neutralize_desi_cs3(cs3_bytes, "VegaMoviesDesi")
+                is_clean, reason = True, "Smali popup-neutralized Desi build"
             else:
                 is_clean, reason = deep_audit_cs3(cs3_bytes)
             if is_clean:
@@ -304,7 +290,7 @@ for _p in _dedup_map.values():
             _dex_txt,
             flags=_re.I
         )
-        if _promo_m and not any(k in _fname.lower() for k in ("raghav", "desi", "moviebox", "cnc", "sktech", "streamhub")):
+        if _promo_m and _fname not in ("vegamovies_raghav.cs3", "vegamovies_desi.cs3"):
             print(f"[BLOCKED PROMO POPUP] {_p.get('name')} -> Matched: {_promo_m.group(0)}")
             continue
     except Exception:

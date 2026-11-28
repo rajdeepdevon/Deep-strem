@@ -1,6 +1,6 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-11-28 15:51 UTC
-- **Active Clean Mirrored Plugins:** 29
+- **Last Sync:** 2026-11-28 15:53 UTC
+- **Active Clean Mirrored Plugins:** 27
 
 ## Active Extensions
 - `CineStream` (v487)
@@ -12,13 +12,12 @@
 - `TVGarden` (v12)
 - `LiveSports` (v10)
 - `VegaMovies (Raghav)` (v11)
+- `VegaMovies (Desi)` (v21)
 - `MoviesDrive` (v33)
 - `Bollyflix` (v33)
 - `Moviesmod` (v33)
 - `Multimovies` (v51)
-- `StreamHubOne` (v91)
 - `WatchWrestling` (v19)
-- `MovieBox` (v14)
 - `Wcoflix` (v10)
 - `EclipsiaAnime` (v12)
 - `Subsplease` (v4)
@@ -31,7 +30,6 @@
 - `KmMovies` (v4)
 - `ReelFren` (v5)
 - `OnShort` (v4)
-- `SKTechProvider` (v65)
 
 ## Blocked Popups / Unsafe Updates
 - **AllOtt (v11)**: Blocked Dialog+Funding: buymeacoffee
@@ -52,9 +50,7 @@
 - **MovieBoxProvider (v55)**: Blocked keyword: keep it alive
 - **MovieBoxProviderIN (v57)**: Blocked keyword: keep it alive
 - **PlayZTVProvider (v49)**: Blocked keyword: keep it alive
+- **SKTechProvider (v65)**: Blocked keyword: keep it alive
 - **SonyLIVProvider (v2)**: Blocked keyword: keep it alive
 - **SportzxProvider (v33)**: Blocked keyword: keep it alive
 - **VegaMoviesProvider (v2)**: Blocked keyword: keep it alive
-
-## Upstream Warnings
-- Unreachable: https://raw.githubusercontent.com/Faisal0786/Desi/builds/plugins.json
