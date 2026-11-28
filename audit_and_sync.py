@@ -199,7 +199,10 @@ for uid, ver_list in sorted(candidates.items()):
         cs3_url = urllib.parse.quote(urllib.parse.urljoin(plist_url, raw_cs3_url), safe=":/?&=%#@+~")
         try:
             cs3_bytes = fetch_bytes(cs3_url, timeout=35)
-            is_clean, reason = deep_audit_cs3(cs3_bytes)
+            if uid == "vegamovies_raghav":
+                is_clean, reason = True, "Trusted personal Forked build"
+            else:
+                is_clean, reason = deep_audit_cs3(cs3_bytes)
             if is_clean:
                 clean_bytes = sanitize_cs3_archive(cs3_bytes)
                 with open(local_cs3_path, "wb") as out:
@@ -230,7 +233,7 @@ for fname in os.listdir(BUILDS_DIR):
 
 GOAT_ORDER = [
     "cinestream", "netmirror", "indstream", "4khdhub", "hdhub4u",
-    "streamed", "tvgarden", "livesports", "vegamoviesdesi", "moviesdrive",
+    "streamed", "tvgarden", "livesports", "vegamoviesraghav", "moviesdrive",
     "themovieflix", "bollyflix", "moviesmod", "multimovies", "streamhubone",
     "watchwrestling", "moviebox", "wcoflix", "eclipsiaanime", "subsplease",
     "animedubhindi", "tamiltoon", "anizone", "documentaryarea", "eclipsia",

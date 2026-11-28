@@ -1,5 +1,5 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-11-28 12:28 UTC
+- **Last Sync:** 2026-11-28 12:31 UTC
 - **Active Clean Mirrored Plugins:** 25
 
 ## Active Extensions
@@ -51,5 +51,4 @@
 - **SKTechProvider (v65)**: Blocked keyword: keep it alive
 - **SonyLIVProvider (v2)**: Blocked keyword: keep it alive
 - **SportzxProvider (v33)**: Blocked keyword: keep it alive
-- **VegaMovies (Raghav) (v11)**: Blocked keyword: donationmanager
 - **VegaMoviesProvider (v2)**: Blocked keyword: keep it alive
