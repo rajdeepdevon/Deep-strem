@@ -83,37 +83,65 @@ def http_get(url: str, timeout: int = 25) -> bytes:
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read()
 
+def valid_jar(path: str) -> bool:
+    if not path or not os.path.exists(path) or os.path.getsize(path) < 500_000:
+        return False
+    if not zipfile.is_zipfile(path):
+        return False
+    res = subprocess.run(["java", "-jar", path, "--version"], stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+    return res.returncode == 0
+
+def download_verified_jar(dest: str, urls: list):
+    if valid_jar(dest):
+        return dest
+    os.makedirs(os.path.dirname(dest), exist_ok=True)
+    last_err = None
+    for url in urls:
+        for _ in range(3):
+            try:
+                tmp_f = dest + ".part"
+                open(tmp_f, "wb").write(http_get(url, 60))
+                if valid_jar(tmp_f):
+                    os.replace(tmp_f, dest)
+                    return dest
+            except Exception as e:
+                last_err = e
+                time.sleep(1.5)
+    raise RuntimeError(f"Failed to download valid JAR {dest}: {last_err}")
+
 def ensure_jars():
-    baksmali, smali = None, None
-    try:
-        import patch_desi_vega as pdv
-        baksmali = getattr(pdv, "BAKSMALI_JAR", None)
-        smali = getattr(pdv, "SMALI_JAR", None)
-    except Exception:
-        pass
-
-    for cand in [baksmali, "baksmali.jar", "tools/baksmali.jar", "/tmp/baksmali.jar"]:
-        if cand and os.path.exists(cand):
-            baksmali = cand
-            break
-    for cand in [smali, "smali.jar", "tools/smali.jar", "/tmp/smali.jar"]:
-        if cand and os.path.exists(cand):
-            smali = cand
-            break
-
-    if not baksmali:
-        baksmali = "/tmp/baksmali.jar"
-        print("[JAR] Downloading baksmali-2.5.2.jar...")
-        open(baksmali, "wb").write(http_get(
-            "https://repo1.maven.org/maven2/org/smali/baksmali/2.5.2/baksmali-2.5.2-fat.jar", 60
-        ))
-    if not smali:
-        smali = "/tmp/smali.jar"
-        print("[JAR] Downloading smali-2.5.2.jar...")
-        open(smali, "wb").write(http_get(
-            "https://repo1.maven.org/maven2/org/smali/smali/2.5.2/smali-2.5.2-fat.jar", 60
-        ))
+    jdir = "/tmp/elite_smali_252"
+    baksmali = download_verified_jar(
+        os.path.join(jdir, "baksmali-2.5.2-fat.jar"),
+        [
+            "https://repo1.maven.org/maven2/org/smali/baksmali/2.5.2/baksmali-2.5.2-fat.jar",
+            "https://maven-central.storage-download.googleapis.com/maven2/org/smali/baksmali/2.5.2/baksmali-2.5.2-fat.jar",
+        ],
+    )
+    smali = download_verified_jar(
+        os.path.join(jdir, "smali-2.5.2-fat.jar"),
+        [
+            "https://repo1.maven.org/maven2/org/smali/smali/2.5.2/smali-2.5.2-fat.jar",
+            "https://maven-central.storage-download.googleapis.com/maven2/org/smali/smali/2.5.2/smali-2.5.2-fat.jar",
+        ],
+    )
     return baksmali, smali
+
+def normalize_dex_for_baksmali(dex: bytes) -> bytes:
+    if len(dex) >= 112 and dex[:4] == b"dex\n" and dex[4:8] in (b"040\x00", b"041\x00"):
+        b = bytearray(dex)
+        b[4:8] = b"039\x00"
+        sha1 = hashlib.sha1(bytes(b[32:])).digest()
+        b[12:32] = sha1
+        adler = zlib.adler32(bytes(b[12:])) & 0xFFFFFFFF
+        b[8:12] = struct.pack("<I", adler)
+        return bytes(b)
+    return dex
+
+def run_java_tool(cmd: list, label: str):
+    res = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+    if res.returncode != 0:
+        raise RuntimeError(f"{label} failed ({' '.join(cmd)}): {(res.stderr or res.stdout).strip()[:400]}")
 
 def independent_art_check(dex: bytes):
     if len(dex) < 112 or dex[:4] != b"dex\n":
@@ -226,10 +254,10 @@ def patch_and_verify_cs3(cs3_bytes: bytes, label: str, baksmali_jar: str, smali_
             if zf.testzip() is not None:
                 raise RuntimeError(f"{label}: corrupted upstream zip")
             dex_bytes = zf.read("classes.dex")
-        open(dex_in, "wb").write(dex_bytes)
+        open(dex_in, "wb").write(normalize_dex_for_baksmali(dex_bytes))
 
         sdir = os.path.join(tmp, "smali_src")
-        subprocess.run(["java", "-jar", baksmali_jar, "d", dex_in, "-o", sdir], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        run_java_tool(["java", "-jar", baksmali_jar, "d", dex_in, "-o", sdir], f"{label} baksmali")
 
         tainted_fams, file_entries = scan_smali_dir(sdir)
         cuts = 0
@@ -283,7 +311,7 @@ def patch_and_verify_cs3(cs3_bytes: bytes, label: str, baksmali_jar: str, smali_
         out_bytes = cs3_bytes
         if cuts > 0:
             dex_out = os.path.join(tmp, "classes_patched.dex")
-            subprocess.run(["java", "-jar", smali_jar, "a", sdir, "-o", dex_out], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            run_java_tool(["java", "-jar", smali_jar, "a", sdir, "-o", dex_out], f"{label} smali")
             patched_dex = open(dex_out, "rb").read()
             art_ok, art_msg = independent_art_check(patched_dex)
             if not art_ok:
@@ -311,10 +339,10 @@ def patch_and_verify_cs3(cs3_bytes: bytes, label: str, baksmali_jar: str, smali_
             art_ok, art_msg = independent_art_check(vd)
             if not art_ok:
                 raise RuntimeError(f"{label}: final ART check failed ({art_msg})")
-            open(v_dex, "wb").write(vd)
+            open(v_dex, "wb").write(normalize_dex_for_baksmali(vd))
 
         vdir = os.path.join(tmp, "verify_smali")
-        subprocess.run(["java", "-jar", baksmali_jar, "d", v_dex, "-o", vdir], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        run_java_tool(["java", "-jar", baksmali_jar, "d", v_dex, "-o", vdir], f"{label} verify-baksmali")
         vtainted, ventries = scan_smali_dir(vdir)
         leaked = []
         for _, rel, fam, txt in ventries:
