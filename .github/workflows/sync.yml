@@ -69,25 +69,17 @@ jobs:
           cd $GITHUB_WORKSPACE/src
           git config user.email "actions@github.com"
           git config user.name "GitHub Actions"
+          git checkout -B main origin/main
           git add health_report.md
           LAST_DAYS=$(( ($(date +%s) - $(git log -1 --format=%ct)) / 86400 ))
-          if [[ -n $(git status -s) ]]; then
+          if [[ -n $(git status --porcelain health_report.md) ]]; then
             git commit -m "Update health_report.md (Auto-Sync)"
+            git pull --rebase origin main
             git push origin main
           elif [ "$LAST_DAYS" -ge 45 ]; then
-            git commit --allow-empty -m "Keepalive: prevent 60-day GitHub pause"
+            git pull --rebase origin main
+            git commit --allow-empty -m "Keepalive: prevent 60-day GitHub cron pause"
             git push origin main
           else
-            echo "Main branch healthy and active."
-          fi
-
-      - name: Anti-60-Day Keepalive (Prevent GitHub Cron Auto-Disable)
-        run: |
-          if [ "$(date +%u)" = "7" ]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add health_report.md || true
-            git pull --rebase origin main || true
-            git commit --allow-empty -m "chore: weekly heartbeat to keep scheduled sync active" || true
-            git push origin main || true
+            echo "Main branch healthy and active (${LAST_DAYS}d since last commit)."
           fi
