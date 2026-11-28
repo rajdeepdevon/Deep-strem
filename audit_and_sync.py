@@ -244,6 +244,41 @@ def _goat_rank(item):
             return (GOAT_ORDER.index(k), k2)
     return (999, k2)
 
+# --- MICRO-HARDENING GATE START ---
+import zipfile as _zf, urllib.parse as _up
+
+_dedup = {}
+for _p in final_plugins:
+    _key = re.sub(r"[^a-z0-9]", "", (_p.get("internalName") or _p.get("name") or "").lower())
+    if not _key:
+        continue
+    if _key not in _dedup or int(_p.get("version", 0) or 0) > int(_dedup[_key].get("version", 0) or 0):
+        _dedup[_key] = _p
+
+_verified_plugins = []
+for _p in _dedup.values():
+    _fname = os.path.basename(_up.unquote(_p.get("url", "")))
+    _fpath = os.path.join(BUILDS_DIR, _fname)
+    if not os.path.exists(_fpath) or os.path.getsize(_fpath) < 2048:
+        print(f"[SKIP CORRUPT/SMALL] {_p.get('name')}")
+        continue
+    try:
+        with _zf.ZipFile(_fpath, "r") as _z:
+            _names = _z.namelist()
+            if _z.testzip() is not None or not any(n.endswith((".dex", "manifest.json")) for n in _names):
+                print(f"[SKIP INVALID CS3] {_p.get('name')}")
+                continue
+    except Exception:
+        print(f"[SKIP BAD ZIP] {_p.get('name')}")
+        continue
+    _verified_plugins.append(_p)
+
+if len(_verified_plugins) < 15:
+    print(f"[CIRCUIT BREAKER] Only {len(_verified_plugins)} valid plugins survived (expected ~31). Aborting overwrite to protect builds!")
+    raise SystemExit(0)
+
+final_plugins[:] = _verified_plugins
+# --- MICRO-HARDENING GATE END ---
 final_plugins.sort(key=_goat_rank)
 
 with open(os.path.join(BUILDS_DIR, "plugins.json"), "w", encoding="utf-8") as f:
