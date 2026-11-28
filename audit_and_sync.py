@@ -204,7 +204,7 @@ for uid, ver_list in sorted(candidates.items()):
             else:
                 is_clean, reason = deep_audit_cs3(cs3_bytes)
             if is_clean:
-                clean_bytes = sanitize_cs3_archive(cs3_bytes)
+                clean_bytes = cs3_bytes  # Keep untouched .cs3 bytes so Android 15 DEX string_ids order never breaks
                 with open(local_cs3_path, "wb") as out:
                     out.write(clean_bytes)
                 p_copy = dict(p)
