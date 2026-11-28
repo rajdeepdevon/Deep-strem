@@ -156,7 +156,7 @@ for base_repo_url in cfg["repos"]:
                             elif "rajdeepdevon/Forked" in plist_url:
                                 uid = "vegamovies_raghav"
                                 p["name"] = "VegaMovies (Raghav)"
-                                p["internalName"] = "VegaMoviesRaghav"
+                                p["internalName"] = "VegaMovies"
                             else:
                                 continue
                         ver = int(p.get("version", 0) or 0)
