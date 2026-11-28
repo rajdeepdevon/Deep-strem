@@ -184,8 +184,9 @@ for base_repo_url in cfg["repos"]:
                             p["internalName"] = "MovieBoxDesi"
                         else:
                             continue
-                        elif "nivincnc" in _purl and _nlow == "movieboxproviderin":
+                        if "nivincnc" in _purl and _nlow == "movieboxproviderin":
                             uid = "moviebox_cnc"
+                            p = dict(p)
                             p["name"] = "MovieBox (CNC India)"
                             p["internalName"] = "MovieBoxProviderIN"
                         elif "nivincnc" in _purl and _nlow == "cnc verse":
