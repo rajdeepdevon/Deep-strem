@@ -1,0 +1,82 @@
+name: Auto-Sync & DEX-Audit Deep Stream
+
+concurrency:
+  group: sync-deep-stream
+  cancel-in-progress: true
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 */6 * * *'
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - 'health_report.md'
+
+permissions:
+  contents: write
+
+jobs:
+  audit-and-mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Main Branch
+        uses: actions/checkout@v4
+        with:
+          path: "src"
+          fetch-depth: 0
+
+      - name: Prepare Existing Builds Branch (Safe Fallback Cache)
+        run: |
+          mkdir -p $GITHUB_WORKSPACE/builds_out
+          cd $GITHUB_WORKSPACE/builds_out
+          git init
+          git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          if git fetch origin builds:builds 2>/dev/null; then
+            git checkout builds
+          else
+            git checkout --orphan builds
+          fi
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run Deep DEX Audit & Self-Hosted Mirror
+        env:
+          BUILDS_DIR: ${{ github.workspace }}/builds_out
+        run: |
+          cd $GITHUB_WORKSPACE/src
+          python3 audit_and_sync.py
+
+      - name: Push Zero-Bloat Mirrored Builds Branch
+        run: |
+          cd $GITHUB_WORKSPACE/builds_out
+          git config user.email "actions@github.com"
+          git config user.name "GitHub Actions"
+          git add -A
+          if [[ -n $(git status -s) ]]; then
+            git commit --amend -m "Clean DEX-Audited Mirror Build" 2>/dev/null || git commit -m "Clean DEX-Audited Mirror Build"
+            git push --force origin builds
+          else
+            echo "No plugin binary changes."
+          fi
+
+      - name: Update Health Report & 60-Day Keepalive on Main
+        run: |
+          cd $GITHUB_WORKSPACE/src
+          git config user.email "actions@github.com"
+          git config user.name "GitHub Actions"
+          git add health_report.md
+          LAST_DAYS=$(( ($(date +%s) - $(git log -1 --format=%ct)) / 86400 ))
+          if [[ -n $(git status -s) ]]; then
+            git commit -m "Update health_report.md (Auto-Sync)"
+            git push origin main
+          elif [ "$LAST_DAYS" -ge 45 ]; then
+            git commit --allow-empty -m "Keepalive: prevent 60-day GitHub pause"
+            git push origin main
+          else
+            echo "Main branch healthy and active."
+          fi
