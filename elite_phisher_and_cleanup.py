@@ -78,8 +78,8 @@ UI_TARGETS_FOR_PLUGIN_CLASS = (
 def norm(s: str) -> str:
     return re.sub(r"[^a-z0-9]", "", (s or "").lower())
 
-def http_get(url: str, timeout: int = 25) -> bytes:
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 CloudStream-Sync/2.0"})
+def http_get(url: str, timeout: int = 30) -> bytes:
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 CloudStream-Sync/3.0"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read()
 
@@ -91,7 +91,7 @@ def valid_jar(path: str) -> bool:
     res = subprocess.run(["java", "-jar", path, "--version"], stdout=subprocess.PIPE, stderr=subprocess.PIPE)
     return res.returncode == 0
 
-def download_verified_jar(dest: str, urls: list):
+def download_verified_jar(dest: str, urls: list) -> str:
     if valid_jar(dest):
         return dest
     os.makedirs(os.path.dirname(dest), exist_ok=True)
@@ -131,17 +131,15 @@ def normalize_dex_for_baksmali(dex: bytes) -> bytes:
     if len(dex) >= 112 and dex[:4] == b"dex\n" and dex[4:8] in (b"040\x00", b"041\x00"):
         b = bytearray(dex)
         b[4:8] = b"039\x00"
-        sha1 = hashlib.sha1(bytes(b[32:])).digest()
-        b[12:32] = sha1
-        adler = zlib.adler32(bytes(b[12:])) & 0xFFFFFFFF
-        b[8:12] = struct.pack("<I", adler)
+        b[12:32] = hashlib.sha1(bytes(b[32:])).digest()
+        b[8:12] = struct.pack("<I", zlib.adler32(bytes(b[12:])) & 0xFFFFFFFF)
         return bytes(b)
     return dex
 
 def run_java_tool(cmd: list, label: str):
     res = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
     if res.returncode != 0:
-        raise RuntimeError(f"{label} failed ({' '.join(cmd)}): {(res.stderr or res.stdout).strip()[:400]}")
+        raise RuntimeError(f"{label} failed ({' '.join(cmd)}): {(res.stderr or res.stdout).strip()[:500]}")
 
 def independent_art_check(dex: bytes):
     if len(dex) < 112 or dex[:4] != b"dex\n":
@@ -157,9 +155,9 @@ def independent_art_check(dex: bytes):
     return True, "ART_OK"
 
 def find_build_dir():
-    # 1. Explicit CLI arg or env vars
     for cand in [
         sys.argv[1] if len(sys.argv) > 1 else None,
+        os.environ.get("BUILDS_DIR"),
         os.environ.get("OUT_DIR"),
         os.environ.get("BUILD_DIR"),
         os.environ.get("OUTPUT_DIR"),
@@ -167,17 +165,6 @@ def find_build_dir():
         if cand and os.path.exists(os.path.join(cand, "plugins.json")):
             return os.path.abspath(cand)
 
-    # 2. Check audit_and_sync.py configured output dir if present
-    try:
-        import audit_and_sync as aas
-        for attr in ("OUT_DIR", "BUILD_DIR", "OUTPUT_DIR", "BUILDS_DIR"):
-            val = getattr(aas, attr, None)
-            if isinstance(val, str) and os.path.exists(os.path.join(val, "plugins.json")):
-                return os.path.abspath(val)
-    except Exception:
-        pass
-
-    # 3. Search current dir AND parent / GITHUB_WORKSPACE (handles cd $GITHUB_WORKSPACE/src)
     search_roots = [os.path.abspath(".")]
     gh_ws = os.environ.get("GITHUB_WORKSPACE")
     if gh_ws and os.path.isdir(gh_ws):
@@ -330,7 +317,6 @@ def patch_and_verify_cs3(cs3_bytes: bytes, label: str, baksmali_jar: str, smali_
             if not art_ok:
                 raise RuntimeError(f"{label}: upstream ART check failed ({art_msg})")
 
-        # Independent Zero-Leak Verification Pass
         v_dex = os.path.join(tmp, "verify.dex")
         with zipfile.ZipFile(out_cs3 if cuts > 0 else in_cs3, "r") as zf:
             if zf.testzip() is not None:
@@ -368,15 +354,12 @@ def resolve_phisher_plugins():
     return all_p
 
 def match_plugin(pool, key_norm: str):
-    # Priority 1: exact normalized match on internalName or name
     for p in pool:
         if norm(p.get("internalName")) == key_norm or norm(p.get("name")) == key_norm:
             return p
-    # Priority 2: key + "provider"
     for p in pool:
         if norm(p.get("internalName")) == key_norm + "provider" or norm(p.get("name")) == key_norm + "provider":
             return p
-    # Priority 3: starts with key (shortest match wins)
     cands = [p for p in pool if norm(p.get("internalName")).startswith(key_norm) or norm(p.get("name")).startswith(key_norm)]
     if cands:
         cands.sort(key=lambda x: len(norm(x.get("internalName") or x.get("name"))))
@@ -412,7 +395,6 @@ def main():
 
     print(f"[ELITE] Build Dir: {bdir} | Starting Plugins: {len(plugins)}")
 
-    # 1. Remove 10 useless plugins cleanly
     kept = []
     removed_names = []
     for p in plugins:
@@ -431,7 +413,6 @@ def main():
     existing_names_norm = {norm(p.get("name")) for p in kept}
     existing_files = {os.path.basename(urllib.parse.unquote(p.get("url", ""))) for p in kept}
 
-    # Load cached plugins.json for Outage Shield (origin/builds OR existing bdir fallback)
     cached_by_id = {}
     cpj = os.path.join(cache_dir, "plugins.json")
     if not os.path.exists(cpj):
@@ -442,7 +423,6 @@ def main():
         for cp in json.load(open(cpj, encoding="utf-8")):
             cached_by_id[cp.get("internalName")] = cp
 
-    # 2. Fetch upstream catalogs (with outage resilience)
     phisher_pool, desi_pool = [], []
     try:
         phisher_pool = resolve_phisher_plugins()
@@ -463,7 +443,6 @@ def main():
     for pool, key_norm, disp_base, src_tag in jobs:
         entry = match_plugin(pool, key_norm) if pool else None
 
-        # Determine collision-free internalName, display name, and filename
         raw_id = (entry.get("internalName") if entry else disp_base)
         target_id = raw_id
         target_name = (entry.get("name") if entry else disp_base)
@@ -477,7 +456,6 @@ def main():
             target_fn = f"{target_id}_{src_tag}.cs3"
 
         if entry is None:
-            # Outage Cache Shield fallback
             cp = cached_by_id.get(target_id)
             if cp:
                 cfn = os.path.basename(urllib.parse.unquote(cp["url"]))
@@ -510,7 +488,6 @@ def main():
         existing_files.add(target_fn)
         added_report.append((target_name, new_entry.get("version"), "PATCHED_LIVE", cuts, art_msg))
 
-    # Final uniqueness & integrity assertion
     final_ids = [p.get("internalName") for p in kept]
     assert len(final_ids) == len(set(final_ids)), "Duplicate internalName collision detected!"
     kept.sort(key=lambda x: (x.get("name") or "").lower())
