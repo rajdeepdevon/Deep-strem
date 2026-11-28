@@ -1,6 +1,6 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-11-28 09:57 UTC
-- **Active Clean Mirrored Plugins:** 17
+- **Last Sync:** 2026-11-28 10:07 UTC
+- **Active Clean Mirrored Plugins:** 19
 
 ## Active Extensions
 - `Bollyflix` (v33)
@@ -15,10 +15,12 @@
 - `Moviesmod` (v33)
 - `Multimovies` (v51)
 - `NetMirror` (v10)
+- `OnShort` (v4)
 - `OttSource` (v9)
 - `Streamed` (v30)
 - `StreamHubOne` (v91)
 - `VegaMovies` (v82)
+- `WatchDrama` (v1)
 - `WatchWrestling` (v19)
 
 ## Blocked Popups / Unsafe Updates
@@ -34,6 +36,7 @@
 - **JioTV (v52)**: Blocked keyword: buymeacoffee.com
 - **JioTVPlusProvider (v2)**: Blocked keyword: keep it alive
 - **LivXowProvider (v27)**: Blocked keyword: keep it alive
+- **MicroTV (v7)**: Blocked keyword: buymeacoffee.com
 - **MovieBox (v96)**: Blocked keyword: buymeacoffee.com
 - **MovieBoxProvider (v55)**: Blocked keyword: keep it alive
 - **MovieBoxProviderIN (v57)**: Blocked keyword: keep it alive
