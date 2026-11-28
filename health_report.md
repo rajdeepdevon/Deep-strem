@@ -1,5 +1,5 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-11-28 10:31 UTC
+- **Last Sync:** 2026-11-28 10:34 UTC
 - **Active Clean Mirrored Plugins:** 19
 
 ## Active Extensions
@@ -24,10 +24,10 @@
 - `WatchWrestling` (v19)
 
 ## Blocked Popups / Unsafe Updates
-- **AllOtt (v11)**: Blocked keyword: buymeacoffee.com
+- **AllOtt (v11)**: Blocked Dialog+Funding: buymeacoffee
 - **AniKoto (v12)**: Blocked keyword: keep it alive
-- **AniKotoAnime (v22)**: Blocked keyword: buymeacoffee.com
-- **AniSuge (v11)**: Blocked keyword: buymeacoffee.com
+- **AniKotoAnime (v22)**: Blocked keyword: donationmanager
+- **AniSuge (v11)**: Blocked keyword: donationmanager
 - **CastleTvProvider (v48)**: Blocked keyword: keep it alive
 - **CineTvProvider (v37)**: Blocked keyword: keep it alive
 - **ClownIPTVProvider (v2)**: Blocked keyword: keep it alive
@@ -35,16 +35,16 @@
 - **CNC Verse Mobile (v14)**: Blocked keyword: keep it alive
 - **CricifyProvider (v78)**: Blocked keyword: keep it alive
 - **DaddyLiveProvider (v8)**: Blocked keyword: keep it alive
-- **JioTV (v52)**: Blocked keyword: buymeacoffee.com
+- **JioTV (v52)**: Blocked Dialog+Funding: buymeacoffee
 - **JioTVPlusProvider (v2)**: Blocked keyword: keep it alive
 - **LivXowProvider (v27)**: Blocked keyword: keep it alive
-- **MicroTV (v7)**: Blocked keyword: buymeacoffee.com
-- **MovieBox (v96)**: Blocked keyword: buymeacoffee.com
+- **MicroTV (v7)**: Blocked Dialog+Funding: buymeacoffee
+- **MovieBox (v96)**: Blocked Dialog+Funding: buymeacoffee
 - **MovieBoxProvider (v55)**: Blocked keyword: keep it alive
 - **MovieBoxProviderIN (v57)**: Blocked keyword: keep it alive
 - **PlayZTVProvider (v49)**: Blocked keyword: keep it alive
 - **SKTechProvider (v65)**: Blocked keyword: keep it alive
 - **SonyLIVProvider (v2)**: Blocked keyword: keep it alive
 - **SportzxProvider (v33)**: Blocked keyword: keep it alive
-- **VegaMovies (Raghav) (v11)**: Blocked keyword: buymeacoffee.com
+- **VegaMovies (Raghav) (v11)**: Blocked keyword: donationmanager
 - **VegaMoviesProvider (v2)**: Blocked keyword: keep it alive

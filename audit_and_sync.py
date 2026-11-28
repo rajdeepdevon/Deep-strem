@@ -1,19 +1,53 @@
-import json, urllib.request, urllib.parse, os, re, io, zipfile, datetime
+import json, urllib.request, urllib.parse, os, re, io, zipfile, datetime, hashlib, zlib, struct
 
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
 BUILDS_DIR = os.environ.get("BUILDS_DIR", "builds_out")
 REPO_OWNER = os.environ.get("GITHUB_REPOSITORY", "rajdeepdevon/Deep-strem")
 
 HARD_BLOCK_KEYWORDS = [
-    b"buymeacoffee.com", b"buymeacoffee", b"ko-fi.com", b"patreon.com",
-    b"paypal.me", b"razorpay.com", b"support phisher", b"keep it alive",
-    b"donationmanager", b"watch an ad to support", b"goal missed"
+    b"support phisher", b"keep it alive", b"donationmanager",
+    b"watch an ad to support", b"goal missed", b"upi://"
+]
+SANITIZE_DOMAINS = [
+    b"buymeacoffee.com", b"ko-fi.com", b"patreon.com", b"paypal.me", b"razorpay.com"
 ]
 UI_DIALOG_SIGNATURES = [b"alertdialog$builder", b"bottomsheetdialog", b"materialalertdialogbuilder"]
 MONETIZATION_SIGNATURES = [
     b"upi://", b"support the dev", b"support developer", b"support this repo",
-    b"monthly goal", b"donation goal", b"buy me a coffee", b"sponsor this"
+    b"monthly goal", b"donation goal", b"buy me a coffee", b"sponsor this",
+    b"buymeacoffee", b"ko-fi", b"patreon"
 ]
+
+def fix_dex_checksums(dex_data):
+    ba = bytearray(dex_data)
+    if len(ba) < 32 or not ba.startswith(b"dex\n"):
+        return bytes(ba)
+    sha1 = hashlib.sha1(ba[32:]).digest()
+    ba[12:32] = sha1
+    adler = zlib.adler32(ba[12:]) & 0xFFFFFFFF
+    ba[8:12] = struct.pack("<I", adler)
+    return bytes(ba)
+
+def sanitize_cs3_archive(cs3_bytes):
+    out_buf = io.BytesIO()
+    with zipfile.ZipFile(io.BytesIO(cs3_bytes), "r") as zin, zipfile.ZipFile(out_buf, "w", zipfile.ZIP_DEFLATED) as zout:
+        for item in zin.infolist():
+            data = zin.read(item.filename)
+            if item.filename.endswith(".json"):
+                text = data.decode("utf-8", errors="ignore")
+                text = re.sub(r"https?://(www\.)?(buymeacoffee\.com|ko-fi\.com|patreon\.com|paypal\.me|razorpay\.com)[^\"\s]*", "", text, flags=re.I)
+                data = text.encode("utf-8")
+            elif item.filename.endswith(".dex"):
+                modified = False
+                for dom in SANITIZE_DOMAINS:
+                    if dom in data:
+                        rep = b"127.0.0.1".ljust(len(dom), b"/")
+                        data = data.replace(dom, rep)
+                        modified = True
+                if modified:
+                    data = fix_dex_checksums(data)
+            zout.writestr(item, data)
+    return out_buf.getvalue()
 
 def norm(s):
     return re.sub(r"[^a-z0-9]", "", (s or "").lower())
@@ -167,8 +201,9 @@ for uid, ver_list in sorted(candidates.items()):
             cs3_bytes = fetch_bytes(cs3_url, timeout=35)
             is_clean, reason = deep_audit_cs3(cs3_bytes)
             if is_clean:
+                clean_bytes = sanitize_cs3_archive(cs3_bytes)
                 with open(local_cs3_path, "wb") as out:
-                    out.write(cs3_bytes)
+                    out.write(clean_bytes)
                 p_copy = dict(p)
                 p_copy["url"] = mirrored_url
                 if p_copy.get("iconUrl"):
