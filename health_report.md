@@ -1,5 +1,5 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-11-28 10:07 UTC
+- **Last Sync:** 2026-11-28 10:21 UTC
 - **Active Clean Mirrored Plugins:** 19
 
 ## Active Extensions
@@ -31,6 +31,8 @@
 - **CastleTvProvider (v48)**: Blocked keyword: keep it alive
 - **CineTvProvider (v37)**: Blocked keyword: keep it alive
 - **ClownIPTVProvider (v2)**: Blocked keyword: keep it alive
+- **CNC Verse (v116)**: Blocked keyword: keep it alive
+- **CNC Verse Mobile (v14)**: Blocked keyword: keep it alive
 - **CricifyProvider (v78)**: Blocked keyword: keep it alive
 - **DaddyLiveProvider (v8)**: Blocked keyword: keep it alive
 - **JioTV (v52)**: Blocked keyword: buymeacoffee.com
@@ -45,7 +47,3 @@
 - **SonyLIVProvider (v2)**: Blocked keyword: keep it alive
 - **SportzxProvider (v33)**: Blocked keyword: keep it alive
 - **VegaMoviesProvider (v2)**: Blocked keyword: keep it alive
-
-## Upstream Warnings
-- Download failed CNC Verse: URL can't contain control characters. '/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CNC Verse.cs3' (found at least ' ')
-- Download failed CNC Verse Mobile: URL can't contain control characters. '/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CNC Verse Mobile.cs3' (found at least ' ')

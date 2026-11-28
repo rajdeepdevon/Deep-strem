@@ -150,7 +150,7 @@ for uid, ver_list in sorted(candidates.items()):
         raw_cs3_url = p.get("url", "")
         if not raw_cs3_url:
             continue
-        cs3_url = urllib.parse.urljoin(plist_url, raw_cs3_url)
+        cs3_url = urllib.parse.quote(urllib.parse.urljoin(plist_url, raw_cs3_url), safe=":/?&=%#@+~")
         try:
             cs3_bytes = fetch_bytes(cs3_url, timeout=35)
             is_clean, reason = deep_audit_cs3(cs3_bytes)
