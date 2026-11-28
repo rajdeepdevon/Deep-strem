@@ -1,6 +1,6 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-11-28 11:56 UTC
-- **Active Clean Mirrored Plugins:** 31
+- **Last Sync:** 2026-11-28 11:58 UTC
+- **Active Clean Mirrored Plugins:** 30
 
 ## Active Extensions
 - `CineStream` (v487)
@@ -8,7 +8,6 @@
 - `IndStream` (v127)
 - `4khdHub` (v4)
 - `Hdhub4u` (v4)
-- `Streamed` (v30)
 - `TVGarden` (v12)
 - `LiveSports` (v10)
 - `VegaMovies (Desi)` (v21)

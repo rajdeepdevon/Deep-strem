@@ -244,53 +244,87 @@ def _goat_rank(item):
             return (GOAT_ORDER.index(k), k2)
     return (999, k2)
 
-# --- MICRO-HARDENING GATE START ---
-import zipfile as _zf, urllib.parse as _up
+# --- ZERO-ERROR INSTALL SHIELD START ---
+import os as _os, re as _re, json as _json, zipfile as _zf, hashlib as _hl, urllib.parse as _up
 
-_dedup = {}
+_dedup_map = {}
 for _p in final_plugins:
-    _key = re.sub(r"[^a-z0-9]", "", (_p.get("internalName") or _p.get("name") or "").lower())
+    _raw_id = (_p.get("internalName") or _p.get("name") or "").strip()
+    _key = _re.sub(r"[^a-z0-9]", "", _raw_id.lower())
     if not _key:
         continue
-    if _key not in _dedup or int(_p.get("version", 0) or 0) > int(_dedup[_key].get("version", 0) or 0):
-        _dedup[_key] = _p
+    _ver = int(_p.get("version") or 1)
+    if _key not in _dedup_map or _ver > int(_dedup_map[_key].get("version") or 1):
+        _dedup_map[_key] = _p
 
-_verified_plugins = []
-for _p in _dedup.values():
-    _fname = os.path.basename(_up.unquote(_p.get("url", "")))
-    _fpath = os.path.join(BUILDS_DIR, _fname)
-    if not os.path.exists(_fpath) or os.path.getsize(_fpath) < 2048:
-        print(f"[SKIP CORRUPT/SMALL] {_p.get('name')}")
+_shielded_plugins = []
+for _p in _dedup_map.values():
+    _url = (_p.get("url") or "").strip()
+    _fname = _os.path.basename(_up.unquote(_url))
+    _fpath = _os.path.join(BUILDS_DIR, _fname)
+
+    # Layer 1: File existence & minimum binary size (> 2 KB)
+    if not _fname.endswith(".cs3") or not _os.path.isfile(_fpath):
+        print(f"[SHIELD DROP - MISSING FILE] {_p.get('name')} -> {_fname}")
         continue
+    with open(_fpath, "rb") as _bf:
+        _raw_bytes = _bf.read()
+    if len(_raw_bytes) < 2048:
+        print(f"[SHIELD DROP - CORRUPT/HTML] {_p.get('name')} ({len(_raw_bytes)} B)")
+        continue
+
+    # Layer 2: ZIP integrity, duplicate entry check & Android 15 DEX magic bytes
     try:
         with _zf.ZipFile(_fpath, "r") as _z:
-            _names = _z.namelist()
-            if _z.testzip() is not None or not any(n.endswith((".dex", "manifest.json")) for n in _names):
-                print(f"[SKIP INVALID CS3] {_p.get('name')}")
+            _znames = _z.namelist()
+            if _z.testzip() is not None or len(_znames) != len(set(_znames)):
+                print(f"[SHIELD DROP - BAD ZIP] {_p.get('name')}")
                 continue
-    except Exception:
-        print(f"[SKIP BAD ZIP] {_p.get('name')}")
+            if "classes.dex" not in _znames or "manifest.json" not in _znames:
+                print(f"[SHIELD DROP - NO DEX/MANIFEST] {_p.get('name')}")
+                continue
+            _dex_head = _z.read("classes.dex")[:8]
+            if not _dex_head.startswith(b"dex\n03"):
+                print(f"[SHIELD DROP - INVALID DEX MAGIC] {_p.get('name')}")
+                continue
+            _mf = _json.loads(_z.read("manifest.json").decode("utf-8"))
+            _cls = (_mf.get("pluginClassName") or "").strip()
+            if not _cls or "." not in _cls:
+                print(f"[SHIELD DROP - BAD CLASS] {_p.get('name')} -> {_cls}")
+                continue
+            if _mf.get("requiresResources") is True:
+                if not any(n == "resources.arsc" or n.startswith("res/") for n in _znames):
+                    print(f"[SHIELD DROP - MISSING RESOURCES] {_p.get('name')}")
+                    continue
+    except Exception as _ex:
+        print(f"[SHIELD DROP - EXCEPTION] {_p.get('name')}: {_ex}")
         continue
-    _verified_plugins.append(_p)
 
-if len(_verified_plugins) < 15:
-    print(f"[CIRCUIT BREAKER] Only {len(_verified_plugins)} valid plugins survived (expected ~31). Aborting overwrite to protect builds!")
+    # Layer 3: Strict CloudStream PluginMetadata schema normalization
+    _p["status"] = 1
+    _p["apiVersion"] = 1
+    _p["version"] = int(_p.get("version") or _mf.get("version") or 1)
+    if not isinstance(_p.get("authors"), list) or not _p["authors"]:
+        _p["authors"] = ["DeepStream"]
+    if not isinstance(_p.get("tvTypes"), list) or not _p["tvTypes"]:
+        _p["tvTypes"] = ["Movie", "TvSeries"]
+
+    # Layer 4: Exact URL encoding & cryptographic fileHash (sha256-<hex>) + fileSize
+    _base_prefix = _url.rsplit("/", 1)[0]
+    _p["url"] = f"{_base_prefix}/{_up.quote(_fname)}"
+    _p.pop("sha256", None)
+    _p.pop("md5", None)
+    _p["fileHash"] = "sha256-" + _hl.sha256(_raw_bytes).hexdigest()
+    _p["fileSize"] = len(_raw_bytes)
+    _shielded_plugins.append(_p)
+
+# Layer 5: Circuit breaker against upstream network outage
+if len(_shielded_plugins) < 15:
+    print(f"[CIRCUIT BREAKER] Only {len(_shielded_plugins)} plugins passed shield. Aborting push to protect builds!")
     raise SystemExit(0)
 
-final_plugins[:] = _verified_plugins
-# --- MICRO-HARDENING GATE END ---
-# --- EXACT SHA256 & FILESIZE SYNC START ---
-import hashlib as _hl, urllib.parse as _up2
-for _p in final_plugins:
-    _fn = os.path.basename(_up2.unquote(_p.get("url", "")))
-    _fp = os.path.join(BUILDS_DIR, _fn)
-    if os.path.exists(_fp):
-        with open(_fp, "rb") as _bf:
-            _raw = _bf.read()
-        _p.pop("sha256", None)
-        _p["fileHash"] = "sha256-" + _hl.sha256(_raw).hexdigest()
-        _p["fileSize"] = len(_raw)
-# --- EXACT SHA256 & FILESIZE SYNC END ---
+final_plugins[:] = _shielded_plugins
+# --- ZERO-ERROR INSTALL SHIELD END ---
 final_plugins.sort(key=_goat_rank)
 
 with open(os.path.join(BUILDS_DIR, "plugins.json"), "w", encoding="utf-8") as f:
