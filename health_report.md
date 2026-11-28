@@ -1,5 +1,5 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-11-28 12:43 UTC
+- **Last Sync:** 2026-11-28 12:55 UTC
 - **Active Clean Mirrored Plugins:** 26
 
 ## Active Extensions
@@ -53,3 +53,6 @@
 - **SonyLIVProvider (v2)**: Blocked keyword: keep it alive
 - **SportzxProvider (v33)**: Blocked keyword: keep it alive
 - **VegaMoviesProvider (v2)**: Blocked keyword: keep it alive
+
+## Upstream Warnings
+- Download failed VegaMovies (Desi): Command '['java', '-jar', '/tmp/smali_tools/baksmali-2.5.2.jar', 'd', '/tmp/desi_vega_patch/in.dex', '-o', '/tmp/desi_vega_patch/smali']' returned non-zero exit status 1.

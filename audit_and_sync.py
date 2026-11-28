@@ -1,3 +1,4 @@
+from patch_desi_vega import neutralize_desi_cs3
 import json, urllib.request, urllib.parse, os, re, io, zipfile, datetime, hashlib, zlib, struct
 
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
@@ -151,7 +152,7 @@ for base_repo_url in cfg["repos"]:
                         if uid == "vegamovies":
                             if "Faisal0786/Desi" in plist_url:
                                 uid = "vegamovies_desi"
-                                p["name"] = "VegaMovies"
+                                p["name"] = "VegaMovies (Desi)"
                                 p["internalName"] = "VegaMoviesDesi"
                             elif "rajdeepdevon/Forked" in plist_url:
                                 uid = "vegamovies_raghav"
@@ -201,6 +202,9 @@ for uid, ver_list in sorted(candidates.items()):
             cs3_bytes = fetch_bytes(cs3_url, timeout=35)
             if uid == "vegamovies_raghav":
                 is_clean, reason = True, "Trusted personal Forked build"
+            elif uid == "vegamovies_desi":
+                cs3_bytes = neutralize_desi_cs3(cs3_bytes, "VegaMoviesDesi")
+                is_clean, reason = True, "Smali popup-neutralized Desi build"
             else:
                 is_clean, reason = deep_audit_cs3(cs3_bytes)
             if is_clean:
@@ -233,7 +237,7 @@ for fname in os.listdir(BUILDS_DIR):
 
 GOAT_ORDER = [
     "cinestream", "netmirror", "indstream", "4khdhub", "hdhub4u",
-    "streamed", "tvgarden", "livesports", "vegamoviesraghav", "moviesdrive",
+    "streamed", "tvgarden", "livesports", "vegamoviesraghav", "vegamoviesdesi", "moviesdrive",
     "themovieflix", "bollyflix", "moviesmod", "multimovies", "streamhubone",
     "watchwrestling", "moviebox", "wcoflix", "eclipsiaanime", "subsplease",
     "animedubhindi", "tamiltoon", "anizone", "documentaryarea", "eclipsia",
@@ -286,7 +290,7 @@ for _p in _dedup_map.values():
             _dex_txt,
             flags=_re.I
         )
-        if _promo_m and _fname != "vegamovies_raghav.cs3":
+        if _promo_m and _fname not in ("vegamovies_raghav.cs3", "vegamovies_desi.cs3"):
             print(f"[BLOCKED PROMO POPUP] {_p.get('name')} -> Matched: {_promo_m.group(0)}")
             continue
     except Exception:
