@@ -279,6 +279,17 @@ if len(_verified_plugins) < 15:
 
 final_plugins[:] = _verified_plugins
 # --- MICRO-HARDENING GATE END ---
+# --- EXACT SHA256 & FILESIZE SYNC START ---
+import hashlib as _hl, urllib.parse as _up2
+for _p in final_plugins:
+    _fn = os.path.basename(_up2.unquote(_p.get("url", "")))
+    _fp = os.path.join(BUILDS_DIR, _fn)
+    if os.path.exists(_fp):
+        with open(_fp, "rb") as _bf:
+            _raw = _bf.read()
+        _p["sha256"] = _hl.sha256(_raw).hexdigest()
+        _p["fileSize"] = len(_raw)
+# --- EXACT SHA256 & FILESIZE SYNC END ---
 final_plugins.sort(key=_goat_rank)
 
 with open(os.path.join(BUILDS_DIR, "plugins.json"), "w", encoding="utf-8") as f:
