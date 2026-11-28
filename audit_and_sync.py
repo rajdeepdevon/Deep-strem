@@ -215,7 +215,7 @@ for uid, ver_list in sorted(candidates.items()):
         try:
             cs3_bytes = fetch_bytes(cs3_url, timeout=35)
             _nlow = p.get("name", "").strip().lower()
-            if "faisal0786/desi" in plist_url.lower() and "vega" in _nlow:
+            if "faisal0786/desi" in plist_url.lower() and ("vega" in _nlow or "vegamovies" in p.get("internalName", "").lower()):
                 uid = "vegamovies_desi"
                 p["name"] = "VegaMovies (Desi)"
                 p["internalName"] = "VegaMoviesDesi"
