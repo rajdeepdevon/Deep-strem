@@ -158,6 +158,8 @@ for base_repo_url in cfg["repos"]:
                                 uid = "moviebox_desi"
                                 p["name"] = "MovieBox (Desi)"
                                 p["internalName"] = "MovieBoxDesi"
+                            elif "Faisal0786/Desi" in plist_url and name_low == "streamhubone":
+                                uid = "streamhubone"
                             elif "NivinCNC" in plist_url and name_low == "movieboxproviderin":
                                 uid = "moviebox_cnc"
                                 p["name"] = "MovieBox (CNC India)"
@@ -166,35 +168,12 @@ for base_repo_url in cfg["repos"]:
                                 uid = "cnc_verse"
                             elif "NivinCNC" in plist_url and name_low == "sktechprovider":
                                 uid = "sktechprovider"
-                            elif "Faisal0786/Desi" in plist_url and name_low == "streamhubone":
-                                uid = "streamhubone"
                             elif "rajdeepdevon/Forked" in plist_url:
                                 uid = "vegamovies_raghav"
                                 p["name"] = "VegaMovies (Raghav)"
                                 p["internalName"] = "VegaMovies"
-                        elif "Faisal0786/Desi" in plist_url and p.get("name", "").strip().lower() == "vegamovies":
-                            uid = "vegamovies_desi"
-                            p = dict(p)
-                            p["name"] = "VegaMovies (Desi)"
-                            p["internalName"] = "VegaMoviesDesi"
-                        elif "Faisal0786/Desi" in plist_url and p.get("name", "").strip().lower() == "moviebox":
-                            uid = "moviebox_desi"
-                            p = dict(p)
-                            p["name"] = "MovieBox (Desi)"
-                            p["internalName"] = "MovieBoxDesi"
-                        else:
-                            continue
-                        if "nivincnc" in _purl and _nlow == "movieboxproviderin":
-                            uid = "moviebox_cnc"
-                            p = dict(p)
-                            p["name"] = "MovieBox (CNC India)"
-                            p["internalName"] = "MovieBoxProviderIN"
-                        elif "nivincnc" in _purl and _nlow == "cnc verse":
-                            uid = "cnc_verse"
-                        elif "nivincnc" in _purl and _nlow == "sktechprovider":
-                            uid = "sktechprovider"
-                        elif "faisal0786/desi" in _purl and _nlow == "streamhubone":
-                            uid = "streamhubone"
+                            else:
+                                continue
                         ver = int(p.get("version", 0) or 0)
                         candidates.setdefault(uid, []).append((ver, p, plist_url))
                         matched_here += 1
@@ -235,27 +214,9 @@ for uid, ver_list in sorted(candidates.items()):
         cs3_url = urllib.parse.quote(urllib.parse.urljoin(plist_url, raw_cs3_url), safe=":/?&=%#@+~")
         try:
             cs3_bytes = fetch_bytes(cs3_url, timeout=35)
-            _nlow_chk = p.get("name", "").strip().lower()
-            _purl_chk = plist_url.lower()
-            if "faisal0786/desi" in _purl_chk and _nlow_chk == "vegamovies":
-                uid = "vegamovies_desi"
-                p = dict(p)
-                p["name"] = "VegaMovies (Desi)"
-                p["internalName"] = "VegaMoviesDesi"
-            elif "faisal0786/desi" in _purl_chk and _nlow_chk == "moviebox":
-                uid = "moviebox_desi"
-                p = dict(p)
-                p["name"] = "MovieBox (Desi)"
-                p["internalName"] = "MovieBoxDesi"
-            elif "nivincnc" in _purl_chk and _nlow_chk == "movieboxproviderin":
-                uid = "moviebox_cnc"
-                p = dict(p)
-                p["name"] = "MovieBox (CNC India)"
-                p["internalName"] = "MovieBoxProviderIN"
-
-if uid == "vegamovies_raghav":
+            if uid == "vegamovies_raghav":
                 is_clean, reason = True, "Trusted personal Forked build"
-            elif uid in ("vegamovies_desi", "moviebox_desi", "moviebox_cnc", "cnc_verse", "cnc verse", "sktechprovider", "streamhubone"):
+            elif uid in ("vegamovies_desi", "moviebox_desi", "moviebox_cnc", "cnc_verse", "sktechprovider", "streamhubone"):
                 cs3_bytes = neutralize_desi_cs3(cs3_bytes, p["internalName"])
                 is_clean, reason = True, "Smali popup-neutralized GOAT build"
             else:

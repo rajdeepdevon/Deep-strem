@@ -1,6 +1,6 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-11-28 13:34 UTC
-- **Active Clean Mirrored Plugins:** 31
+- **Last Sync:** 2026-11-28 15:50 UTC
+- **Active Clean Mirrored Plugins:** 29
 
 ## Active Extensions
 - `CineStream` (v487)
@@ -18,6 +18,7 @@
 - `Multimovies` (v51)
 - `StreamHubOne` (v91)
 - `WatchWrestling` (v19)
+- `MovieBox` (v14)
 - `Wcoflix` (v10)
 - `EclipsiaAnime` (v12)
 - `Subsplease` (v4)
@@ -30,9 +31,6 @@
 - `KmMovies` (v4)
 - `ReelFren` (v5)
 - `OnShort` (v4)
-- `CNC Verse` (v116)
-- `MovieBox (CNC India)` (v57)
-- `MovieBox (Desi)` (v14)
 - `SKTechProvider` (v65)
 
 ## Blocked Popups / Unsafe Updates
@@ -43,6 +41,7 @@
 - **CastleTvProvider (v48)**: Blocked keyword: keep it alive
 - **CineTvProvider (v37)**: Blocked keyword: keep it alive
 - **ClownIPTVProvider (v2)**: Blocked keyword: keep it alive
+- **CNC Verse (v116)**: Blocked keyword: keep it alive
 - **CNC Verse Mobile (v14)**: Blocked keyword: keep it alive
 - **CricifyProvider (v78)**: Blocked keyword: keep it alive
 - **DaddyLiveProvider (v8)**: Blocked keyword: keep it alive
@@ -51,6 +50,7 @@
 - **LivXowProvider (v27)**: Blocked keyword: keep it alive
 - **MovieBox (v96)**: Blocked Dialog+Funding: buymeacoffee
 - **MovieBoxProvider (v55)**: Blocked keyword: keep it alive
+- **MovieBoxProviderIN (v57)**: Blocked keyword: keep it alive
 - **PlayZTVProvider (v49)**: Blocked keyword: keep it alive
 - **SonyLIVProvider (v2)**: Blocked keyword: keep it alive
 - **SportzxProvider (v33)**: Blocked keyword: keep it alive
