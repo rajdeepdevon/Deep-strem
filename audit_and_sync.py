@@ -235,7 +235,7 @@ for uid, ver_list in sorted(candidates.items()):
         cs3_url = urllib.parse.quote(urllib.parse.urljoin(plist_url, raw_cs3_url), safe=":/?&=%#@+~")
         try:
             cs3_bytes = fetch_bytes(cs3_url, timeout=35)
-                        _nlow_chk = p.get("name", "").strip().lower()
+            _nlow_chk = p.get("name", "").strip().lower()
             _purl_chk = plist_url.lower()
             if "faisal0786/desi" in _purl_chk and _nlow_chk == "vegamovies":
                 uid = "vegamovies_desi"
