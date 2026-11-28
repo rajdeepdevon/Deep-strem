@@ -1,7 +1,7 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-11-28 16:47 UTC
-- **Active Clean Mirrored Plugins:** 32
-- **Smali Shield Revision:** v2
+- **Last Sync:** 2026-11-28 17:22 UTC
+- **Active Clean Mirrored Plugins:** 35
+- **Smali Shield Revision:** v3
 
 ## Active Extensions
 - `VegaMovies (Raghav)` (v11)
@@ -11,6 +11,9 @@
 - `CNC Verse` (v116)
 - `SKTechProvider` (v65)
 - `StreamHubOne` (v91)
+- `JioTV` (v52)
+- `JioTVPlusProvider` (v2)
+- `DaddyLiveProvider` (v8)
 - `CineStream` (v487)
 - `NetMirror` (v10)
 - `IndStream` (v127)
@@ -47,9 +50,6 @@
 - **ClownIPTVProvider (v2)**: Blocked keyword: keep it alive
 - **CNC Verse Mobile (v14)**: Blocked keyword: keep it alive
 - **CricifyProvider (v78)**: Blocked keyword: keep it alive
-- **DaddyLiveProvider (v8)**: Blocked keyword: keep it alive
-- **JioTV (v52)**: Blocked keyword: t.me/
-- **JioTVPlusProvider (v2)**: Blocked keyword: keep it alive
 - **LivXowProvider (v27)**: Blocked keyword: keep it alive
 - **MovieBox (v96)**: Blocked keyword: t.me/
 - **MovieBoxProvider (v55)**: Blocked keyword: keep it alive

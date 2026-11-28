@@ -4,7 +4,7 @@ import json, urllib.request, urllib.parse, os, re, io, zipfile, datetime, hashli
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
 BUILDS_DIR = os.environ.get("BUILDS_DIR", "builds_out")
 REPO_OWNER = os.environ.get("GITHUB_REPOSITORY", "rajdeepdevon/Deep-strem")
-PATCHER_REV = 2
+PATCHER_REV = 3
 
 GOAT_PATCH_UIDS = (
     "vegamovies_raghav",
@@ -14,6 +14,9 @@ GOAT_PATCH_UIDS = (
     "cnc_verse",
     "sktechprovider",
     "streamhubone",
+    "jiotv",
+    "jiotvplusprovider",
+    "daddyliveprovider",
 )
 
 HARD_BLOCK_KEYWORDS = [
@@ -276,7 +279,7 @@ for fname in os.listdir(BUILDS_DIR):
 GOAT_ORDER = [
     "vegamovies", "vegamoviesraghav", "vegamoviesdesi",
     "movieboxproviderin", "movieboxdesi", "cncverse",
-    "sktechprovider", "streamhubone",
+    "sktechprovider", "streamhubone", "jiotv", "jiotvplusprovider", "daddyliveprovider",
     "cinestream", "netmirror", "indstream", "4khdhub", "hdhub4u",
     "streamed", "tvgarden", "livesports", "moviesdrive",
     "bollyflix", "moviesmod", "multimovies",
