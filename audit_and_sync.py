@@ -287,7 +287,7 @@ for _p in final_plugins:
     if os.path.exists(_fp):
         with open(_fp, "rb") as _bf:
             _raw = _bf.read()
-        _p["sha256"] = _hl.sha256(_raw).hexdigest()
+        _p.pop("sha256", None)
         _p["fileSize"] = len(_raw)
 # --- EXACT SHA256 & FILESIZE SYNC END ---
 final_plugins.sort(key=_goat_rank)
