@@ -35,7 +35,7 @@ POPUP_TRIGGER_KEYWORDS = (
 )
 
 DEDICATED_POPUP_CLASS_RE = re.compile(
-    r"(donation|supportdialog|promodialog|telegramdialog|discorddialog|buymeacoffee|sponsorpopup|adpopup|monetiz)",
+    r"(donation|supportdialog|promodialog|telegramdialog|discorddialog|buymeacoffee|sponsorpopup|adpopup|monetiz|announcer|desiextensionpopup|extensionpopup)",
     re.I,
 )
 
@@ -119,7 +119,7 @@ def ensure_smali_tools():
 
 
 def verify_dex_integrity(dex_bytes: bytes):
-    if len(dex_bytes) < 64 or not dex_bytes[:8].startswith(b"dex\n03"):
+    if len(dex_bytes) < 112 or dex_bytes[:4] != b"dex\n" or dex_bytes[4:7] not in (b"035", b"037", b"038", b"039", b"040", b"041"):
         raise ValueError("Invalid Android DEX magic header")
     stored_adler = struct.unpack("<I", dex_bytes[8:12])[0]
     calc_adler = zlib.adler32(dex_bytes[12:]) & 0xFFFFFFFF

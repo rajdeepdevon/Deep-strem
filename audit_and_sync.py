@@ -4,7 +4,7 @@ import json, urllib.request, urllib.parse, os, re, io, zipfile, datetime, hashli
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
 BUILDS_DIR = os.environ.get("BUILDS_DIR", "builds_out")
 REPO_OWNER = os.environ.get("GITHUB_REPOSITORY", "rajdeepdevon/Deep-strem")
-PATCHER_REV = 3
+PATCHER_REV = 4
 
 GOAT_PATCH_UIDS = (
     "vegamovies_raghav",
@@ -12,11 +12,9 @@ GOAT_PATCH_UIDS = (
     "moviebox_desi",
     "moviebox_cnc",
     "cnc_verse",
-    "sktechprovider",
     "streamhubone",
     "jiotv",
     "jiotvplusprovider",
-    "daddyliveprovider",
 )
 
 HARD_BLOCK_KEYWORDS = [
@@ -134,6 +132,7 @@ if os.path.exists(old_plugins_path):
     except Exception:
         pass
 
+open("/tmp/elite_cache.json", "w", encoding="utf-8").write(json.dumps({"prev_patcher_rev": prev_patcher_rev, "patcher_rev": PATCHER_REV, "plugins": old_plugins}))
 candidates = {}
 blocked_logs = []
 repo_errors = []
@@ -163,7 +162,7 @@ for base_repo_url in cfg["repos"]:
                     if isinstance(p, dict) and matches_favorite(p):
                         p = dict(p)
                         uid = norm(p.get("internalName") or p.get("name"))
-                        if not uid or uid in ("kisskh", "footreplays", "eclipsiabdix"):
+                        if not uid or uid in ("kisskh", "footreplays", "eclipsiabdix", "wcoflix", "watchwrestling", "daddyliveprovider", "daddylive", "tvgarden", "tamiltoon", "subsplease", "sktechprovider", "reelfren", "streamed", "livesports"):
                             continue
                         if uid == "vegamovies":
                             if "Faisal0786/Desi" in plist_url:
@@ -272,8 +271,9 @@ if repo_errors:
             active_files.add(safe_fname)
             print(f"[OUTAGE SHIELD] Preserved cached {old_p.get('name')} during upstream outage")
 
+_ELITE_KEEP = {"HiAnime.cs3", "MovieBoxPhisher.cs3", "StreamPlay.cs3", "SuperStream.cs3", "UHDmoviesProvider.cs3", "VegaMoviesPhisher.cs3", "WatchDrama.cs3"}
 for fname in os.listdir(BUILDS_DIR):
-    if fname.endswith(".cs3") and fname not in active_files:
+    if fname.endswith(".cs3") and fname not in active_files and fname not in _ELITE_KEEP:
         os.remove(os.path.join(BUILDS_DIR, fname))
 
 GOAT_ORDER = [
@@ -363,6 +363,20 @@ for _p in _dedup_map.values():
                 if not any(n == "resources.arsc" or n.startswith("res/") for n in _znames):
                     print(f"[SHIELD DROP - MISSING RESOURCES] {_p.get('name')}")
                     continue
+            _repack = None
+            if (_mf.get("name") != _p.get("internalName")) or any(_zi.flag_bits & 0x08 for _zi in _z.infolist()):
+                _repack = {_n: _z.read(_n) for _n in _znames}
+                _mf["name"] = _p.get("internalName") or _mf.get("name")
+                _repack["manifest.json"] = json.dumps(_mf, separators=(",", ":")).encode("utf-8")
+        if _repack is not None:
+            _ob = io.BytesIO()
+            with zipfile.ZipFile(_ob, "w", zipfile.ZIP_DEFLATED) as _zo:
+                for _n, _d in _repack.items():
+                    _zo.writestr(_n, _d)
+            _raw_bytes = _ob.getvalue()
+            with open(_fpath, "wb") as _wf:
+                _wf.write(_raw_bytes)
+            print(f"[NORMALIZED ZIP/MF] {_p.get('name')}")
     except Exception as _ex:
         print(f"[SHIELD DROP - ART/ZIP FAIL] {_p.get('name')}: {_ex}")
         continue
