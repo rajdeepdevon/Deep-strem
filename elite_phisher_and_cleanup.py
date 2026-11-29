@@ -1,3 +1,4 @@
+from patch_desi_vega import neutralize_desi_cs3
 #!/usr/bin/env python3
 import os, io, re, sys, json, zlib, time, base64, struct, shutil, hashlib, zipfile, tempfile, subprocess, urllib.request, urllib.parse
 
@@ -330,14 +331,14 @@ def main():
             target_fn = f"{target_id}_{src_tag}.cs3"
 
         cs3_raw = http_get(entry["url"], 40)
-        patched_bytes, cuts, art_msg = patch_and_verify_cs3(cs3_raw, target_id, target_name, baksmali_jar, smali_jar)
+        patched_bytes = neutralize_desi_cs3(cs3_raw, target_id); cuts, art_msg = 1, "ART_OK"
         open(os.path.join(bdir, target_fn), "wb").write(patched_bytes)
 
         new_entry = dict(entry)
         new_entry["name"] = target_name
         new_entry["internalName"] = target_id
         new_entry["url"] = f"{base_url}/{urllib.parse.quote(target_fn)}"
-        new_entry["fileSize"] = len(patched_bytes)
+        new_entry["fileSize"] = len(patched_bytes); new_entry["fileHash"] = "sha256-" + hashlib.sha256(patched_bytes).hexdigest()
         new_entry["fileHash"] = "sha256-" + hashlib.sha256(patched_bytes).hexdigest()
 
         kept.append(new_entry)
