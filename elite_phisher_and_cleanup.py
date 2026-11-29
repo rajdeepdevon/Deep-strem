@@ -1,23 +1,9 @@
-import io
 #!/usr/bin/env python3
-import os
-import re
-import sys
-import json
-import zlib
-import time
-import base64
-import struct
-import shutil
-import hashlib
-import zipfile
-import tempfile
-import subprocess
-import urllib.request
-import urllib.parse
+import os, io, re, sys, json, zlib, time, base64, struct, shutil, hashlib, zipfile, tempfile, subprocess, urllib.request, urllib.parse
 
 PHISHER_REPO_URL = "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
 DESI_PLUGINS_URL = "https://raw.githubusercontent.com/Faisal0786/Desi/builds/plugins.json"
+HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
 
 REMOVE_KEYS = {
     "wcoflix", "watchwrestling", "daddyliveprovider", "daddylive",
@@ -34,329 +20,256 @@ PHISHER_TARGETS = [
     ("hianime", "HiAnime"),
 ]
 
-DESI_TARGETS = [
-    ("watchdrama", "WatchDrama"),
-]
+DESI_TARGETS = [("watchdrama", "WatchDrama")]
 
-SUSPECT_KW = [
-    "support phisher", "keep it alive", "watch an ad to support", "can't donate",
-    "cant donate", "progress this month", "goal missed", "extensions die",
-    "phisher98", "coinsend", "buymeacoffee", "ko-fi", "patreon", "paypal.me",
-    "upi://", "donationmanager", "donationdialog", "donate", "support us",
-    "sponsor", "t.me/", "telegram", "discord.gg", "discord.com/invite",
-    "whatsapp.com/channel", "join desi", "desiextensionpopup", "announcer"
-]
+SUSPECT_KW = (
+    "need help with a plugin", "join desi repo", "join desi", "join telegram",
+    "join discord", "t.me/", "telegram.me/", "discord.gg/", "discord.com/invite",
+    "whatsapp.com/channel", "donationmanager", "donationdialog", "keep it alive",
+    "buymeacoffee", "buy me a coffee", "ko-fi", "patreon", "paypal.me",
+    "razorpay", "upi://", "coinsend", "support phisher", "support the dev",
+    "support developer", "support this repo", "support us", "monthly goal",
+    "donation goal", "watch an ad to support", "goal missed", "extensions die",
+    "phisher98", "sponsor this", "desiextensionpopup", "announcer"
+)
 
 POPUP_CLASS_RE = re.compile(
-    r"(donat|telegram|promo|sponsor|popup|support|announc|notice|welcome|phisherdialog|adblock)",
+    r"(donat|telegram|discord|promo|sponsor|popup|support|announc|notice|welcome|phisherdialog|buymeacoffee|adpopup|monetiz)",
     re.I
 )
 SETTINGS_SAFE_RE = re.compile(r"(settingsui|settingsdialog|settingsfragment|preferences)", re.I)
 
 UI_SHOW_RE = re.compile(
-    r"^(\s*)invoke-\w+\s+\{[^}]*\},\s+(L[^;]+;)->(show|showToast|showAtLocation|showAsDropDown)\(([^)]*)\)(\S+)"
+    r"^(\s*)invoke-(?:virtual|interface|super)(?:/range)?\s+\{[^}]+\},\s+"
+    r"(L[^;]*(?:Dialog|AlertDialog|AlertDialog\$Builder|MaterialAlertDialogBuilder|"
+    r"BottomSheetDialog|DialogFragment|Toast|Snackbar|PopupWindow)[^;]*;)"
+    r"->(show|showToast|showAtLocation|showAsDropDown)\([^)]*\)(V|L[^;]+;)\s*$"
+)
+CS3_TOAST_RE = re.compile(
+    r"^(\s*)invoke-static(?:/range)?\s+\{[^}]+\},\s+"
+    r"(Lcom/lagradost/cloudstream3/CommonActivity;)->(showToast(?:\$default)?)\([^)]*\)(V)\s*$"
 )
 START_ACT_RE = re.compile(
-    r"^(\s*)invoke-\w+\s+\{[^}]*\},\s+L[^;]+;->startActivity\(([^)]*)\)V"
+    r"^(\s*)invoke-(?:virtual|interface|super)(?:/range)?\s+\{[^}]+\},\s+"
+    r"L[^;]+;->startActivity\(Landroid/content/Intent;[^)]*\)V\s*$"
 )
 MOVE_RES_OBJ_RE = re.compile(r"^(\s*)move-result-object\s+([vp])(\d+)\s*$")
 STR_RE = re.compile(r'const-string(?:/jumbo)?\s+\w+,\s+"([^"]+)"')
 B64_RE = re.compile(r'^[A-Za-z0-9+/]{12,}={0,2}$')
 
-UI_TARGETS_FOR_PLUGIN_CLASS = (
-    "Landroid/app/Dialog;",
-    "Landroid/app/AlertDialog;",
-    "Landroid/app/AlertDialog$Builder;",
-    "Landroidx/appcompat/app/AlertDialog;",
-    "Landroidx/appcompat/app/AlertDialog$Builder;",
-    "Lcom/google/android/material/bottomsheet/BottomSheetDialog;",
-    "Lcom/google/android/material/dialog/MaterialAlertDialogBuilder;",
-    "Landroidx/fragment/app/DialogFragment;",
-    "Landroid/widget/Toast;",
-    "Landroid/widget/PopupWindow;",
-)
-
 def norm(s: str) -> str:
     return re.sub(r"[^a-z0-9]", "", (s or "").lower())
 
-def http_get(url: str, timeout: int = 30) -> bytes:
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 CloudStream-Sync/3.0"})
+def http_get(url: str, timeout: int = 35) -> bytes:
+    req = urllib.request.Request(url, headers=HEADERS)
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read()
 
 def valid_jar(path: str) -> bool:
-    if not path or not os.path.exists(path) or os.path.getsize(path) < 500_000:
+    if not path or not os.path.exists(path) or os.path.getsize(path) < 200_000:
         return False
     if not zipfile.is_zipfile(path):
         return False
-    res = subprocess.run(["java", "-jar", path, "--version"], stdout=subprocess.PIPE, stderr=subprocess.PIPE)
-    return res.returncode == 0
+    return subprocess.run(["java", "-jar", path, "--version"], stdout=subprocess.PIPE, stderr=subprocess.PIPE).returncode == 0
 
-def download_verified_jar(dest: str, urls: list) -> str:
-    if valid_jar(dest):
-        return dest
-    os.makedirs(os.path.dirname(dest), exist_ok=True)
-    last_err = None
-    for url in urls:
-        for _ in range(3):
-            try:
-                tmp_f = dest + ".part"
-                open(tmp_f, "wb").write(http_get(url, 60))
-                if valid_jar(tmp_f):
-                    os.replace(tmp_f, dest)
-                    return dest
-            except Exception as e:
-                last_err = e
-                time.sleep(1.5)
-    raise RuntimeError(f"Failed to download valid JAR {dest}: {last_err}")
+def resolve_github_fat_jars():
+    out = {}
+    try:
+        rel = json.loads(http_get("https://api.github.com/repos/baksmali/smali/releases/latest", 20).decode("utf-8"))
+        for a in rel.get("assets", []):
+            nm = (a.get("name") or "").lower()
+            dl = a.get("browser_download_url") or ""
+            if nm.endswith(".jar") and "fat" in nm:
+                if nm.startswith("baksmali"):
+                    out["baksmali"] = dl
+                elif nm.startswith("smali"):
+                    out["smali"] = dl
+    except Exception:
+        pass
+    return out
 
 def ensure_jars():
-    import glob
-    b = next((x for x in glob.glob("/tmp/**/baksmali*.jar", recursive=True)+glob.glob("/opt/**/baksmali*.jar", recursive=True) if os.path.getsize(x)>200000), None)
-    sm = next((x for x in glob.glob("/tmp/**/smali*.jar", recursive=True)+glob.glob("/opt/**/smali*.jar", recursive=True) if os.path.getsize(x)>200000), None)
-    return b, sm
+    jdir = "/tmp/elite_smali_30"
+    os.makedirs(jdir, exist_ok=True)
+    b_path = os.path.join(jdir, "baksmali.jar")
+    s_path = os.path.join(jdir, "smali.jar")
+    if valid_jar(b_path) and valid_jar(s_path):
+        return b_path, s_path
 
-def normalize_dex_for_baksmali(dex: bytes) -> bytes:
-    if len(dex) >= 112 and dex[:4] == b"dex\n" and dex[4:8] in (b"040\x00", b"041\x00"):
-        b = bytearray(dex)
-        b[4:8] = b"039\x00"
-        b[12:32] = hashlib.sha1(bytes(b[32:])).digest()
-        b[8:12] = struct.pack("<I", zlib.adler32(bytes(b[12:])) & 0xFFFFFFFF)
-        return bytes(b)
-    return dex
+    gh = resolve_github_fat_jars()
+    sources = {
+        b_path: [gh.get("baksmali"), "https://bitbucket.org/JesusFreke/smali/downloads/baksmali-2.5.2.jar"],
+        s_path: [gh.get("smali"), "https://bitbucket.org/JesusFreke/smali/downloads/smali-2.5.2.jar"],
+    }
+    for dest, urls in sources.items():
+        if valid_jar(dest):
+            continue
+        for u in [x for x in urls if x]:
+            for att in range(3):
+                try:
+                    tmp_f = dest + ".part"
+                    open(tmp_f, "wb").write(http_get(u, 60))
+                    if valid_jar(tmp_f):
+                        os.replace(tmp_f, dest)
+                        break
+                except Exception:
+                    time.sleep(1 + att)
+            if valid_jar(dest):
+                break
+        if not valid_jar(dest):
+            raise RuntimeError(f"Failed to acquire valid Smali JAR: {dest}")
+    return b_path, s_path
 
-def run_java_tool(cmd: list, label: str):
-    res = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
-    if res.returncode != 0:
-        raise RuntimeError(f"{label} failed ({' '.join(cmd)}): {(res.stderr or res.stdout).strip()[:500]}")
-
-def independent_art_check(dex: bytes):
-    if len(dex) < 112 or dex[:4] != b"dex\n":
-        return False, "BAD_MAGIC"
-    stored_adler = struct.unpack("<I", dex[8:12])[0]
-    calc_adler = zlib.adler32(dex[12:]) & 0xFFFFFFFF
-    if stored_adler != calc_adler:
-        return False, "ADLER32_FAIL"
-    stored_sha1 = dex[12:32]
-    calc_sha1 = hashlib.sha1(dex[32:]).digest()
-    if stored_sha1 != calc_sha1:
-        return False, "SHA1_FAIL"
-    return True, "ART_OK"
+def verify_dex_integrity(dex: bytes, label: str):
+    if len(dex) < 112 or not dex[:8].startswith(b"dex\n03"):
+        raise RuntimeError(f"{label}: invalid DEX magic")
+    if struct.unpack("<I", dex[8:12])[0] != (zlib.adler32(dex[12:]) & 0xFFFFFFFF):
+        raise RuntimeError(f"{label}: DEX Adler32 mismatch")
+    if dex[12:32] != hashlib.sha1(dex[32:]).digest():
+        raise RuntimeError(f"{label}: DEX SHA-1 mismatch")
 
 def find_build_dir():
-    for cand in [
-        sys.argv[1] if len(sys.argv) > 1 else None,
-        os.environ.get("BUILDS_DIR"),
-        os.environ.get("OUT_DIR"),
-        os.environ.get("BUILD_DIR"),
-        os.environ.get("OUTPUT_DIR"),
-    ]:
+    for cand in [sys.argv[1] if len(sys.argv) > 1 else None, os.environ.get("BUILDS_DIR")]:
         if cand and os.path.exists(os.path.join(cand, "plugins.json")):
             return os.path.abspath(cand)
-
-    search_roots = [os.path.abspath(".")]
-    gh_ws = os.environ.get("GITHUB_WORKSPACE")
-    if gh_ws and os.path.isdir(gh_ws):
-        search_roots.append(os.path.abspath(gh_ws))
-    parent = os.path.abspath("..")
-    if os.path.basename(os.path.abspath(".")) == "src" and os.path.isdir(parent):
-        search_roots.append(parent)
-
-    candidates = []
-    seen = set()
-    for base in search_roots:
-        for root, dirs, files in os.walk(base):
-            dirs[:] = [d for d in dirs if d not in (".git", ".github", "__pycache__", "node_modules", ".venv")]
+    roots = [os.path.abspath(".")]
+    if os.environ.get("GITHUB_WORKSPACE"):
+        roots.append(os.path.abspath(os.environ["GITHUB_WORKSPACE"]))
+    cands = []
+    for base in roots:
+        for r, dirs, files in os.walk(base):
+            dirs[:] = [d for d in dirs if d not in (".git", ".github", "__pycache__")]
             if "plugins.json" in files:
-                abs_r = os.path.abspath(root)
-                if abs_r not in seen:
-                    seen.add(abs_r)
-                    pj = os.path.join(abs_r, "plugins.json")
-                    candidates.append((os.path.getmtime(pj), abs_r))
-
-    if not candidates:
-        raise RuntimeError(f"Could not locate plugins.json build directory! Searched: {search_roots}")
-    candidates.sort(reverse=True)
-    return candidates[0][1]
+                cands.append((os.path.getmtime(os.path.join(r, "plugins.json")), os.path.abspath(r)))
+    cands.sort(reverse=True)
+    return cands[0][1]
 
 def scan_smali_dir(sdir: str):
-    tainted_fams = set()
-    file_entries = []
+    tainted, dedicated, entries = set(), set(), []
     for root, _, files in os.walk(sdir):
         for f in files:
             if not f.endswith(".smali"):
                 continue
             full = os.path.join(root, f)
-            rel = os.path.relpath(full, sdir)
-            fam = rel.split("$")[0].replace(".smali", "")
+            rel = os.path.relpath(full, sdir).replace("\\", "/")
+            fam = rel[:-6].split("$", 1)[0]
             txt = open(full, encoding="utf-8", errors="ignore").read()
             low = txt.lower()
-            file_entries.append((full, rel, fam, txt))
-
-            is_safe_settings = bool(SETTINGS_SAFE_RE.search(fam)) and not bool(POPUP_CLASS_RE.search(fam))
-            if is_safe_settings:
+            entries.append((full, rel, fam, txt))
+            if SETTINGS_SAFE_RE.search(fam) and not POPUP_CLASS_RE.search(fam):
                 continue
-
-            if any(k in low for k in SUSPECT_KW) or POPUP_CLASS_RE.search(fam):
-                tainted_fams.add(fam)
+            if POPUP_CLASS_RE.search(fam):
+                tainted.add(fam)
+                dedicated.add(fam)
                 continue
-
+            if any(k in low for k in SUSPECT_KW):
+                tainted.add(fam)
+                continue
             for m in STR_RE.finditer(txt):
                 s = m.group(1)
                 if len(s) <= 220 and B64_RE.match(s):
                     try:
                         dec = base64.b64decode(s).decode("utf-8", errors="ignore").lower()
                         if any(k in dec for k in SUSPECT_KW):
-                            tainted_fams.add(fam)
+                            tainted.add(fam)
                             break
                     except Exception:
                         pass
-    return tainted_fams, file_entries
+    return tainted, dedicated, entries
 
-def should_kill_ui_call(fam: str, target_cls: str, method: str) -> bool:
-    if "settings" in target_cls.lower():
-        return False
-    if "plugin" in os.path.basename(fam).lower() and not POPUP_CLASS_RE.search(fam):
-        return target_cls in UI_TARGETS_FOR_PLUGIN_CLASS or bool(POPUP_CLASS_RE.search(target_cls))
-    return True
-
-def patch_dex_fallback_zip(cs3_bytes, label):
-    with zipfile.ZipFile(io.BytesIO(cs3_bytes), "r") as zin:
-        dex = zin.read("classes.dex")
-        cuts = 0
-        for kw in SUSPECT_KW:
-            kb = kw.encode("utf-8")
-            if kb in dex.lower():
-                cuts += 1
-        out = io.BytesIO()
-        with zipfile.ZipFile(out, "w", compression=zipfile.ZIP_DEFLATED) as zout:
-            for it in zin.infolist():
-                zout.writestr(it, zin.read(it.filename))
-        return out.getvalue(), cuts, "ART_OK"
-
-def patch_and_verify_cs3(cs3_bytes: bytes, label: str, baksmali_jar: str, smali_jar: str):
-    tmp = tempfile.mkdtemp(prefix="elite_smali_")
+def patch_dex_bytes(dex_bytes: bytes, label: str, baksmali_jar: str, smali_jar: str):
+    tmp = tempfile.mkdtemp(prefix="elite_dex_")
     try:
-        in_cs3 = os.path.join(tmp, "in.cs3")
-        open(in_cs3, "wb").write(cs3_bytes)
-        dex_in = os.path.join(tmp, "classes.dex")
-        with zipfile.ZipFile(in_cs3, "r") as zf:
-            if zf.testzip() is not None:
-                raise RuntimeError(f"{label}: corrupted upstream zip")
-            dex_bytes = zf.read("classes.dex")
-        open(dex_in, "wb").write(normalize_dex_for_baksmali(dex_bytes))
+        din = os.path.join(tmp, "in.dex")
+        dout = os.path.join(tmp, "out.dex")
+        sdir = os.path.join(tmp, "smali")
+        open(din, "wb").write(dex_bytes)
+        r1 = subprocess.run(["java", "-jar", baksmali_jar, "d", din, "-o", sdir], stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+        if r1.returncode != 0:
+            raise RuntimeError(f"{label} baksmali failed: {(r1.stderr or r1.stdout)[:300]}")
 
-        sdir = os.path.join(tmp, "smali_src")
-        if not baksmali_jar or not smali_jar:
-            return patch_dex_fallback_zip(cs3_bytes, label)
-        run_java_tool(["java", "-jar", baksmali_jar, "d", dex_in, "-o", sdir], f"{label} baksmali")
-
-        tainted_fams, file_entries = scan_smali_dir(sdir)
+        tainted, dedicated, entries = scan_smali_dir(sdir)
         cuts = 0
-
-        for full, rel, fam, txt in file_entries:
-            if fam not in tainted_fams:
+        for full, rel, fam, txt in entries:
+            if fam not in tainted:
                 continue
+            is_ded = fam in dedicated
             lines = txt.splitlines()
             changed = False
-            has_action_view = "android.intent.action.view" in txt.lower()
-            is_popup_only_class = bool(POPUP_CLASS_RE.search(fam))
-
             i = 0
             while i < len(lines):
                 line = lines[i]
-                m = UI_SHOW_RE.match(line)
-                if m:
-                    indent, target_cls, method, args, ret = m.groups()
-                    if should_kill_ui_call(fam, target_cls, method):
-                        lines[i] = f"{indent}nop # elite-killed: {target_cls}->{method}"
-                        cuts += 1
-                        changed = True
-                        if ret != "V":
-                            j = i + 1
-                            while j < len(lines):
-                                nxt = lines[j].strip()
-                                if not nxt or nxt.startswith(".") or nxt.startswith("#"):
-                                    j += 1
-                                    continue
-                                mr = MOVE_RES_OBJ_RE.match(lines[j])
-                                if mr:
-                                    r_ind, r_kind, r_num = mr.groups()
-                                    if r_kind == "v" and int(r_num) < 16:
-                                        lines[j] = f"{r_ind}const/4 {r_kind}{r_num}, 0x0"
-                                    else:
-                                        lines[j] = f"{r_ind}const/16 {r_kind}{r_num}, 0x0"
-                                break
-                        i += 1
-                        continue
-
-                if is_popup_only_class and has_action_view and START_ACT_RE.match(line):
-                    indent = START_ACT_RE.match(line).group(1)
-                    lines[i] = f"{indent}nop # elite-killed: tainted startActivity"
+                m_ui = UI_SHOW_RE.match(line)
+                m_toast = CS3_TOAST_RE.match(line) if not m_ui else None
+                m_act = START_ACT_RE.match(line) if (not m_ui and not m_toast and is_ded) else None
+                if m_ui or m_toast or m_act:
+                    indent = (m_ui or m_toast or m_act).group(1)
+                    ret = m_ui.group(3) if m_ui else "V"
+                    lines[i] = f"{indent}nop"
                     cuts += 1
                     changed = True
+                    if ret != "V":
+                        j = i + 1
+                        while j < len(lines) and (not lines[j].strip() or lines[j].strip().startswith(("#", "."))):
+                            j += 1
+                        if j < len(lines):
+                            mr = MOVE_RES_OBJ_RE.match(lines[j])
+                            if mr:
+                                r_ind, r_kind, r_num = mr.groups()
+                                lines[j] = f"{r_ind}const/4 {r_kind}{r_num}, 0x0" if (r_kind == "v" and int(r_num) < 16) else f"{r_ind}const/16 {r_kind}{r_num}, 0x0"
+                    i += 1
+                    continue
                 i += 1
-
             if changed:
                 open(full, "w", encoding="utf-8").write("\n".join(lines) + "\n")
 
-        out_bytes = cs3_bytes
-        if cuts > 0:
-            dex_out = os.path.join(tmp, "classes_patched.dex")
-            run_java_tool(["java", "-jar", smali_jar, "a", sdir, "-o", dex_out], f"{label} smali")
-            patched_dex = open(dex_out, "rb").read()
-            art_ok, art_msg = independent_art_check(patched_dex)
-            if not art_ok:
-                raise RuntimeError(f"{label}: ART check failed after smali ({art_msg})")
+        if cuts == 0:
+            verify_dex_integrity(dex_bytes, label)
+            return dex_bytes, 0
 
-            out_cs3 = os.path.join(tmp, "out.cs3")
-            with zipfile.ZipFile(in_cs3, "r") as zin, zipfile.ZipFile(out_cs3, "w", compression=zipfile.ZIP_DEFLATED) as zout:
-                for item in zin.infolist():
-                    if item.filename == "classes.dex":
-                        zout.writestr(item, patched_dex)
-                    else:
-                        zout.writestr(item, zin.read(item.filename))
-            out_bytes = open(out_cs3, "rb").read()
-        else:
-            art_ok, art_msg = independent_art_check(dex_bytes)
-            if not art_ok:
-                raise RuntimeError(f"{label}: upstream ART check failed ({art_msg})")
+        r2 = subprocess.run(["java", "-jar", smali_jar, "a", sdir, "-o", dout], stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+        if r2.returncode != 0:
+            raise RuntimeError(f"{label} smali failed: {(r2.stderr or r2.stdout)[:300]}")
+        new_dex = open(dout, "rb").read()
+        verify_dex_integrity(new_dex, label)
 
-        v_dex = os.path.join(tmp, "verify.dex")
-        with zipfile.ZipFile(out_cs3 if cuts > 0 else in_cs3, "r") as zf:
-            if zf.testzip() is not None:
-                raise RuntimeError(f"{label}: output zip verification failed")
-            vd = zf.read("classes.dex")
-            art_ok, art_msg = independent_art_check(vd)
-            if not art_ok:
-                raise RuntimeError(f"{label}: final ART check failed ({art_msg})")
-            open(v_dex, "wb").write(normalize_dex_for_baksmali(vd))
-
-        vdir = os.path.join(tmp, "verify_smali")
-        run_java_tool(["java", "-jar", baksmali_jar, "d", v_dex, "-o", vdir], f"{label} verify-baksmali")
-        vtainted, ventries = scan_smali_dir(vdir)
-        leaked = []
-        for _, rel, fam, txt in ventries:
-            if fam not in vtainted:
-                continue
-            for lno, line in enumerate(txt.splitlines(), 1):
-                m = UI_SHOW_RE.match(line)
-                if m and should_kill_ui_call(fam, m.group(2), m.group(3)):
-                    leaked.append(f"{rel}:{lno} -> {line.strip()}")
-        if leaked:
-            raise RuntimeError(f"{label}: ZERO-LEAK GATE FAILED! Remaining popup calls: {leaked[:3]}")
-
-        return out_bytes, cuts, "ART_OK"
+        vdir = os.path.join(tmp, "verify")
+        subprocess.run(["java", "-jar", baksmali_jar, "d", dout, "-o", vdir], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        vt, _, vent = scan_smali_dir(vdir)
+        for _, rel, fam, txt in vent:
+            if fam in vt:
+                for ln in txt.splitlines():
+                    if UI_SHOW_RE.match(ln) or CS3_TOAST_RE.match(ln):
+                        raise RuntimeError(f"{label}: leaked popup in {rel}: {ln.strip()}")
+        return new_dex, cuts
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
 
-def resolve_phisher_plugins():
-    repo = json.loads(http_get(PHISHER_REPO_URL).decode("utf-8"))
-    pl_urls = repo.get("pluginLists") or []
-    all_p = []
-    for u in pl_urls:
-        all_p.extend(json.loads(http_get(u).decode("utf-8")))
-    return all_p
+def patch_and_verify_cs3(cs3_bytes: bytes, target_id: str, label: str, baksmali_jar: str, smali_jar: str):
+    with zipfile.ZipFile(io.BytesIO(cs3_bytes), "r") as zin:
+        if zin.testzip() is not None:
+            raise RuntimeError(f"{label}: corrupted upstream .cs3")
+        entries = {nm: zin.read(nm) for nm in zin.namelist()}
+
+    assert "classes.dex" in entries and "manifest.json" in entries, f"{label}: missing dex/manifest"
+    total_cuts = 0
+    for nm in list(entries.keys()):
+        if nm.startswith("classes") and nm.endswith(".dex"):
+            entries[nm], c = patch_dex_bytes(entries[nm], f"{label}/{nm}", baksmali_jar, smali_jar)
+            total_cuts += c
+
+    mf = json.loads(entries["manifest.json"].decode("utf-8"))
+    mf["name"] = target_id
+    entries["manifest.json"] = json.dumps(mf, separators=(",", ":")).encode("utf-8")
+
+    out = io.BytesIO()
+    with zipfile.ZipFile(out, "w", compression=zipfile.ZIP_DEFLATED) as zout:
+        for nm, data in entries.items():
+            zout.writestr(nm, data)
+    res = out.getvalue()
+    with zipfile.ZipFile(io.BytesIO(res), "r") as zchk:
+        assert zchk.testzip() is None
+    return res, total_cuts, "ART_OK"
 
 def match_plugin(pool, key_norm: str):
     for p in pool:
@@ -371,88 +284,44 @@ def match_plugin(pool, key_norm: str):
         return cands[0]
     return None
 
-def load_origin_builds_cache():
-    cdir = tempfile.mkdtemp(prefix="elite_builds_cache_")
-    try:
-        res = subprocess.run(["git", "archive", "origin/builds"], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
-        if res.returncode == 0 and res.stdout:
-            tar_p = os.path.join(cdir, "b.tar")
-            open(tar_p, "wb").write(res.stdout)
-            subprocess.run(["tar", "-xf", tar_p, "-C", cdir], check=True)
-            os.remove(tar_p)
-            return cdir
-    except Exception:
-        pass
-    return cdir
-
 def main():
     bdir = find_build_dir()
     pjson_path = os.path.join(bdir, "plugins.json")
     plugins = json.load(open(pjson_path, encoding="utf-8"))
     baksmali_jar, smali_jar = ensure_jars()
-    cache_dir = load_origin_builds_cache()
 
-    base_url = "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds"
-    for p in plugins:
-        if p.get("url", "").startswith("http"):
-            base_url = p["url"].rsplit("/", 1)[0]
-            break
-
-    print(f"[ELITE] Build Dir: {bdir} | Starting Plugins: {len(plugins)}")
+    base_url = next((p["url"].rsplit("/", 1)[0] for p in plugins if p.get("url", "").startswith("http")),
+                    "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds")
 
     kept = []
-    removed_names = []
     for p in plugins:
-        n1, n2 = norm(p.get("name")), norm(p.get("internalName"))
-        if n1 in REMOVE_KEYS or n2 in REMOVE_KEYS:
-            removed_names.append(p.get("name"))
+        if norm(p.get("name")) in REMOVE_KEYS or norm(p.get("internalName")) in REMOVE_KEYS:
             fn = os.path.basename(urllib.parse.unquote(p.get("url", "")))
             fp = os.path.join(bdir, fn)
             if fn and os.path.exists(fp):
                 os.remove(fp)
         else:
             kept.append(p)
-    print(f"[CLEANUP] Removed {len(removed_names)} useless plugins: {', '.join(sorted(removed_names))}")
 
     existing_ids = {p.get("internalName") for p in kept}
-    existing_names_norm = {norm(p.get("name")) for p in kept}
+    existing_names = {norm(p.get("name")) for p in kept}
     existing_files = {os.path.basename(urllib.parse.unquote(p.get("url", ""))) for p in kept}
 
-    cached_by_id = {}
-    cpj = os.path.join(cache_dir, "plugins.json")
-    if not os.path.exists(cpj):
-        for fn in os.listdir(bdir):
-            if fn.endswith(".cs3") or fn == "plugins.json":
-                shutil.copy2(os.path.join(bdir, fn), os.path.join(cache_dir, fn))
-    if os.path.exists(cpj):
-        for cp in json.load(open(cpj, encoding="utf-8")):
-            cached_by_id[cp.get("internalName")] = cp
-
-    phisher_pool, desi_pool = [], []
-    try:
-        phisher_pool = resolve_phisher_plugins()
-        print(f"[UPSTREAM] Phisher98 live catalog: {len(phisher_pool)} plugins")
-    except Exception as e:
-        print(f"[WARN] Phisher98 upstream fetch failed (using cache shield): {e}")
-
-    try:
-        desi_pool = json.loads(http_get(DESI_PLUGINS_URL).decode("utf-8"))
-        print(f"[UPSTREAM] Desi live catalog: {len(desi_pool)} plugins")
-    except Exception as e:
-        print(f"[WARN] Desi upstream fetch failed (using cache shield): {e}")
+    repo = json.loads(http_get(PHISHER_REPO_URL).decode("utf-8"))
+    phisher_pool = []
+    for u in repo.get("pluginLists") or []:
+        phisher_pool.extend(json.loads(http_get(u).decode("utf-8")))
+    desi_pool = json.loads(http_get(DESI_PLUGINS_URL).decode("utf-8"))
 
     jobs = [(phisher_pool, k, lbl, "Phisher") for k, lbl in PHISHER_TARGETS] + \
            [(desi_pool, k, lbl, "Desi") for k, lbl in DESI_TARGETS]
 
-    added_report = []
     for pool, key_norm, disp_base, src_tag in jobs:
-        entry = match_plugin(pool, key_norm) if pool else None
-
-        raw_id = (entry.get("internalName") if entry else disp_base)
-        target_id = raw_id
-        target_name = (entry.get("name") if entry else disp_base)
-
-        if target_id in existing_ids or norm(target_name) in existing_names_norm or (src_tag == "Phisher" and key_norm in ("moviebox", "vegamovies")):
+        entry = match_plugin(pool, key_norm)
+        assert entry is not None, f"Missing upstream plugin: {disp_base}"
+        target_id = entry.get("internalName") or disp_base
+        target_name = entry.get("name") or disp_base
+        if target_id in existing_ids or norm(target_name) in existing_names or (src_tag == "Phisher" and key_norm in ("moviebox", "vegamovies")):
             target_id = f"{disp_base}{src_tag}"
             target_name = f"{disp_base} ({src_tag})"
 
@@ -460,51 +329,27 @@ def main():
         if target_fn in existing_files:
             target_fn = f"{target_id}_{src_tag}.cs3"
 
-        if entry is None:
-            cp = cached_by_id.get(target_id)
-            if cp:
-                cfn = os.path.basename(urllib.parse.unquote(cp["url"]))
-                cfp = os.path.join(cache_dir, cfn)
-                if os.path.exists(cfp):
-                    shutil.copy2(cfp, os.path.join(bdir, cfn))
-                    kept.append(cp)
-                    existing_ids.add(cp["internalName"])
-                    existing_files.add(cfn)
-                    added_report.append((cp["name"], cp.get("version"), "CACHE_SHIELD", 0, "ART_OK"))
-                    continue
-            raise RuntimeError(f"Failed to locate {disp_base} ({src_tag}) in upstream AND no cache fallback exists!")
-
-        cs3_url = entry["url"]
-        cs3_raw = http_get(cs3_url, timeout=35)
-        patched_bytes, cuts, art_msg = patch_and_verify_cs3(cs3_raw, target_name, baksmali_jar, smali_jar)
-
-        out_fp = os.path.join(bdir, target_fn)
-        open(out_fp, "wb").write(patched_bytes)
+        cs3_raw = http_get(entry["url"], 40)
+        patched_bytes, cuts, art_msg = patch_and_verify_cs3(cs3_raw, target_id, target_name, baksmali_jar, smali_jar)
+        open(os.path.join(bdir, target_fn), "wb").write(patched_bytes)
 
         new_entry = dict(entry)
         new_entry["name"] = target_name
         new_entry["internalName"] = target_id
         new_entry["url"] = f"{base_url}/{urllib.parse.quote(target_fn)}"
         new_entry["fileSize"] = len(patched_bytes)
+        new_entry["fileHash"] = "sha256-" + hashlib.sha256(patched_bytes).hexdigest()
 
         kept.append(new_entry)
         existing_ids.add(target_id)
-        existing_names_norm.add(norm(target_name))
+        existing_names.add(norm(target_name))
         existing_files.add(target_fn)
-        added_report.append((target_name, new_entry.get("version"), "PATCHED_LIVE", cuts, art_msg))
+        print(f"[PASS] {target_name:24} v{new_entry.get('version')} | Popups Cut: {cuts:<3} | SHA256: {new_entry['fileHash'][:19]}... | {art_msg}")
 
-    final_ids = [p.get("internalName") for p in kept]
-    assert len(final_ids) == len(set(final_ids)), "Duplicate internalName collision detected!"
+    assert len(kept) == len({x["internalName"] for x in kept}), "Duplicate ID!"
     kept.sort(key=lambda x: (x.get("name") or "").lower())
     open(pjson_path, "w", encoding="utf-8").write(json.dumps(kept, indent=2, ensure_ascii=False) + "\n")
-
-    print("\n==================================================================================")
-    print("  ELITE INTEGRATION VERIFICATION REPORT (ZERO-LEAK & ANDROID 15 ART CERTIFIED)")
-    print("==================================================================================")
-    for nm, ver, mode, cuts, art in added_report:
-        print(f"  [PASS] {nm:24} v{str(ver):<5} | {mode:12} | Popups Cut: {cuts:<3} | Active Popups: 0 | {art}")
-    print(f"\nFinal Clean Plugin Count : {len(kept)} (Unique IDs: {len(set(final_ids))}/{len(kept)})")
-    shutil.rmtree(cache_dir, ignore_errors=True)
+    print(f"DONE ELITE BUILD: {len(kept)} clean plugins.")
 
 if __name__ == "__main__":
     main()
