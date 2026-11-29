@@ -1,5 +1,5 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-11-29 04:19 UTC
+- **Last Sync:** 2026-11-29 14:41 UTC
 - **Active Clean Mirrored Plugins:** 32
 - **Smali Shield Revision:** v4
 
@@ -11,7 +11,7 @@
 - `CineStream` (v487)
 - `CNC Verse` (v116)
 - `DocumentaryArea` (v2)
-- `Eclipsia` (v16)
+- `Eclipsia` (v17)
 - `EclipsiaAnime` (v12)
 - `Hdhub4u` (v4)
 - `HiAnime` (v2)
