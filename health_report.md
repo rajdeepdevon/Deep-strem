@@ -1,62 +1,38 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-11-29 03:25 UTC
-- **Active Clean Mirrored Plugins:** 35
-- **Smali Shield Revision:** v3
+- **Last Sync:** 2026-11-29 04:01 UTC
+- **Active Clean Mirrored Plugins:** 32
+- **Smali Shield Revision:** v4
 
 ## Active Extensions
-- `VegaMovies (Raghav)` (v11)
-- `VegaMovies (Desi)` (v21)
-- `MovieBox (CNC India)` (v57)
-- `MovieBox (Desi)` (v14)
-- `CNC Verse` (v116)
-- `SKTechProvider` (v65)
-- `StreamHubOne` (v91)
-- `JioTV` (v52)
-- `JioTVPlusProvider` (v2)
-- `DaddyLiveProvider` (v8)
-- `CineStream` (v487)
-- `NetMirror` (v10)
-- `IndStream` (v127)
 - `4khdHub` (v4)
-- `Hdhub4u` (v4)
-- `Streamed` (v30)
-- `TVGarden` (v12)
-- `LiveSports` (v10)
-- `MoviesDrive` (v33)
-- `Bollyflix` (v33)
-- `Moviesmod` (v33)
-- `Multimovies` (v51)
-- `WatchWrestling` (v19)
-- `Wcoflix` (v10)
-- `EclipsiaAnime` (v12)
-- `Subsplease` (v4)
 - `AnimeDubHindi` (v4)
-- `TamilToon` (v9)
 - `Anizone` (v4)
+- `Bollyflix` (v33)
+- `CineStream` (v487)
+- `CNC Verse` (v116)
 - `DocumentaryArea` (v2)
 - `Eclipsia` (v16)
-- `MoviesHunt` (v4)
+- `EclipsiaAnime` (v12)
+- `Hdhub4u` (v4)
+- `HiAnime` (v2)
+- `IndStream` (v127)
+- `JioTV` (v52)
+- `JioTVPlusProvider` (v2)
 - `KmMovies` (v4)
-- `ReelFren` (v5)
+- `MovieBox (CNC India)` (v57)
+- `MovieBox (Desi)` (v14)
+- `MovieBox (Phisher)` (v45)
+- `MoviesDrive` (v33)
+- `MoviesHunt` (v4)
+- `Moviesmod` (v33)
+- `Multimovies` (v51)
+- `NetMirror` (v10)
 - `OnShort` (v4)
-
-## Blocked Popups / Unsafe Updates
-- **AllOtt (v11)**: Blocked keyword: t.me/
-- **AniKoto (v12)**: Blocked keyword: keep it alive
-- **AniKotoAnime (v22)**: Blocked keyword: donationmanager
-- **AniSuge (v11)**: Blocked keyword: donationmanager
-- **CastleTvProvider (v48)**: Blocked keyword: keep it alive
-- **CineTvProvider (v37)**: Blocked keyword: keep it alive
-- **ClownIPTVProvider (v2)**: Blocked keyword: keep it alive
-- **CNC Verse Mobile (v14)**: Blocked keyword: keep it alive
-- **CricifyProvider (v78)**: Blocked keyword: keep it alive
-- **LivXowProvider (v27)**: Blocked keyword: keep it alive
-- **MovieBox (v96)**: Blocked keyword: t.me/
-- **MovieBoxProvider (v55)**: Blocked keyword: keep it alive
-- **OttSource (v9)**: Blocked keyword: join desi repo
-- **PlayZTVProvider (v49)**: Blocked keyword: keep it alive
-- **SonyLIVProvider (v2)**: Blocked keyword: keep it alive
-- **SportzxProvider (v33)**: Blocked keyword: keep it alive
-- **The Movie Flix (v29)**: Blocked keyword: join desi repo
-- **VegaMoviesProvider (v2)**: Blocked keyword: keep it alive
-- **WatchDrama (v1)**: Blocked keyword: join desi repo
+- `StreamHubOne` (v91)
+- `StreamPlay` (v718)
+- `SuperStream` (v45)
+- `UHDmoviesProvider` (v46)
+- `VegaMovies (Desi)` (v21)
+- `VegaMovies (Phisher)` (v84)
+- `VegaMovies (Raghav)` (v11)
+- `WatchDrama` (v1)
