@@ -41,13 +41,13 @@ SETTINGS_SAFE_RE = re.compile(r"(settingsui|settingsdialog|settingsfragment|pref
 
 UI_SHOW_RE = re.compile(
     r"^(\s*)invoke-(?:virtual|interface|super)(?:/range)?\s+\{[^}]+\},\s+"
-    r"(L[^;]*(?:Dialog|AlertDialog|AlertDialog\$Builder|MaterialAlertDialogBuilder|"
-    r"BottomSheetDialog|DialogFragment|Toast|Snackbar|PopupWindow)[^;]*;)"
-    r"->(show|showToast|showAtLocation|showAsDropDown)\([^)]*\)(V|L[^;]+;)\s*$"
+    r"L[^;]*(?:Dialog|AlertDialog|AlertDialog\$Builder|MaterialAlertDialogBuilder|"
+    r"BottomSheetDialog|DialogFragment|Toast|Snackbar|PopupWindow)[^;]*;"
+    r"->(?:show|showToast|showAtLocation|showAsDropDown)\([^)]*\)(V|L[^;]+;)\s*$"
 )
 CS3_TOAST_RE = re.compile(
     r"^(\s*)invoke-static(?:/range)?\s+\{[^}]+\},\s+"
-    r"(Lcom/lagradost/cloudstream3/CommonActivity;)->(showToast(?:\$default)?)\([^)]*\)(V)\s*$"
+    r"Lcom/lagradost/cloudstream3/CommonActivity;->showToast(?:\$default)?\([^)]*\)(V|L[^;]+;)\s*$"
 )
 START_ACT_RE = re.compile(
     r"^(\s*)invoke-(?:virtual|interface|super)(?:/range)?\s+\{[^}]+\},\s+"
@@ -121,7 +121,7 @@ def ensure_jars():
     return b_path, s_path
 
 def verify_dex_integrity(dex: bytes, label: str):
-    if len(dex) < 112 or not dex[:8].startswith(b"dex\n03"):
+    if len(dex) < 112 or dex[:4] != b"dex\n" or dex[4:7] not in (b"035", b"037", b"038", b"039", b"040", b"041"):
         raise RuntimeError(f"{label}: invalid DEX magic")
     if struct.unpack("<I", dex[8:12])[0] != (zlib.adler32(dex[12:]) & 0xFFFFFFFF):
         raise RuntimeError(f"{label}: DEX Adler32 mismatch")
@@ -204,7 +204,7 @@ def patch_dex_bytes(dex_bytes: bytes, label: str, baksmali_jar: str, smali_jar: 
                 m_act = START_ACT_RE.match(line) if (not m_ui and not m_toast and is_ded) else None
                 if m_ui or m_toast or m_act:
                     indent = (m_ui or m_toast or m_act).group(1)
-                    ret = m_ui.group(3) if m_ui else "V"
+                    ret = (m_ui or m_toast).group(2) if (m_ui or m_toast) else "V"
                     lines[i] = f"{indent}nop"
                     cuts += 1
                     changed = True
