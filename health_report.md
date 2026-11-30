@@ -1,5 +1,5 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-11-30 04:52 UTC
+- **Last Sync:** 2026-11-30 17:39 UTC
 - **Active Clean Mirrored Plugins:** 32
 - **Smali Shield Revision:** v4
 
@@ -11,11 +11,11 @@
 - `CineStream` (v487)
 - `CNC Verse` (v116)
 - `DocumentaryArea` (v2)
-- `Eclipsia` (v18)
-- `EclipsiaAnime` (v12)
+- `Eclipsia` (v19)
+- `EclipsiaAnime` (v13)
 - `Hdhub4u` (v4)
 - `HiAnime` (v2)
-- `IndStream` (v127)
+- `IndStream` (v129)
 - `JioTV` (v52)
 - `JioTVPlusProvider` (v2)
 - `KmMovies` (v4)
@@ -25,7 +25,7 @@
 - `MoviesDrive` (v33)
 - `MoviesHunt` (v4)
 - `Moviesmod` (v33)
-- `Multimovies` (v51)
+- `Multimovies` (v52)
 - `NetMirror` (v10)
 - `OnShort` (v4)
 - `StreamHubOne` (v91)
