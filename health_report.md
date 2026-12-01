@@ -1,21 +1,21 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-11-30 17:39 UTC
+- **Last Sync:** 2026-12-01 08:00 UTC
 - **Active Clean Mirrored Plugins:** 32
 - **Smali Shield Revision:** v4
 
 ## Active Extensions
 - `4khdHub` (v4)
-- `AnimeDubHindi` (v4)
+- `AnimeDubHindi` (v5)
 - `Anizone` (v4)
 - `Bollyflix` (v33)
 - `CineStream` (v487)
 - `CNC Verse` (v116)
 - `DocumentaryArea` (v2)
-- `Eclipsia` (v19)
+- `Eclipsia` (v20)
 - `EclipsiaAnime` (v13)
 - `Hdhub4u` (v4)
 - `HiAnime` (v2)
-- `IndStream` (v129)
+- `IndStream` (v130)
 - `JioTV` (v52)
 - `JioTVPlusProvider` (v2)
 - `KmMovies` (v4)
@@ -28,7 +28,7 @@
 - `Multimovies` (v52)
 - `NetMirror` (v10)
 - `OnShort` (v4)
-- `StreamHubOne` (v91)
+- `StreamHubOne` (v92)
 - `StreamPlay` (v718)
 - `SuperStream` (v45)
 - `UHDmoviesProvider` (v46)
