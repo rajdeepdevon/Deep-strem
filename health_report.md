@@ -1,5 +1,5 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-12-03 14:00 UTC
+- **Last Sync:** 2026-12-04 09:21 UTC
 - **Active Clean Mirrored Plugins:** 32
 - **Smali Shield Revision:** v4
 
@@ -18,7 +18,7 @@
 - `IndStream` (v132)
 - `JioTV` (v52)
 - `JioTVPlusProvider` (v2)
-- `KmMovies` (v4)
+- `KmMovies` (v5)
 - `MovieBox (CNC India)` (v57)
 - `MovieBox (Desi)` (v14)
 - `MovieBox (Phisher)` (v45)
