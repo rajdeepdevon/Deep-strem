@@ -1,5 +1,5 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-12-06 04:38 UTC
+- **Last Sync:** 2026-12-06 14:48 UTC
 - **Active Clean Mirrored Plugins:** 32
 - **Smali Shield Revision:** v4
 
@@ -29,8 +29,8 @@
 - `NetMirror` (v12)
 - `OnShort` (v4)
 - `StreamHubOne` (v92)
-- `StreamPlay` (v732)
-- `SuperStream` (v47)
+- `StreamPlay` (v740)
+- `SuperStream` (v53)
 - `UHDmoviesProvider` (v49)
 - `VegaMovies (Desi)` (v21)
 - `VegaMovies (Phisher)` (v86)
