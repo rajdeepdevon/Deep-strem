@@ -1,5 +1,5 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-12-08 05:52 UTC
+- **Last Sync:** 2026-12-08 17:22 UTC
 - **Active Clean Mirrored Plugins:** 32
 - **Smali Shield Revision:** v4
 
@@ -9,19 +9,19 @@
 - `Anizone` (v4)
 - `Bollyflix` (v33)
 - `CineStream` (v487)
-- `CNC Verse` (v116)
+- `CNC Verse` (v117)
 - `DocumentaryArea` (v2)
 - `Eclipsia` (v25)
 - `EclipsiaAnime` (v16)
 - `Hdhub4u` (v4)
-- `HiAnime` (v4)
+- `HiAnime` (v5)
 - `IndStream` (v135)
 - `JioTV` (v52)
 - `JioTVPlusProvider` (v2)
 - `KmMovies` (v5)
-- `MovieBox (CNC India)` (v57)
+- `MovieBox (CNC India)` (v58)
 - `MovieBox (Desi)` (v14)
-- `MovieBox (Phisher)` (v47)
+- `MovieBox (Phisher)` (v48)
 - `MoviesDrive` (v33)
 - `MoviesHunt` (v4)
 - `Moviesmod` (v33)
@@ -29,10 +29,10 @@
 - `NetMirror` (v12)
 - `OnShort` (v4)
 - `StreamHubOne` (v93)
-- `StreamPlay` (v741)
-- `SuperStream` (v53)
-- `UHDmoviesProvider` (v50)
+- `StreamPlay` (v743)
+- `SuperStream` (v58)
+- `UHDmoviesProvider` (v51)
 - `VegaMovies (Desi)` (v21)
-- `VegaMovies (Phisher)` (v87)
+- `VegaMovies (Phisher)` (v88)
 - `VegaMovies (Raghav)` (v11)
 - `WatchDrama` (v1)
