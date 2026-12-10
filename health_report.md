@@ -1,5 +1,5 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-12-09 19:34 UTC
+- **Last Sync:** 2026-12-10 11:53 UTC
 - **Active Clean Mirrored Plugins:** 32
 - **Smali Shield Revision:** v4
 
@@ -21,16 +21,16 @@
 - `KmMovies` (v5)
 - `MovieBox (CNC India)` (v58)
 - `MovieBox (Desi)` (v14)
-- `MovieBox (Phisher)` (v48)
+- `MovieBox (Phisher)` (v49)
 - `MoviesDrive` (v33)
 - `MoviesHunt` (v4)
 - `Moviesmod` (v33)
 - `Multimovies` (v52)
 - `NetMirror` (v12)
 - `OnShort` (v4)
-- `StreamHubOne` (v95)
-- `StreamPlay` (v743)
-- `SuperStream` (v58)
+- `StreamHubOne` (v96)
+- `StreamPlay` (v744)
+- `SuperStream` (v59)
 - `UHDmoviesProvider` (v51)
 - `VegaMovies (Desi)` (v21)
 - `VegaMovies (Phisher)` (v88)
