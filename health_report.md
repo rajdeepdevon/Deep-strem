@@ -1,5 +1,5 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-12-19 11:10 UTC
+- **Last Sync:** 2026-12-19 16:11 UTC
 - **Active Clean Mirrored Plugins:** 32
 - **Smali Shield Revision:** v4
 
@@ -15,7 +15,7 @@
 - `EclipsiaAnime` (v16)
 - `Hdhub4u` (v4)
 - `HiAnime` (v5)
-- `IndStream` (v150)
+- `IndStream` (v151)
 - `JioTV` (v52)
 - `JioTVPlusProvider` (v2)
 - `KmMovies` (v6)
@@ -29,9 +29,9 @@
 - `NetMirror` (v12)
 - `OnShort` (v4)
 - `StreamHubOne` (v104)
-- `StreamPlay` (v764)
+- `StreamPlay` (v765)
 - `SuperStream` (v59)
-- `UHDmoviesProvider` (v52)
+- `UHDmoviesProvider` (v53)
 - `VegaMovies (Desi)` (v21)
 - `VegaMovies (Phisher)` (v89)
 - `VegaMovies (Raghav)` (v11)
