@@ -30,7 +30,7 @@ HEADERS = {
     "Accept-Encoding": "gzip, identity",
 }
 PATCHER_REV = 5
-RULES_REV = 3
+RULES_REV = 4
 REPO_OWNER = os.environ.get("GITHUB_REPOSITORY", "rajdeepdevon/Deep-strem")
 
 INVISIBLE_CHARS_RE = re.compile(r"[\u200b-\u200f\u2060\ufeff]")

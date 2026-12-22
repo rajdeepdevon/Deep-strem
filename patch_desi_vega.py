@@ -85,7 +85,7 @@ QR_DONATION_RE = re.compile(
 
 DEDICATED_POPUP_CLASS_RE = re.compile(
     r"(donation|supportdialog|promodialog|telegramdialog|discorddialog|buymeacoffee|"
-    r"sponsorpopup|adpopup|monetiz|announcer|desiextensionpopup|extensionpopup|fundingdialog)",
+    r"sponsorpopup|adpopup|monetiz|announcer|desiextensionpopup|extensionpopup|fundingdialog|supportpopup|supportprompt|donateprompt|fundingmanager|supportmanager|repodialog|repopopup|noticepopup|announcementdialog|telegrampopup|discordpopup)",
     re.I,
 )
 
@@ -463,8 +463,33 @@ def _classify_sink(
     """Return sink category or None."""
     if owner in builder_types and mname == "show" and params == "":
         return "builder_show"
-    if owner in dialog_types and mname in ("show", "showNow"):
+    if owner in dialog_types and mname in ("show", "showNow", "showAsDropDown", "showAtLocation"):
         return "dialog_show"
+    if (
+        owner in (
+            "Landroidx/fragment/app/FragmentTransaction;",
+            "Landroid/app/FragmentTransaction;",
+            "Landroidx/fragment/app/BackStackRecord;",
+        )
+        and mname in ("commit", "commitAllowingStateLoss", "commitNow", "commitNowAllowingStateLoss")
+    ):
+        return "dialog_show"
+    if owner in ("Landroid/view/WindowManager;", "Landroid/view/ViewManager;") and mname == "addView":
+        return "dialog_show"
+    if owner == "Landroid/widget/PopupWindow;" and mname in ("showAsDropDown", "showAtLocation"):
+        return "dialog_show"
+    if owner in (
+        "Landroid/widget/Toast;",
+        "Lcom/google/android/material/snackbar/Snackbar;",
+        "Lcom/google/android/material/snackbar/BaseTransientBottomBar;",
+    ) and mname == "show":
+        return "dialog_show"
+    if mname == "startActivities" and "Landroid/content/Intent;" in params:
+        return "redirect"
+    if owner.startswith(("Landroidx/compose/material", "Landroidx/compose/ui/window/")) and mname in (
+        "AlertDialog", "Dialog", "Popup", "ModalBottomSheet", "ModalBottomSheetLayout"
+    ):
+        return "compose_dialog"
     if owner in UI_DIRECT_OWNERS and mname in UI_SHOW_METHODS:
         return "ui_show"
     if owner == "Lcom/lagradost/cloudstream3/CommonActivity;" and mname in ("showToast", "showToast$default"):
