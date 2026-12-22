@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+_repo_dump/
+DEEP_STREM_100_PERCENT_DUMP.txt
+builds_out/
+.DS_Store

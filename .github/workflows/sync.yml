@@ -27,47 +27,82 @@ jobs:
           path: "src"
           fetch-depth: 0
 
-      - name: Prepare Existing Builds Branch (Safe Fallback Cache)
-        run: |
-          mkdir -p $GITHUB_WORKSPACE/builds_out
-          cd $GITHUB_WORKSPACE/builds_out
-          git init
-          git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
-          if git fetch origin builds:builds 2>/dev/null; then
-            git checkout builds
-          else
-            git checkout --orphan builds
-          fi
+      - name: Setup Java 21 LTS (Pinned for Smali 3.0.10 / DEX v41)
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '21'
 
-      - name: Setup Python
+      - name: Setup Python 3.11
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
-      - name: Run Deep DEX Audit & Self-Hosted Mirror
+      - name: Cache Smali/Baksmali v3.0.10 Tools
+        uses: actions/cache@v4
+        with:
+          path: /tmp/smali_tools
+          key: smali-3.0.10-${{ hashFiles('src/patch_desi_vega.py') }}
+
+      - name: Prepare Existing Builds Branch (Safe Remote-Tracking Cache)
+        run: |
+          mkdir -p "$GITHUB_WORKSPACE/builds_out"
+          cd "$GITHUB_WORKSPACE/builds_out"
+          git init
+          git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          if git fetch origin builds 2>/dev/null; then
+            git checkout -B builds origin/builds
+          else
+            git checkout --orphan builds
+          fi
+
+      - name: Pre-Flight Self-Test Gate (Fortress + Sync)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd "$GITHUB_WORKSPACE/src"
+          python3 patch_desi_vega.py --self-test
+          python3 audit_and_sync.py --self-test
+
+      - name: Run Unified Atomic Sync & Smali v3.0.10 Fortress
         env:
           BUILDS_DIR: ${{ github.workspace }}/builds_out
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          cd $GITHUB_WORKSPACE/src
+          cd "$GITHUB_WORKSPACE/src"
           python3 audit_and_sync.py
-          python3 elite_phisher_and_cleanup.py
 
-      - name: Push Zero-Bloat Mirrored Builds Branch
+      - name: Post-Build Zero-Compromise Verification Gate
         run: |
-          cd $GITHUB_WORKSPACE/builds_out
+          cd "$GITHUB_WORKSPACE/src"
+          python3 verify_builds.py --builds-dir "$GITHUB_WORKSPACE/builds_out" --registry registry.json
+
+      - name: Push Mirrored Builds (Rolling 10-Commit Rollback History)
+        run: |
+          cd "$GITHUB_WORKSPACE/builds_out"
           git config user.email "actions@github.com"
           git config user.name "GitHub Actions"
           git add -A
           if [[ -n $(git status -s) ]]; then
-            git commit --amend -m "Clean DEX-Audited Mirror Build" 2>/dev/null || git commit -m "Clean DEX-Audited Mirror Build"
-            git push --force origin builds
+            git commit -m "Clean DEX-Audited Mirror Build ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            COUNT=$(git rev-list --count HEAD 2>/dev/null || echo 0)
+            if [ "$COUNT" -gt 10 ]; then
+              CUT=$(git rev-list -n 10 HEAD | tail -n 1)
+              git checkout --orphan temp_prune "$CUT"
+              git commit -m "Rolling 10-build checkpoint"
+              git rebase --onto temp_prune "$CUT" builds
+              git branch -D temp_prune
+              git push --force-with-lease origin builds
+            else
+              git push origin builds
+            fi
           else
             echo "No plugin binary changes."
           fi
 
       - name: Update Health Report & 60-Day Keepalive on Main
         run: |
-          cd $GITHUB_WORKSPACE/src
+          cd "$GITHUB_WORKSPACE/src"
           git config user.email "actions@github.com"
           git config user.name "GitHub Actions"
           git checkout -B main origin/main

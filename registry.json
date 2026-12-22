@@ -1,0 +1,60 @@
+{
+  "schema_version": 2,
+  "repo_meta": {
+    "name": "Deep Stream (Ad-Free Mirror)",
+    "description": "100% DEX-Audited, Zero-Popup & Auto-Synced Personal Repo",
+    "manifestVersion": 1,
+    "icon_path": "main/icon.png"
+  },
+  "settings": {
+    "min_plugins_floor": 20,
+    "max_drop_ratio": 0.20,
+    "http_timeout_sec": 30,
+    "http_retries": 3
+  },
+  "repos": {
+    "cnc": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/plugins.json",
+    "indflix": "https://raw.githubusercontent.com/dipender98/Indflix/builds/repo.json",
+    "eclipsia": "https://cs.eclipsia.dpdns.org/repo.json",
+    "csx": "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/plugins.json",
+    "allforu": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/repo.json",
+    "desi": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/plugins.json",
+    "karma": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/plugins.json",
+    "forked": "https://raw.githubusercontent.com/rajdeepdevon/Forked/builds/repo.json",
+    "phisher": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
+  },
+  "extensions": [
+    {"id": "4khdhub", "repo": "desi", "match": ["4khdhub"], "filename": "4khdhub.cs3", "name": "4khdHub", "internal_name": "4khdHub", "default_language": "hi", "force_smali": false},
+    {"id": "animedubhindi", "repo": "desi", "match": ["animedubhindi"], "filename": "animedubhindi.cs3", "name": "AnimeDubHindi", "internal_name": "AnimeDubHindi", "default_language": "hi", "force_smali": false},
+    {"id": "anizone", "repo": "desi", "match": ["anizone"], "filename": "anizone.cs3", "name": "Anizone", "internal_name": "Anizone", "default_language": "en", "force_smali": false},
+    {"id": "bollyflix", "repo": "csx", "match": ["bollyflix"], "filename": "bollyflix.cs3", "name": "Bollyflix", "internal_name": "Bollyflix", "default_language": "hi", "force_smali": false},
+    {"id": "cinestream", "repo": "csx", "match": ["cinestream"], "filename": "cinestream.cs3", "name": "CineStream", "internal_name": "CineStream", "default_language": "en", "force_smali": false},
+    {"id": "cnc_verse", "repo": "cnc", "match": ["cncverse"], "filename": "cnc_verse.cs3", "name": "CNC Verse", "internal_name": "CNC Verse", "default_language": "ta", "force_smali": true},
+    {"id": "documentaryarea", "repo": "karma", "match": ["documentaryarea"], "filename": "documentaryarea.cs3", "name": "DocumentaryArea", "internal_name": "DocumentaryArea", "default_language": "en", "force_smali": false},
+    {"id": "eclipsia", "repo": "eclipsia", "match": ["eclipsia"], "filename": "eclipsia.cs3", "name": "Eclipsia", "internal_name": "Eclipsia", "default_language": "en", "force_smali": false},
+    {"id": "eclipsiaanime", "repo": "eclipsia", "match": ["eclipsiaanime"], "filename": "eclipsiaanime.cs3", "name": "EclipsiaAnime", "internal_name": "EclipsiaAnime", "default_language": "en", "force_smali": false},
+    {"id": "hdhub4u", "repo": "desi", "match": ["hdhub4u"], "filename": "hdhub4u.cs3", "name": "Hdhub4u", "internal_name": "Hdhub4u", "default_language": "hi", "force_smali": false},
+    {"id": "hianime", "repo": "phisher", "match": ["hianime", "hianimeprovider"], "filename": "HiAnime.cs3", "name": "HiAnime", "internal_name": "HiAnime", "default_language": "en", "force_smali": true},
+    {"id": "indstream", "repo": "indflix", "match": ["indstream"], "filename": "indstream.cs3", "name": "IndStream", "internal_name": "IndStream", "default_language": "hi", "force_smali": false},
+    {"id": "jiotv", "repo": "allforu", "match": ["jiotv", "jiotvprovider"], "filename": "jiotv.cs3", "name": "JioTV", "internal_name": "JioTV", "default_language": "hi", "force_smali": true},
+    {"id": "jiotvplusprovider", "repo": "cnc", "match": ["jiotvplusprovider", "jiotvplus"], "filename": "jiotvplusprovider.cs3", "name": "JioTVPlusProvider", "internal_name": "JioTVPlusProvider", "default_language": "ta", "force_smali": true},
+    {"id": "kmmovies", "repo": "desi", "match": ["kmmovies"], "filename": "kmmovies.cs3", "name": "KmMovies", "internal_name": "KmMovies", "default_language": "hi", "force_smali": false},
+    {"id": "moviebox_cnc", "repo": "cnc", "match": ["movieboxproviderin", "movieboxin"], "filename": "moviebox_cnc.cs3", "name": "MovieBox (CNC India)", "internal_name": "MovieBoxProviderIN", "default_language": "ta", "force_smali": true},
+    {"id": "moviebox_desi", "repo": "desi", "match": ["moviebox", "movieboxdesi", "movieboxnative"], "filename": "moviebox_desi.cs3", "name": "MovieBox (Desi)", "internal_name": "MovieBoxDesi", "default_language": "hi", "force_smali": true},
+    {"id": "moviebox_phisher", "repo": "phisher", "match": ["moviebox", "movieboxprovider", "movieboxphisher"], "filename": "MovieBoxPhisher.cs3", "name": "MovieBox (Phisher)", "internal_name": "MovieBoxPhisher", "default_language": "hi", "force_smali": true},
+    {"id": "moviesdrive", "repo": "csx", "match": ["moviesdrive"], "filename": "moviesdrive.cs3", "name": "MoviesDrive", "internal_name": "MoviesDrive", "default_language": "hi", "force_smali": false},
+    {"id": "movieshunt", "repo": "desi", "match": ["movieshunt"], "filename": "movieshunt.cs3", "name": "MoviesHunt", "internal_name": "MoviesHunt", "default_language": "hi", "force_smali": false},
+    {"id": "moviesmod", "repo": "csx", "match": ["moviesmod"], "filename": "moviesmod.cs3", "name": "Moviesmod", "internal_name": "Moviesmod", "default_language": "hi", "force_smali": false},
+    {"id": "multimovies", "repo": "indflix", "match": ["multimovies"], "filename": "multimovies.cs3", "name": "Multimovies", "internal_name": "Multimovies", "default_language": "hi", "force_smali": false},
+    {"id": "netmirror", "repo": "eclipsia", "match": ["netmirror"], "filename": "netmirror.cs3", "name": "NetMirror", "internal_name": "NetMirror", "default_language": "en", "force_smali": false},
+    {"id": "onshort", "repo": "karma", "match": ["onshort"], "filename": "onshort.cs3", "name": "OnShort", "internal_name": "OnShort", "default_language": "en", "force_smali": false},
+    {"id": "streamhubone", "repo": "desi", "match": ["streamhubone", "streamhub"], "filename": "streamhubone.cs3", "name": "StreamHubOne", "internal_name": "StreamHubOne", "default_language": "hi", "force_smali": true},
+    {"id": "streamplay", "repo": "phisher", "match": ["streamplay", "streamplayprovider"], "filename": "StreamPlay.cs3", "name": "StreamPlay", "internal_name": "StreamPlay", "default_language": "en", "force_smali": true},
+    {"id": "superstream", "repo": "phisher", "match": ["superstream", "superstreamprovider"], "filename": "SuperStream.cs3", "name": "SuperStream", "internal_name": "SuperStream", "default_language": "en", "force_smali": true},
+    {"id": "uhdmovies", "repo": "phisher", "match": ["uhdmoviesprovider", "uhdmovies"], "filename": "UHDmoviesProvider.cs3", "name": "UHDmoviesProvider", "internal_name": "UHDmoviesProvider", "default_language": "en", "force_smali": true},
+    {"id": "vegamovies_desi", "repo": "desi", "match": ["vegamovies", "vegamoviesdesi"], "filename": "vegamovies_desi.cs3", "name": "VegaMovies (Desi)", "internal_name": "VegaMoviesDesi", "default_language": "hi", "force_smali": true},
+    {"id": "vegamovies_phisher", "repo": "phisher", "match": ["vegamovies", "vegamoviesprovider", "vegamoviesphisher"], "filename": "VegaMoviesPhisher.cs3", "name": "VegaMovies (Phisher)", "internal_name": "VegaMoviesPhisher", "default_language": "hi", "force_smali": true},
+    {"id": "vegamovies_raghav", "repo": "forked", "match": ["vegamovies", "vegamoviesraghav"], "filename": "vegamovies_raghav.cs3", "name": "VegaMovies (Raghav)", "internal_name": "VegaMovies", "default_language": "en", "force_smali": true},
+    {"id": "watchdrama", "repo": "desi", "match": ["watchdrama", "watchdramaprovider"], "filename": "WatchDrama.cs3", "name": "WatchDrama", "internal_name": "WatchDrama", "default_language": "en", "force_smali": true}
+  ]
+}
