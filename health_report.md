@@ -1,8 +1,8 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-12-22 11:37 UTC
+- **Last Sync:** 2026-12-22 13:06 UTC
 - **Active Clean Mirrored Plugins:** 34 / 34
 - **Smali Fortress Revision:** v5 (Smali 3.0.10 | Rules v4)
-- **Sync Breakdown:** Updated `30` | Hotfixes `0` | Neutralized `43` sinks across `17` plugins | Anti-Downgrade `3` | Quarantined `0` | Cached `0` | Fallbacks `1`
+- **Sync Breakdown:** Updated `0` | Hotfixes `0` | Neutralized `0` sinks across `0` plugins | Anti-Downgrade `3` | Quarantined `0` | Cached `30` | Fallbacks `1`
 
 ## Active Extensions
 - `4khdHub` (v4, `hi`, 69 KB)
@@ -41,26 +41,9 @@
 - `WatchDrama` (v1, `en`, 33 KB)
 
 ## Neutralization, Hotfix & Anti-Downgrade Events
-- `CastleTvProvider` (v48): neutralized 2 sink(s) [keep it alive, monthly goal, watch an ad to support]
-- `CNC Verse` (v117): neutralized 2 sink(s) [keep it alive, monthly goal, watch an ad to support]
 - `Eclipsia`: blocked upstream downgrade (upstream v22 < cached v25); kept v25
 - `EclipsiaAnime`: blocked upstream downgrade (upstream v15 < cached v16); kept v16
-- `EliteStreams` (v12): neutralized 2 sink(s) [buymeacoffee, discord.gg/, join discord, monthly goal]
-- `HiAnime` (v5): neutralized 2 sink(s) [buymeacoffee, goal missed, keep it alive, monthly goal]
-- `JioTV` (v52): neutralized 4 sink(s) [buymeacoffee, t.me/]
-- `JioTVPlusProvider` (v2): neutralized 2 sink(s) [keep it alive, monthly goal, watch an ad to support]
-- `MovieBox (CNC India)` (v58): neutralized 2 sink(s) [keep it alive, monthly goal, watch an ad to support]
-- `MovieBox (Desi)` (v14): neutralized 4 sink(s) [discord.gg/, join desi repo, join discord, join telegram]
-- `MovieBox (Phisher)` (v50): neutralized 2 sink(s) [buymeacoffee, goal missed, keep it alive, monthly goal]
 - `NetMirror`: blocked upstream downgrade (upstream v10 < cached v12); kept v12
-- `StreamHubOne` (v109): neutralized 3 sink(s) [buy me a coffee, buymeacoffee, discord.gg/, t.me/]
-- `StreamPlay` (v770): neutralized 2 sink(s) [buymeacoffee, goal missed, keep it alive, monthly goal]
-- `SuperStream` (v60): neutralized 2 sink(s) [buymeacoffee, goal missed, keep it alive, monthly goal]
-- `UHDmoviesProvider` (v54): neutralized 2 sink(s) [buymeacoffee, goal missed, keep it alive, monthly goal]
-- `VegaMovies (Desi)` (v21): neutralized 4 sink(s) [discord.gg/, join desi repo, join discord, join telegram]
-- `VegaMovies (Phisher)` (v90): neutralized 2 sink(s) [buymeacoffee, goal missed, keep it alive, monthly goal]
-- `VegaMovies (Raghav)` (v11): neutralized 2 sink(s) [buymeacoffee, discord.gg/, join discord, monthly goal]
-- `WatchDrama` (v1): neutralized 4 sink(s) [discord.gg/, join desi repo, join discord, join telegram]
 
 ## Plugin Fallbacks & Warnings
 - `Multimovies`: preserved cache (missing in upstream repo 'indflix')
