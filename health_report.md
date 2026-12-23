@@ -1,8 +1,8 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-12-23 07:11 UTC
-- **Active Clean Mirrored Plugins:** 34 / 34
+- **Last Sync:** 2026-12-23 07:41 UTC
+- **Active Clean Mirrored Plugins:** 35 / 35
 - **Smali Fortress Revision:** v5 (Smali 3.0.10 | Rules v4)
-- **Sync Breakdown:** Updated `0` | Hotfixes `0` | Neutralized `0` sinks across `0` plugins | Anti-Downgrade `3` | Quarantined `0` | Cached `30` | Fallbacks `1`
+- **Sync Breakdown:** Updated `1` | Hotfixes `0` | Neutralized `2` sinks across `1` plugins | Anti-Downgrade `3` | Quarantined `0` | Cached `30` | Fallbacks `1`
 
 ## Active Extensions
 - `4khdHub` (v4, `hi`, 94 KB)
@@ -21,6 +21,7 @@
 - `IndStream` (v151, `hi`, 544 KB)
 - `JioTV` (v52, `hi`, 104 KB)
 - `JioTVPlusProvider` (v2, `ta`, 58 KB)
+- `JustPlay` (v62, `en`, 695 KB)
 - `KmMovies` (v6, `hi`, 93 KB)
 - `MovieBox (A)` (v58, `ta`, 90 KB)
 - `MovieBox (B)` (v14, `hi`, 113 KB)
@@ -43,6 +44,7 @@
 ## Neutralization, Hotfix & Anti-Downgrade Events
 - `Eclipsia`: blocked upstream downgrade (upstream v22 < cached v25); kept v25
 - `EclipsiaAnime`: blocked upstream downgrade (upstream v15 < cached v16); kept v16
+- `JustPlay` (v62): neutralized 2 sink(s) [buymeacoffee, discord.gg/, join discord, monthly goal]
 - `NetMirror`: blocked upstream downgrade (upstream v10 < cached v12); kept v12
 
 ## Plugin Fallbacks & Warnings
