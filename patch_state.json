@@ -139,6 +139,15 @@
       "upstream_size": 60612,
       "version": 2
     },
+    "justplay": {
+      "etag": "W/\"6e774cd618016e8b8af7abcb3d3ef835cac6dd6cc8fe3f23d18dadc83e658868\"",
+      "patched_sha256": "65076fd81f29308cb2349912d828386e842d1455624d664d270a7de50ef93a2f",
+      "patcher_rev": 5,
+      "rules_rev": 4,
+      "upstream_sha256": "b95081591b52371a69942d820a19085ff536fdea166ca0f4d8eb0b197cac0983",
+      "upstream_size": 727545,
+      "version": 62
+    },
     "kmmovies": {
       "etag": "W/\"5302bd98b9217303fccaac255b6d4b93852a9f571c706a580c755b53cf96810c\"",
       "patched_sha256": "d9684163be0602469373986e6b0c97a18521280441eadc7344a9efa95764d422",

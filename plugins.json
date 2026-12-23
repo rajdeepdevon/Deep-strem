@@ -326,6 +326,26 @@
     "name": "JioTVPlusProvider"
   },
   {
+    "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/JustPlay.cs3",
+    "status": 1,
+    "version": 62,
+    "name": "JustPlay",
+    "internalName": "JustPlay",
+    "authors": [
+      "Sandy"
+    ],
+    "description": "Movies, series and live sports from multiple sources all in one collection of best sources with stream and download support ",
+    "fileSize": 712210,
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSknDTJSN2AhrHzfxF75gr9-qG4x-JzwHRnvPDjZP2aa-93KRaXPF1_ZQdm&s=10",
+    "apiVersion": 1,
+    "fileHash": "sha256-65076fd81f29308cb2349912d828386e842d1455624d664d270a7de50ef93a2f"
+  },
+  {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/kmmovies.cs3",
     "status": 1,
     "version": 6,
