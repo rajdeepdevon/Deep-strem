@@ -337,6 +337,7 @@ def finalize_metadata(
         out["iconUrl"] = clean_url(out["iconUrl"], plist_url)
     out.pop("sha256", None)
     out.pop("md5", None)
+    out.pop("repositoryUrl", None)
     out["fileHash"] = "sha256-" + hashlib.sha256(cs3_bytes).hexdigest()
     out["fileSize"] = len(cs3_bytes)
     return out
