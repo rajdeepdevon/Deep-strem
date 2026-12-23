@@ -1,5 +1,5 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-12-23 07:41 UTC
+- **Last Sync:** 2026-12-23 12:50 UTC
 - **Active Clean Mirrored Plugins:** 35 / 35
 - **Smali Fortress Revision:** v5 (Smali 3.0.10 | Rules v4)
 - **Sync Breakdown:** Updated `1` | Hotfixes `0` | Neutralized `2` sinks across `1` plugins | Anti-Downgrade `3` | Quarantined `0` | Cached `30` | Fallbacks `1`
@@ -33,7 +33,7 @@
 - `NetMirror` (v12, `en`, 769 KB)
 - `OnShort` (v4, `en`, 17 KB)
 - `StreamHubOne` (v109, `hi`, 1757 KB)
-- `StreamPlay` (v772, `en`, 2387 KB)
+- `StreamPlay` (v773, `en`, 2392 KB)
 - `SuperStream` (v60, `en`, 336 KB)
 - `UHDmoviesProvider` (v54, `en`, 268 KB)
 - `VegaMovies (A)` (v21, `hi`, 95 KB)
@@ -44,8 +44,8 @@
 ## Neutralization, Hotfix & Anti-Downgrade Events
 - `Eclipsia`: blocked upstream downgrade (upstream v22 < cached v25); kept v25
 - `EclipsiaAnime`: blocked upstream downgrade (upstream v15 < cached v16); kept v16
-- `JustPlay` (v62): neutralized 2 sink(s) [buymeacoffee, discord.gg/, join discord, monthly goal]
 - `NetMirror`: blocked upstream downgrade (upstream v10 < cached v12); kept v12
+- `StreamPlay` (v773): neutralized 2 sink(s) [buymeacoffee, goal missed, keep it alive, monthly goal]
 
 ## Plugin Fallbacks & Warnings
 - `Multimovies`: preserved cache (missing in upstream repo 'indflix')
