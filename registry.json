@@ -222,6 +222,19 @@
       "force_smali": true
     },
     {
+      "id": "justplay",
+      "repo": "raghav",
+      "match": [
+        "justplay",
+        "justplayprovider"
+      ],
+      "filename": "JustPlay.cs3",
+      "name": "JustPlay",
+      "internal_name": "JustPlay",
+      "default_language": "en",
+      "force_smali": true
+    },
+    {
       "id": "kmmovies",
       "repo": "desi",
       "match": [
