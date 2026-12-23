@@ -10,7 +10,6 @@
     ],
     "description": "4khdHub: Download & Stream Latest Bollywood, Hollywood, South Hindi, Hindi Dubbed Movies & Web Series in 4K —",
     "fileSize": 96984,
-    "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "hi",
     "tvTypes": [
       "Movie",
@@ -31,7 +30,6 @@
     ],
     "description": "Hindi Dubbed Anime & Donghua Provider",
     "fileSize": 66820,
-    "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "hi",
     "tvTypes": [
       "Movie",
@@ -53,7 +51,6 @@
     ],
     "description": "Anizone- Multi Language Anime Provider",
     "fileSize": 61709,
-    "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "en",
     "tvTypes": [
       "Movie",
@@ -75,7 +72,6 @@
     ],
     "description": "Movies and Series upto 4K",
     "fileSize": 38129,
-    "repositoryUrl": "https://github.com/SaurabhKaperwan/CSX",
     "language": "hi",
     "tvTypes": [
       "TvSeries",
@@ -91,7 +87,6 @@
     "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/CastleTvProvider/icon.png",
     "fileHash": "sha256-64ea611678bba132ea2afb09aa8408a429a11414e96982aba3c9dabdb2211000",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
     "fileSize": 87015,
     "status": 1,
     "language": "ta",
@@ -119,7 +114,6 @@
     ],
     "description": "One stop solution for Movies, Series, Anime, AsianDrama and Torrents",
     "fileSize": 695013,
-    "repositoryUrl": "https://github.com/SaurabhKaperwan/CSX",
     "language": "en",
     "tvTypes": [
       "TvSeries",
@@ -136,7 +130,6 @@
     "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/CNC%20Verse/icon.png",
     "fileHash": "sha256-43b51fb015e28a8d5e68fe0f2450885d2d1cbeb0bedcf790a3189976627023af",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
     "fileSize": 93965,
     "status": 1,
     "language": "ta",
@@ -164,7 +157,6 @@
     ],
     "description": "Watch the best online documentary films.Stunning collection of awesome, eyeopening, interesting, just released, full documentaries.",
     "fileSize": 15657,
-    "repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
     "language": "en",
     "tvTypes": [
       "Documentary"
@@ -184,7 +176,6 @@
     ],
     "description": "Curated collection of Providers",
     "fileSize": 1128555,
-    "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
       "Movie",
@@ -205,7 +196,6 @@
     ],
     "description": "AniList & Kitsu Catalog with Anime Providers",
     "fileSize": 1052686,
-    "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
       "Anime",
@@ -227,7 +217,6 @@
     ],
     "description": "Live sports and TV channels from JioTV+, Jio Hotstar, Sony LIV and FanCode",
     "fileSize": 61932,
-    "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "hi",
     "tvTypes": [
       "Live"
@@ -247,7 +236,6 @@
     ],
     "description": "HDHub4u: Download & Stream Latest Bollywood, Hollywood, South Hindi, Hindi Dubbed Movies & Web Series in 480p, 720p, 1080p & 4K — with direct HubCloud, HubDrive & PlayDrive links.",
     "fileSize": 89494,
-    "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "hi",
     "tvTypes": [
       "Movie",
@@ -267,7 +255,6 @@
       "Sandy"
     ],
     "fileSize": 214596,
-    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
       "Anime",
@@ -288,7 +275,6 @@
     ],
     "description": "Federated embed-server resolver keyed by TMDB/IMDB id. Races dozens of independent HLS/DASH servers, picks the fastest CDN per title, and exposes multi-language audio + per-quality links.",
     "fileSize": 557692,
-    "repositoryUrl": "https://github.com/dipender98/Indflix",
     "language": "hi",
     "tvTypes": [
       "Movie",
@@ -314,7 +300,6 @@
       "Movie",
       "TvSeries"
     ],
-    "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/jiotv.cs3",
     "description": "JioTV - Live JioTV channels + Live Sports (live events, sports channels & highlights)",
     "fileHash": "sha256-fe789517b41e805b76867262ebb65ac00abc982570379bf278f0301376a7e36b",
@@ -325,7 +310,6 @@
     "iconUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/master/Logos/JioTVPlusProvider/logo.png",
     "fileHash": "sha256-e8932b2a88d330390bc0c79258da7e6a8bfe6bc8025678924063f27f68a268a3",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
     "fileSize": 59487,
     "status": 1,
     "language": "ta",
@@ -352,7 +336,6 @@
     ],
     "description": "KMMovies: Download & Stream Free Latest Hindi, English & Dubbed Movies in 480p, 720p, 1080p & 4K – Formerly Khatrimaza.",
     "fileSize": 96081,
-    "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "hi",
     "tvTypes": [
       "Movie",
@@ -367,7 +350,6 @@
     "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/MovieBoxProviderIN/icon.png",
     "fileHash": "sha256-0ecdd20c22a35105418ce5f38378a51d093ac4d151d2eb3d685ab8a71ec64508",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
     "fileSize": 93157,
     "status": 1,
     "language": "ta",
@@ -395,7 +377,6 @@
     ],
     "description": "MovieBox Native - Pure API Provider with Crypto Bypass",
     "fileSize": 116241,
-    "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "hi",
     "tvTypes": [
       "Movie",
@@ -417,7 +398,6 @@
     ],
     "description": "Multi Language Movies and Series Provider",
     "fileSize": 370180,
-    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "hi",
     "tvTypes": [
       "Movie",
@@ -438,7 +418,6 @@
     ],
     "description": "High Quality Movies and TV Shows",
     "fileSize": 47290,
-    "repositoryUrl": "https://github.com/SaurabhKaperwan/CSX",
     "language": "hi",
     "tvTypes": [
       "TvSeries",
@@ -461,7 +440,6 @@
     ],
     "description": "Movieshunt Provider for Hindi Dubbed, Bollywood, Hollywood Movies & Web Series.",
     "fileSize": 71912,
-    "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "hi",
     "tvTypes": [
       "Movie",
@@ -483,7 +461,6 @@
     ],
     "description": "Includes Topmovies",
     "fileSize": 44518,
-    "repositoryUrl": "https://github.com/SaurabhKaperwan/CSX",
     "tvTypes": [
       "TvSeries",
       "Movie",
@@ -506,7 +483,6 @@
     ],
     "description": "Fast and Multi-Language Provider",
     "fileSize": 136152,
-    "repositoryUrl": "https://github.com/dipender98/Indflix",
     "language": "hi",
     "tvTypes": [
       "Movie",
@@ -530,7 +506,6 @@
     ],
     "description": "Netflix, Prime Video, Disney+ & more",
     "fileSize": 788266,
-    "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
       "Movie",
@@ -551,7 +526,6 @@
     ],
     "description": "Discover dubbed and subtitled short dramas from multiple platforms and open every available episode on ONShort.",
     "fileSize": 18101,
-    "repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
     "language": "en",
     "tvTypes": [
       "AsianDrama"
@@ -571,7 +545,6 @@
     ],
     "description": "StreamHub -  Multilingual provider Non-Stop Solution For Streaming Movies/Tv series & Anime ",
     "fileSize": 1799733,
-    "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "hi",
     "tvTypes": [
       "Movie",
@@ -595,7 +568,6 @@
     ],
     "description": "#1 best extension based on MultiAPI",
     "fileSize": 2444959,
-    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
       "AsianDrama",
@@ -620,7 +592,6 @@
     ],
     "description": "SuperStream (Retrieve the cookie using Login with Google to properly utilize SuperStream.",
     "fileSize": 344747,
-    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
       "AsianDrama",
@@ -645,7 +616,6 @@
     ],
     "description": "Indian Multi-language 4K Provider",
     "fileSize": 274460,
-    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
       "Movie",
@@ -666,7 +636,6 @@
     ],
     "description": "VegaMovies Provider for Dual Audio, Bollywood and Hollywood Movies and TV Shows",
     "fileSize": 98218,
-    "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "hi",
     "tvTypes": [
       "TvSeries",
@@ -688,7 +657,6 @@
     ],
     "description": "Includes Rogmovies, GokuHD",
     "fileSize": 297076,
-    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "hi",
     "tvTypes": [
       "TvSeries",
@@ -711,7 +679,6 @@
     ],
     "description": "Movies and series from Vegamovies and Rogmovies in one place",
     "fileSize": 91985,
-    "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
       "Movie",
@@ -732,7 +699,6 @@
     ],
     "description": "WatchDrama — Free Short Drama Streaming",
     "fileSize": 59886,
-    "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "en",
     "tvTypes": [
       "TvSeries",
