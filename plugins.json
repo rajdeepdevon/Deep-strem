@@ -9,7 +9,7 @@
       "Sandy"
     ],
     "description": "4khdHub: Download & Stream Latest Bollywood, Hollywood, South Hindi, Hindi Dubbed Movies & Web Series in 4K —",
-    "fileSize": 96984,
+    "fileSize": 97276,
     "language": "hi",
     "tvTypes": [
       "Movie",
@@ -17,7 +17,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/4khdhub.png",
     "apiVersion": 1,
-    "fileHash": "sha256-d78fd64dc50b9499de15f51b0adf89eea132571a39ee778fe91e831f36aad88a"
+    "fileHash": "sha256-e398c423cbba642540dc528c59ecfd7cdc057e485e6656c506f3d945a5403998"
   },
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/animedubhindi.cs3",
@@ -29,7 +29,7 @@
       "Sandy"
     ],
     "description": "Hindi Dubbed Anime & Donghua Provider",
-    "fileSize": 66820,
+    "fileSize": 67149,
     "language": "hi",
     "tvTypes": [
       "Movie",
@@ -38,7 +38,7 @@
     ],
     "iconUrl": "https://www.animedubhindi.link/favicon.ico",
     "apiVersion": 1,
-    "fileHash": "sha256-199168cc595338c03e5c44f04ea970e5b249bf1b02710eea830a00bc46b329fa"
+    "fileHash": "sha256-6b8db6e73e31d1b95d28eed77cc71b0bd03756db0b4ac2776488c0a7a5a95b28"
   },
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/anizone.cs3",
@@ -50,7 +50,7 @@
       "Sandy"
     ],
     "description": "Anizone- Multi Language Anime Provider",
-    "fileSize": 61709,
+    "fileSize": 62023,
     "language": "en",
     "tvTypes": [
       "Movie",
@@ -59,7 +59,7 @@
     ],
     "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fanizone.to&size=256",
     "apiVersion": 1,
-    "fileHash": "sha256-61d811eb46024bed00d275baa89f34080534ec3ac3623b1e70931008e9790397"
+    "fileHash": "sha256-5e70a10a72a8d70ea80779d14870b0f5570ed154d18deec208accd868bb18e50"
   },
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/bollyflix.cs3",
@@ -235,7 +235,7 @@
       "Sandy"
     ],
     "description": "HDHub4u: Download & Stream Latest Bollywood, Hollywood, South Hindi, Hindi Dubbed Movies & Web Series in 480p, 720p, 1080p & 4K — with direct HubCloud, HubDrive & PlayDrive links.",
-    "fileSize": 89494,
+    "fileSize": 89821,
     "language": "hi",
     "tvTypes": [
       "Movie",
@@ -243,7 +243,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/hdhub4u.png",
     "apiVersion": 1,
-    "fileHash": "sha256-b547e99b59c8e7292699b74e863185748f0dc957b4f50bf76236c3905e56b801"
+    "fileHash": "sha256-5953f66f546cd1cb0893a714eb1c30a32d460654db76ec7e47fe1e1a81726070"
   },
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/HiAnime.cs3",
@@ -328,14 +328,14 @@
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/JustPlay.cs3",
     "status": 1,
-    "version": 62,
+    "version": 64,
     "name": "JustPlay",
     "internalName": "JustPlay",
     "authors": [
       "Sandy"
     ],
     "description": "Movies, series and live sports from multiple sources all in one collection of best sources with stream and download support ",
-    "fileSize": 712210,
+    "fileSize": 729997,
     "language": "en",
     "tvTypes": [
       "Movie",
@@ -343,7 +343,7 @@
     ],
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSknDTJSN2AhrHzfxF75gr9-qG4x-JzwHRnvPDjZP2aa-93KRaXPF1_ZQdm&s=10",
     "apiVersion": 1,
-    "fileHash": "sha256-65076fd81f29308cb2349912d828386e842d1455624d664d270a7de50ef93a2f"
+    "fileHash": "sha256-fa1fe6af2e8746177d3b7fac8b4c35c533de471cdc778cc626dd9fcfa40f780b"
   },
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/kmmovies.cs3",
@@ -355,7 +355,7 @@
       "Sandy"
     ],
     "description": "KMMovies: Download & Stream Free Latest Hindi, English & Dubbed Movies in 480p, 720p, 1080p & 4K – Formerly Khatrimaza.",
-    "fileSize": 96081,
+    "fileSize": 96390,
     "language": "hi",
     "tvTypes": [
       "Movie",
@@ -364,13 +364,13 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/kmmovies.png",
     "apiVersion": 1,
-    "fileHash": "sha256-d9684163be0602469373986e6b0c97a18521280441eadc7344a9efa95764d422"
+    "fileHash": "sha256-b65fbcbe2480675bafd548e96a310a5c8170841191d760e0e874c66d228f4b95"
   },
   {
     "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/MovieBoxProviderIN/icon.png",
-    "fileHash": "sha256-0ecdd20c22a35105418ce5f38378a51d093ac4d151d2eb3d685ab8a71ec64508",
+    "fileHash": "sha256-28b724e57b2e4929c23184727ea0136f41aa95caf48576287a15ec1d1ce59487",
     "apiVersion": 1,
-    "fileSize": 93157,
+    "fileSize": 91336,
     "status": 1,
     "language": "ta",
     "authors": [
@@ -380,7 +380,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 58,
+    "version": 59,
     "internalName": "MovieBoxProviderIN",
     "description": "Multi Language Movies and Series Provider (Local homepage based on region)",
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/moviebox_cnc.cs3",
@@ -396,7 +396,7 @@
       "Sandy"
     ],
     "description": "MovieBox Native - Pure API Provider with Crypto Bypass",
-    "fileSize": 116241,
+    "fileSize": 116515,
     "language": "hi",
     "tvTypes": [
       "Movie",
@@ -405,7 +405,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/IMG-20260920-WA0000.jpg",
     "apiVersion": 1,
-    "fileHash": "sha256-e5ffa421fce859891ce021dac64db4aaa39b5e1fe0bac73c9395e8d76d39b997"
+    "fileHash": "sha256-5a0b5d3c786a5a9c186a45b9171f9cd5330580c12a0f3a66b5d0820dbcc60f20"
   },
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/MovieBoxPhisher.cs3",
@@ -459,7 +459,7 @@
       "Sandy"
     ],
     "description": "Movieshunt Provider for Hindi Dubbed, Bollywood, Hollywood Movies & Web Series.",
-    "fileSize": 71912,
+    "fileSize": 72237,
     "language": "hi",
     "tvTypes": [
       "Movie",
@@ -468,7 +468,7 @@
     ],
     "iconUrl": "https://movieshunt.living/wp-content/uploads/2024/11/favicon-icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-14e8fad5948ee79d50d82880af85b126d132d86ed488c057358e853dfe0bac92"
+    "fileHash": "sha256-474fdd67c6cfcf435610c82c677517f80913a27d62e496de8ee072a585b3b55b"
   },
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/moviesmod.cs3",
@@ -564,7 +564,7 @@
       "Sandy"
     ],
     "description": "StreamHub -  Multilingual provider Non-Stop Solution For Streaming Movies/Tv series & Anime ",
-    "fileSize": 1799733,
+    "fileSize": 1800095,
     "language": "hi",
     "tvTypes": [
       "Movie",
@@ -575,19 +575,19 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/images%20(1).jpeg",
     "apiVersion": 1,
-    "fileHash": "sha256-c6c9efda832d43163373f67d0cc607c80135e438419851f97bd7fc5bedc55ba9"
+    "fileHash": "sha256-397bb861ff0fdd837aed688e00941fef97adf3a931489cec801719737b30f2ce"
   },
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/StreamPlay.cs3",
     "status": 1,
-    "version": 773,
+    "version": 774,
     "name": "StreamPlay",
     "internalName": "StreamPlay",
     "authors": [
       "Sandy"
     ],
     "description": "#1 best extension based on MultiAPI",
-    "fileSize": 2450185,
+    "fileSize": 2523176,
     "language": "en",
     "tvTypes": [
       "AsianDrama",
@@ -599,7 +599,7 @@
     ],
     "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
     "apiVersion": 1,
-    "fileHash": "sha256-64308ec78e3864274aed0b16a0e8a5030e559a795ef5a08725dc5f5c602f0252"
+    "fileHash": "sha256-28947dacabbbf272d29750089e0a65118697cfc1353d03b68aedbdc132ac8023"
   },
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/SuperStream.cs3",
@@ -655,7 +655,7 @@
       "Sandy"
     ],
     "description": "VegaMovies Provider for Dual Audio, Bollywood and Hollywood Movies and TV Shows",
-    "fileSize": 98218,
+    "fileSize": 98516,
     "language": "hi",
     "tvTypes": [
       "TvSeries",
@@ -664,7 +664,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/images%20(2).jpeg",
     "apiVersion": 1,
-    "fileHash": "sha256-3bf598407fd744b548db845ad778dbd5ffeb564ba574a8ea288c89ffcbec6225"
+    "fileHash": "sha256-02d9f6952853bfe8c1c6cf7b27abe396200422df359cf107004918c57fcab60e"
   },
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/VegaMoviesPhisher.cs3",
@@ -718,7 +718,7 @@
       "Sandy"
     ],
     "description": "WatchDrama — Free Short Drama Streaming",
-    "fileSize": 59886,
+    "fileSize": 60201,
     "language": "en",
     "tvTypes": [
       "TvSeries",
@@ -727,6 +727,6 @@
     ],
     "iconUrl": "https://watchdrama.app/icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-63c356a055108d5e0974a70f2bc0a3d11aace5d89d0f9d09229174796f264f27"
+    "fileHash": "sha256-71aca837206a0060d742f6ad2e348aee00d7cf0d740dcf1912c6b8e463690a40"
   }
 ]
