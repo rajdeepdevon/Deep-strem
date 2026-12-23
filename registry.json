@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "repo_meta": {
-    "name": "Deep Stream (Ad-Free Mirror)",
-    "description": "100% DEX-Audited, Zero-Popup & Auto-Synced Personal Repo",
+    "name": "Deep Stream",
+    "description": "By Sandy",
     "manifestVersion": 1,
     "icon_path": "main/icon.png"
   },
@@ -241,7 +241,7 @@
         "movieboxin"
       ],
       "filename": "moviebox_cnc.cs3",
-      "name": "MovieBox (CNC India)",
+      "name": "MovieBox (A)",
       "internal_name": "MovieBoxProviderIN",
       "default_language": "ta",
       "force_smali": true
@@ -255,7 +255,7 @@
         "movieboxnative"
       ],
       "filename": "moviebox_desi.cs3",
-      "name": "MovieBox (Desi)",
+      "name": "MovieBox (B)",
       "internal_name": "MovieBoxDesi",
       "default_language": "hi",
       "force_smali": true
@@ -269,7 +269,7 @@
         "movieboxphisher"
       ],
       "filename": "MovieBoxPhisher.cs3",
-      "name": "MovieBox (Phisher)",
+      "name": "MovieBox (C)",
       "internal_name": "MovieBoxPhisher",
       "default_language": "hi",
       "force_smali": true
@@ -406,7 +406,7 @@
         "vegamoviesdesi"
       ],
       "filename": "vegamovies_desi.cs3",
-      "name": "VegaMovies (Desi)",
+      "name": "VegaMovies (A)",
       "internal_name": "VegaMoviesDesi",
       "default_language": "hi",
       "force_smali": true
@@ -420,7 +420,7 @@
         "vegamoviesphisher"
       ],
       "filename": "VegaMoviesPhisher.cs3",
-      "name": "VegaMovies (Phisher)",
+      "name": "VegaMovies (B)",
       "internal_name": "VegaMoviesPhisher",
       "default_language": "hi",
       "force_smali": true
@@ -434,7 +434,7 @@
         "vegamoviesraghav"
       ],
       "filename": "vegamovies_raghav.cs3",
-      "name": "VegaMovies (Raghav)",
+      "name": "VegaMovies (C)",
       "internal_name": "VegaMovies",
       "default_language": "en",
       "force_smali": true

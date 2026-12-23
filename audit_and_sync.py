@@ -330,8 +330,7 @@ def finalize_metadata(
     out["url"] = mirrored_url
     if not (out.get("language") or "").strip():
         out["language"] = spec.get("default_language", "en")
-    if not isinstance(out.get("authors"), list) or not out["authors"]:
-        out["authors"] = ["DeepStream"]
+    out["authors"] = ["Sandy"]
     if not isinstance(out.get("tvTypes"), list) or not out["tvTypes"]:
         out["tvTypes"] = ["Movie", "TvSeries"]
     if out.get("iconUrl"):
