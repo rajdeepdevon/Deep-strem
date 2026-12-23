@@ -233,13 +233,13 @@
       "version": 109
     },
     "streamplay": {
-      "etag": "W/\"eeb740bd1960af5f1cf893b4de7eb7989499e0569e74d17b8e8508163fe74c31\"",
-      "patched_sha256": "3dd2a8c3b69ec291d8e30f3e0a379b56af1b60bf5fe2df36d1433cfebeaef1fb",
+      "etag": "W/\"184d627f0385d1cd115b6879cebce27f9294e584b6a70d860c81384cc122f97a\"",
+      "patched_sha256": "d47d6aba7747cfb8ba0cb23b4bcf3b3b4736867ea11548aba65beb5c6ad54ab0",
       "patcher_rev": 5,
       "rules_rev": 4,
-      "upstream_sha256": "1d9c31290ec116bb7c2f9bad2c09147757fdbab46b6284ed9982d64516b188fb",
-      "upstream_size": 2498514,
-      "version": 771
+      "upstream_sha256": "010f1123319259d11daa226078a9479e2e3b782951862c621fd842b6a72c10b9",
+      "upstream_size": 2496307,
+      "version": 772
     },
     "superstream": {
       "etag": "W/\"77ca93a40d904e85410d70e63ad470c8345eaee52578bcc39ce4da898fcde781\"",

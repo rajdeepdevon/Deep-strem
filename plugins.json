@@ -6,7 +6,7 @@
     "name": "4khdHub",
     "internalName": "4khdHub",
     "authors": [
-      "Faisal"
+      "Sandy"
     ],
     "description": "4khdHub: Download & Stream Latest Bollywood, Hollywood, South Hindi, Hindi Dubbed Movies & Web Series in 4K —",
     "fileSize": 96984,
@@ -27,7 +27,7 @@
     "name": "AnimeDubHindi",
     "internalName": "AnimeDubHindi",
     "authors": [
-      "Faisal"
+      "Sandy"
     ],
     "description": "Hindi Dubbed Anime & Donghua Provider",
     "fileSize": 66820,
@@ -49,7 +49,7 @@
     "name": "Anizone",
     "internalName": "Anizone",
     "authors": [
-      "Faisal"
+      "Sandy"
     ],
     "description": "Anizone- Multi Language Anime Provider",
     "fileSize": 61709,
@@ -71,7 +71,7 @@
     "name": "Bollyflix",
     "internalName": "Bollyflix",
     "authors": [
-      "megix"
+      "Sandy"
     ],
     "description": "Movies and Series upto 4K",
     "fileSize": 38129,
@@ -96,7 +96,7 @@
     "status": 1,
     "language": "ta",
     "authors": [
-      "NivinCNC"
+      "Sandy"
     ],
     "tvTypes": [
       "Movie",
@@ -115,7 +115,7 @@
     "name": "CineStream",
     "internalName": "CineStream",
     "authors": [
-      "megix"
+      "Sandy"
     ],
     "description": "One stop solution for Movies, Series, Anime, AsianDrama and Torrents",
     "fileSize": 695013,
@@ -141,7 +141,7 @@
     "status": 1,
     "language": "ta",
     "authors": [
-      "NivinCNC"
+      "Sandy"
     ],
     "tvTypes": [
       "Movie",
@@ -160,7 +160,7 @@
     "name": "DocumentaryArea",
     "internalName": "DocumentaryArea",
     "authors": [
-      "ByAyzen"
+      "Sandy"
     ],
     "description": "Watch the best online documentary films.Stunning collection of awesome, eyeopening, interesting, just released, full documentaries.",
     "fileSize": 15657,
@@ -180,7 +180,7 @@
     "name": "Eclipsia",
     "internalName": "Eclipsia",
     "authors": [
-      "Eclipsia"
+      "Sandy"
     ],
     "description": "Curated collection of Providers",
     "fileSize": 1128555,
@@ -201,7 +201,7 @@
     "name": "EclipsiaAnime",
     "internalName": "EclipsiaAnime",
     "authors": [
-      "Eclipsia"
+      "Sandy"
     ],
     "description": "AniList & Kitsu Catalog with Anime Providers",
     "fileSize": 1052686,
@@ -223,7 +223,7 @@
     "name": "EliteStreams",
     "internalName": "EliteStreams",
     "authors": [
-      "KSHITIJ8473"
+      "Sandy"
     ],
     "description": "Live sports and TV channels from JioTV+, Jio Hotstar, Sony LIV and FanCode",
     "fileSize": 61932,
@@ -243,7 +243,7 @@
     "name": "Hdhub4u",
     "internalName": "Hdhub4u",
     "authors": [
-      "Faisal"
+      "Sandy"
     ],
     "description": "HDHub4u: Download & Stream Latest Bollywood, Hollywood, South Hindi, Hindi Dubbed Movies & Web Series in 480p, 720p, 1080p & 4K — with direct HubCloud, HubDrive & PlayDrive links.",
     "fileSize": 89494,
@@ -264,7 +264,7 @@
     "name": "HiAnime",
     "internalName": "HiAnime",
     "authors": [
-      "Phisher98"
+      "Sandy"
     ],
     "fileSize": 214596,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
@@ -284,7 +284,7 @@
     "name": "IndStream",
     "internalName": "IndStream",
     "authors": [
-      "Indflix"
+      "Sandy"
     ],
     "description": "Federated embed-server resolver keyed by TMDB/IMDB id. Races dozens of independent HLS/DASH servers, picks the fastest CDN per title, and exposes multi-language audio + per-quality links.",
     "fileSize": 557692,
@@ -308,7 +308,7 @@
     "apiVersion": 1,
     "language": "hi",
     "authors": [
-      "AllForU"
+      "Sandy"
     ],
     "tvTypes": [
       "Movie",
@@ -330,7 +330,7 @@
     "status": 1,
     "language": "ta",
     "authors": [
-      "NivinCNC"
+      "Sandy"
     ],
     "tvTypes": [
       "Live"
@@ -348,7 +348,7 @@
     "name": "KmMovies",
     "internalName": "KmMovies",
     "authors": [
-      "Faisal"
+      "Sandy"
     ],
     "description": "KMMovies: Download & Stream Free Latest Hindi, English & Dubbed Movies in 480p, 720p, 1080p & 4K – Formerly Khatrimaza.",
     "fileSize": 96081,
@@ -372,7 +372,7 @@
     "status": 1,
     "language": "ta",
     "authors": [
-      "NivinCNC"
+      "Sandy"
     ],
     "tvTypes": [
       "Movie",
@@ -382,16 +382,16 @@
     "internalName": "MovieBoxProviderIN",
     "description": "Multi Language Movies and Series Provider (Local homepage based on region)",
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/moviebox_cnc.cs3",
-    "name": "MovieBox (CNC India)"
+    "name": "MovieBox (A)"
   },
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/moviebox_desi.cs3",
     "status": 1,
     "version": 14,
-    "name": "MovieBox (Desi)",
+    "name": "MovieBox (B)",
     "internalName": "MovieBoxDesi",
     "authors": [
-      "Faisal"
+      "Sandy"
     ],
     "description": "MovieBox Native - Pure API Provider with Crypto Bypass",
     "fileSize": 116241,
@@ -410,10 +410,10 @@
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/MovieBoxPhisher.cs3",
     "status": 1,
     "version": 51,
-    "name": "MovieBox (Phisher)",
+    "name": "MovieBox (C)",
     "internalName": "MovieBoxPhisher",
     "authors": [
-      "NivinCNC,Phisher98"
+      "Sandy"
     ],
     "description": "Multi Language Movies and Series Provider",
     "fileSize": 370180,
@@ -434,7 +434,7 @@
     "name": "MoviesDrive",
     "internalName": "MoviesDrive",
     "authors": [
-      "megix"
+      "Sandy"
     ],
     "description": "High Quality Movies and TV Shows",
     "fileSize": 47290,
@@ -457,7 +457,7 @@
     "name": "MoviesHunt",
     "internalName": "MoviesHunt",
     "authors": [
-      "Faisal"
+      "Sandy"
     ],
     "description": "Movieshunt Provider for Hindi Dubbed, Bollywood, Hollywood Movies & Web Series.",
     "fileSize": 71912,
@@ -479,7 +479,7 @@
     "name": "Moviesmod",
     "internalName": "Moviesmod",
     "authors": [
-      "megix"
+      "Sandy"
     ],
     "description": "Includes Topmovies",
     "fileSize": 44518,
@@ -502,7 +502,7 @@
     "name": "Multimovies",
     "internalName": "Multimovies",
     "authors": [
-      "Indflix"
+      "Sandy"
     ],
     "description": "Fast and Multi-Language Provider",
     "fileSize": 136152,
@@ -526,7 +526,7 @@
     "name": "NetMirror",
     "internalName": "NetMirror",
     "authors": [
-      "Eclipsia"
+      "Sandy"
     ],
     "description": "Netflix, Prime Video, Disney+ & more",
     "fileSize": 788266,
@@ -547,7 +547,7 @@
     "name": "OnShort",
     "internalName": "OnShort",
     "authors": [
-      "kraptor"
+      "Sandy"
     ],
     "description": "Discover dubbed and subtitled short dramas from multiple platforms and open every available episode on ONShort.",
     "fileSize": 18101,
@@ -567,7 +567,7 @@
     "name": "StreamHubOne",
     "internalName": "StreamHubOne",
     "authors": [
-      "Faisal"
+      "Sandy"
     ],
     "description": "StreamHub -  Multilingual provider Non-Stop Solution For Streaming Movies/Tv series & Anime ",
     "fileSize": 1799733,
@@ -587,15 +587,14 @@
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/StreamPlay.cs3",
     "status": 1,
-    "version": 771,
+    "version": 772,
     "name": "StreamPlay",
     "internalName": "StreamPlay",
     "authors": [
-      "Phisher98",
-      "Hexated"
+      "Sandy"
     ],
     "description": "#1 best extension based on MultiAPI",
-    "fileSize": 2447487,
+    "fileSize": 2444959,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -608,7 +607,7 @@
     ],
     "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
     "apiVersion": 1,
-    "fileHash": "sha256-3dd2a8c3b69ec291d8e30f3e0a379b56af1b60bf5fe2df36d1433cfebeaef1fb"
+    "fileHash": "sha256-d47d6aba7747cfb8ba0cb23b4bcf3b3b4736867ea11548aba65beb5c6ad54ab0"
   },
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/SuperStream.cs3",
@@ -617,7 +616,7 @@
     "name": "SuperStream",
     "internalName": "SuperStream",
     "authors": [
-      "Phisher98"
+      "Sandy"
     ],
     "description": "SuperStream (Retrieve the cookie using Login with Google to properly utilize SuperStream.",
     "fileSize": 344747,
@@ -642,7 +641,7 @@
     "name": "UHDmoviesProvider",
     "internalName": "UHDmoviesProvider",
     "authors": [
-      "Phisher98"
+      "Sandy"
     ],
     "description": "Indian Multi-language 4K Provider",
     "fileSize": 274460,
@@ -660,10 +659,10 @@
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/vegamovies_desi.cs3",
     "status": 1,
     "version": 21,
-    "name": "VegaMovies (Desi)",
+    "name": "VegaMovies (A)",
     "internalName": "VegaMoviesDesi",
     "authors": [
-      "Faisal"
+      "Sandy"
     ],
     "description": "VegaMovies Provider for Dual Audio, Bollywood and Hollywood Movies and TV Shows",
     "fileSize": 98218,
@@ -682,11 +681,10 @@
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/VegaMoviesPhisher.cs3",
     "status": 1,
     "version": 90,
-    "name": "VegaMovies (Phisher)",
+    "name": "VegaMovies (B)",
     "internalName": "VegaMoviesPhisher",
     "authors": [
-      "megix",
-      "Phisher98"
+      "Sandy"
     ],
     "description": "Includes Rogmovies, GokuHD",
     "fileSize": 297076,
@@ -706,10 +704,10 @@
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/vegamovies_raghav.cs3",
     "status": 1,
     "version": 11,
-    "name": "VegaMovies (Raghav)",
+    "name": "VegaMovies (C)",
     "internalName": "VegaMovies",
     "authors": [
-      "KSHITIJ8473"
+      "Sandy"
     ],
     "description": "Movies and series from Vegamovies and Rogmovies in one place",
     "fileSize": 91985,
@@ -730,7 +728,7 @@
     "name": "WatchDrama",
     "internalName": "WatchDrama",
     "authors": [
-      "Faisal"
+      "Sandy"
     ],
     "description": "WatchDrama — Free Short Drama Streaming",
     "fileSize": 59886,
