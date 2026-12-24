@@ -1,8 +1,8 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-12-23 22:23 UTC
+- **Last Sync:** 2026-12-24 03:56 UTC
 - **Active Clean Mirrored Plugins:** 35 / 35
 - **Smali Fortress Revision:** v5 (Smali 3.0.10 | Rules v4)
-- **Sync Breakdown:** Updated `3` | Hotfixes `10` | Neutralized `64` sinks across `13` plugins | Anti-Downgrade `3` | Quarantined `0` | Cached `18` | Fallbacks `1`
+- **Sync Breakdown:** Updated `0` | Hotfixes `0` | Neutralized `0` sinks across `0` plugins | Anti-Downgrade `3` | Quarantined `0` | Cached `31` | Fallbacks `1`
 
 ## Active Extensions
 - `4khdHub` (v4, `hi`, 94 KB)
@@ -42,32 +42,9 @@
 - `WatchDrama` (v1, `en`, 58 KB)
 
 ## Neutralization, Hotfix & Anti-Downgrade Events
-- `4khdHub` (v4): neutralized 5 sink(s) [buy me a coffee, buymeacoffee, discord.gg/, t.me/]
-- `4khdHub` (v4): silent same-version hotfix synced
-- `AnimeDubHindi` (v5): neutralized 5 sink(s) [buy me a coffee, buymeacoffee, discord.gg/, t.me/]
-- `AnimeDubHindi` (v5): silent same-version hotfix synced
-- `Anizone` (v4): neutralized 5 sink(s) [buy me a coffee, buymeacoffee, discord.gg/, t.me/]
-- `Anizone` (v4): silent same-version hotfix synced
 - `Eclipsia`: blocked upstream downgrade (upstream v22 < cached v25); kept v25
 - `EclipsiaAnime`: blocked upstream downgrade (upstream v15 < cached v16); kept v16
-- `Hdhub4u` (v4): neutralized 5 sink(s) [buy me a coffee, buymeacoffee, discord.gg/, t.me/]
-- `Hdhub4u` (v4): silent same-version hotfix synced
-- `JustPlay` (v64): neutralized 2 sink(s) [buymeacoffee, discord.gg/, join discord, monthly goal]
-- `KmMovies` (v6): neutralized 5 sink(s) [buy me a coffee, buymeacoffee, discord.gg/, t.me/]
-- `KmMovies` (v6): silent same-version hotfix synced
-- `MovieBox (A)` (v59): neutralized 2 sink(s) [keep it alive, monthly goal, watch an ad to support]
-- `MovieBox (B)` (v14): neutralized 9 sink(s) [buy me a coffee, buymeacoffee, discord.gg/, join desi repo]
-- `MovieBox (B)` (v14): silent same-version hotfix synced
-- `MoviesHunt` (v4): neutralized 5 sink(s) [buy me a coffee, buymeacoffee, discord.gg/, t.me/]
-- `MoviesHunt` (v4): silent same-version hotfix synced
 - `NetMirror`: blocked upstream downgrade (upstream v11 < cached v12); kept v12
-- `StreamHubOne` (v109): neutralized 5 sink(s) [buy me a coffee, buymeacoffee, discord.gg/, t.me/]
-- `StreamHubOne` (v109): silent same-version hotfix synced
-- `StreamPlay` (v774): neutralized 2 sink(s) [buymeacoffee, goal missed, keep it alive, monthly goal]
-- `VegaMovies (A)` (v21): neutralized 5 sink(s) [buy me a coffee, buymeacoffee, discord.gg/, t.me/]
-- `VegaMovies (A)` (v21): silent same-version hotfix synced
-- `WatchDrama` (v1): neutralized 9 sink(s) [buy me a coffee, buymeacoffee, discord.gg/, join desi repo]
-- `WatchDrama` (v1): silent same-version hotfix synced
 
 ## Plugin Fallbacks & Warnings
 - `Multimovies`: preserved cache (missing in upstream repo 'indflix')
