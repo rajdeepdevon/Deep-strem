@@ -104,12 +104,12 @@
       "version": 4
     },
     "hianime": {
-      "etag": "W/\"4ff8dd546d6c55b2f8048272de172042a67cb36936f4220f5fbb6393e0635b18\"",
-      "patched_sha256": "2f4279d40d360a131fefdb575a6051a00bb9c8c42f6e9c16ed26ef2a25ea3e57",
+      "etag": "W/\"1bb04b310736a90c33a20aa1d49e0af97eb691316056938a41dc515f0f3f27a8\"",
+      "patched_sha256": "dfa15654f19a6879fcc1a99f96647bd198d3eb54b4eeb5c28d39e2e5b3d6ad99",
       "patcher_rev": 5,
       "rules_rev": 4,
-      "upstream_sha256": "53f7bb68b8983202473a7e2ee145416da36c00f074151f188befd303899d959b",
-      "upstream_size": 218915,
+      "upstream_sha256": "42ce2438fc77bedd3031ca7f1b37eb53f00a2b6b1c37e7b84e608e71a3aee485",
+      "upstream_size": 219753,
       "version": 5
     },
     "indstream": {
@@ -140,13 +140,13 @@
       "version": 2
     },
     "justplay": {
-      "etag": "W/\"2013f83efcec5fc63f8faa3c8f7f5d310eced472b00760dee7e3c37400d94439\"",
-      "patched_sha256": "fa1fe6af2e8746177d3b7fac8b4c35c533de471cdc778cc626dd9fcfa40f780b",
+      "etag": "W/\"cdf8ff3ca491ddbdb99ee485e1236df6ea1bb0b953a779d12e19c215f37c7979\"",
+      "patched_sha256": "fa8d1dea410efa5e1b8d86cc78bd68d94efc8fd33b8ac9a4eda4be3b9c5798df",
       "patcher_rev": 5,
       "rules_rev": 4,
-      "upstream_sha256": "32d43076f543788859aba65aaf659b8787f180a8fe910f340ad27e57654b7b2d",
-      "upstream_size": 745828,
-      "version": 64
+      "upstream_sha256": "4ce4bc64e233b57c67d8cbd7a5e3d6f341b45dccc4953101e5f2af88daf276e9",
+      "upstream_size": 745814,
+      "version": 65
     },
     "kmmovies": {
       "etag": "W/\"c1fb9661f98169a278705046547ed351cdd59ee2d618b3cc1f7d374724b3e8a7\"",
@@ -176,13 +176,13 @@
       "version": 14
     },
     "moviebox_phisher": {
-      "etag": "W/\"c055163d788df221e0098a79224f7a152824fc2a44a13f8b552b4a28c906b963\"",
-      "patched_sha256": "2f8129acf386a0b8b963bb8f6cf716fbe000914dbe383f4434efcb582ae83109",
+      "etag": "W/\"37afcc2c84e0b73654170379367fdb690d33f29769f7bafc19d64635b7b6f671\"",
+      "patched_sha256": "400342d6c2bfcbfa084055164191f32e61d774cd558fbeeb3c43502f4c28d391",
       "patcher_rev": 5,
       "rules_rev": 4,
-      "upstream_sha256": "5639dcf0ee4c0767f653026b0a2f1145c37b673d69605b917ae0ece9a6f56f6f",
-      "upstream_size": 376474,
-      "version": 51
+      "upstream_sha256": "26c734c51b639629ded8f507ef15d99ead94fd929733149893938bb273619d71",
+      "upstream_size": 377305,
+      "version": 53
     },
     "moviesdrive": {
       "etag": "W/\"646361270a5ce487df6857d6d1a7628e98e7405d95436c90de8878a72c52e367\"",
@@ -242,31 +242,31 @@
       "version": 109
     },
     "streamplay": {
-      "etag": "W/\"3f5f393fe4fbe96498ee5d7aa8ddcdbe00e893c95fa13253943bf6594113c2fc\"",
-      "patched_sha256": "28947dacabbbf272d29750089e0a65118697cfc1353d03b68aedbdc132ac8023",
+      "etag": "W/\"d51ad782246b43ea9b98b5e00bc42f62d22ca5994790de1f7b094a528b57cda4\"",
+      "patched_sha256": "de2c57dbc9377f3b7df9f888c1d9f5d015258e0a34810e4077bfb0e8afeed278",
       "patcher_rev": 5,
       "rules_rev": 4,
-      "upstream_sha256": "d6abfa19c4c2f173c064755240e163cce9058b6f5dc040f222c39033957159aa",
-      "upstream_size": 2575266,
-      "version": 774
+      "upstream_sha256": "c8f4331f42810ef9abab70280fe2c6a1a3f81edbc119506049b7b89e25782f09",
+      "upstream_size": 2575586,
+      "version": 776
     },
     "superstream": {
-      "etag": "W/\"77ca93a40d904e85410d70e63ad470c8345eaee52578bcc39ce4da898fcde781\"",
-      "patched_sha256": "a705d86ad822a37315327c74dc6a9cff5b870675bf69db07d071aac100f72574",
+      "etag": "W/\"c63d414ca3dc7bbdafb97b3d7a82b4f62cfccd25474d4dbccc791b1799eb6d15\"",
+      "patched_sha256": "9e85a28f4c7a28113085e4c4a98611917b99a3e6d95c7104de734adbe849f957",
       "patcher_rev": 5,
       "rules_rev": 4,
-      "upstream_sha256": "dee656a8dccf3a2b8ab715be1bdebb73f3e6037d59e79f381f52e6c75b134910",
-      "upstream_size": 352475,
-      "version": 60
+      "upstream_sha256": "295eff4437660b70f78f4f342e625707cd1a260eb7693015ab7769f2c7111cf4",
+      "upstream_size": 357133,
+      "version": 62
     },
     "uhdmovies": {
-      "etag": "W/\"78feb4180759fa8e8186e31ed2ce598e60195916c64b5cc24289e0fa41fb1574\"",
-      "patched_sha256": "7aa0d13a702881ee59ae2e24a3e34c1fd3dd6b38d0813fa0582a96378a7b863d",
+      "etag": "W/\"a021c2c745b6f55b69f0a09c6bac6fb34a4b45598073b4abaa0130c6923421b6\"",
+      "patched_sha256": "5d2c2e760f507ce86d980011e09bb384808c5f3b23177fda0b9f6cb72f5bdd36",
       "patcher_rev": 5,
       "rules_rev": 4,
-      "upstream_sha256": "80413b3cb1220dcb287bd81ed1d05e733013ff160539eba626e5db3efad4dce5",
-      "upstream_size": 279800,
-      "version": 54
+      "upstream_sha256": "191660336d32f9c6aa6b53e41a69f0e52c6719f3bc34c7c02d393e9d9149096d",
+      "upstream_size": 283390,
+      "version": 56
     },
     "vegamovies_desi": {
       "etag": "W/\"55e95e5b568c7c283a1dbdb36cd8d982e4debedc32574e2d5ee0a0db0b3c0a4b\"",
