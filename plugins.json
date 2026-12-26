@@ -254,7 +254,7 @@
     "authors": [
       "Sandy"
     ],
-    "fileSize": 215469,
+    "fileSize": 224643,
     "language": "en",
     "tvTypes": [
       "Anime",
@@ -262,7 +262,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=hianime.at&sz=%25size%25",
     "apiVersion": 1,
-    "fileHash": "sha256-dfa15654f19a6879fcc1a99f96647bd198d3eb54b4eeb5c28d39e2e5b3d6ad99"
+    "fileHash": "sha256-94a123385c4ccf4765420c9249697c05c99d6fb585b810d02b14f1ad3b02a5f7"
   },
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/indstream.cs3",
@@ -417,7 +417,7 @@
       "Sandy"
     ],
     "description": "Multi Language Movies and Series Provider",
-    "fileSize": 384300,
+    "fileSize": 393864,
     "language": "hi",
     "tvTypes": [
       "Movie",
@@ -425,7 +425,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/moviebox.png",
     "apiVersion": 1,
-    "fileHash": "sha256-ec69087904a2b2d4f76ae29b36066ef2ee3fa760329daccf4a44bad01d72326b"
+    "fileHash": "sha256-eaea5d963fbeff5798e89b428e2cd7c35b35b5f6394dbda22c7f3e1a5968440d"
   },
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/moviesdrive.cs3",
@@ -580,14 +580,14 @@
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/StreamPlay.cs3",
     "status": 1,
-    "version": 777,
+    "version": 778,
     "name": "StreamPlay",
     "internalName": "StreamPlay",
     "authors": [
       "Sandy"
     ],
     "description": "#1 best extension based on MultiAPI",
-    "fileSize": 2524729,
+    "fileSize": 2534932,
     "language": "en",
     "tvTypes": [
       "AsianDrama",
@@ -599,7 +599,7 @@
     ],
     "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
     "apiVersion": 1,
-    "fileHash": "sha256-2289991dd26e858599e62869f194fb9e087367e00c926b574655c82825c86092"
+    "fileHash": "sha256-448408fc905c584ef0c7d5c29ac10ab5666bb157989887173ffb47fce06c2616"
   },
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/SuperStream.cs3",
@@ -611,7 +611,7 @@
       "Sandy"
     ],
     "description": "SuperStream (Retrieve the cookie using Login with Google to properly utilize SuperStream.",
-    "fileSize": 349436,
+    "fileSize": 359383,
     "language": "en",
     "tvTypes": [
       "AsianDrama",
@@ -623,7 +623,7 @@
     ],
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=https%3A%2F%2Fwww.showbox.media%2F&size=256",
     "apiVersion": 1,
-    "fileHash": "sha256-9e85a28f4c7a28113085e4c4a98611917b99a3e6d95c7104de734adbe849f957"
+    "fileHash": "sha256-8ccfe293b5954c4718518b85d7839de141296bdc41553b66d329d4caae63a6ce"
   },
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/UHDmoviesProvider.cs3",
@@ -635,7 +635,7 @@
       "Sandy"
     ],
     "description": "Indian Multi-language 4K Provider",
-    "fileSize": 277735,
+    "fileSize": 287195,
     "language": "en",
     "tvTypes": [
       "Movie",
@@ -643,7 +643,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/LikDev-256/likdev256-tamil-providers/master/UHDmoviesProvider/icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-5d2c2e760f507ce86d980011e09bb384808c5f3b23177fda0b9f6cb72f5bdd36"
+    "fileHash": "sha256-12e0c85872e4a4273b87182e1d778d2991c47adca8d836a4091e937c6bf4204f"
   },
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/vegamovies_desi.cs3",
@@ -669,14 +669,14 @@
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/VegaMoviesPhisher.cs3",
     "status": 1,
-    "version": 92,
+    "version": 93,
     "name": "VegaMovies (B)",
     "internalName": "VegaMoviesPhisher",
     "authors": [
       "Sandy"
     ],
     "description": "Includes Rogmovies, GokuHD",
-    "fileSize": 307301,
+    "fileSize": 316851,
     "language": "hi",
     "tvTypes": [
       "TvSeries",
@@ -686,7 +686,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/VegaMovies.jpg",
     "apiVersion": 1,
-    "fileHash": "sha256-c020f72abc99d6232d518c8320162ffe6a1b21f91873963d1e5e4499fea655d2"
+    "fileHash": "sha256-37599ed7f84c425259c34a7b8355e3924e55517406c85feff014b29880b949e6"
   },
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/vegamovies_raghav.cs3",
