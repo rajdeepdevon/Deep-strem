@@ -1,0 +1,301 @@
+{
+  "patcher_rev": 5,
+  "plugins": {
+    "4khdhub": {
+      "etag": "W/\"e06aa67c177fff5d372f8f453c9a81ca4bb439b33005eda3568d2c400e0eabbf\"",
+      "patched_sha256": "d78fd64dc50b9499de15f51b0adf89eea132571a39ee778fe91e831f36aad88a",
+      "patcher_rev": 5,
+      "rules_rev": 4,
+      "upstream_sha256": "083dfcaf6b65604bbe80066fdac740e24e699c6ac460a8fe5fe59e3ee42b5036",
+      "upstream_size": 97970,
+      "version": 4
+    },
+    "animedubhindi": {
+      "etag": "W/\"a1c627ef75bcfceb2a6d4b682953ace96a836a06f21f4225a34a9ce29b35b63b\"",
+      "patched_sha256": "199168cc595338c03e5c44f04ea970e5b249bf1b02710eea830a00bc46b329fa",
+      "patcher_rev": 5,
+      "rules_rev": 4,
+      "upstream_sha256": "7f501a4c050504761da216acef68ed10f313051cf46981817bf256987e387fca",
+      "upstream_size": 67714,
+      "version": 5
+    },
+    "anizone": {
+      "etag": "W/\"b271f3f8b99333ea7e6a30c2cc1f4f8015c6c0a54a8cef07d57fbc7c152dd6e4\"",
+      "patched_sha256": "61d811eb46024bed00d275baa89f34080534ec3ac3623b1e70931008e9790397",
+      "patcher_rev": 5,
+      "rules_rev": 4,
+      "upstream_sha256": "990baad7a3eee2f92e1293282749f125081e91425a909ada8f2e818d19c023d0",
+      "upstream_size": 62506,
+      "version": 4
+    },
+    "bollyflix": {
+      "etag": "W/\"d1034d00cd195db5f8366f203cefd102ebee8ff4a3db424ef35be403cfeb5747\"",
+      "patched_sha256": "507b486b195b98903b0cec0fca811c27fdff6cf200f6f94a662c64dd8abe0e59",
+      "patcher_rev": 5,
+      "rules_rev": 4,
+      "upstream_sha256": "507b486b195b98903b0cec0fca811c27fdff6cf200f6f94a662c64dd8abe0e59",
+      "upstream_size": 38129,
+      "version": 33
+    },
+    "castletvprovider": {
+      "etag": "W/\"c7b685d44976d6dcd4811129fdeac44433b4bcf6851f0a0292a1ce8726e4a6a2\"",
+      "patched_sha256": "64ea611678bba132ea2afb09aa8408a429a11414e96982aba3c9dabdb2211000",
+      "patcher_rev": 5,
+      "rules_rev": 4,
+      "upstream_sha256": "c73c67b7443f3264cf9ee4bce79091e25e222362bbe15fe42ec6aed9f388fdf7",
+      "upstream_size": 88396,
+      "version": 48
+    },
+    "cinestream": {
+      "etag": "W/\"a1756828c43db8a89140f60e724de9280b2672419f83c7f54109c43a68e94a70\"",
+      "patched_sha256": "30dc643628702d6b2fe139339e59996783c95a0c1d41efe0a31872ae4d10908b",
+      "patcher_rev": 5,
+      "rules_rev": 4,
+      "upstream_sha256": "30dc643628702d6b2fe139339e59996783c95a0c1d41efe0a31872ae4d10908b",
+      "upstream_size": 695013,
+      "version": 487
+    },
+    "cnc_verse": {
+      "etag": "W/\"4962e493552748605603f68668e301bba954cfe1d245aa0f200d86bb97cbe05c\"",
+      "patched_sha256": "43b51fb015e28a8d5e68fe0f2450885d2d1cbeb0bedcf790a3189976627023af",
+      "patcher_rev": 5,
+      "rules_rev": 4,
+      "upstream_sha256": "7163e5cf6c0653b796af364045e86fcb075ec2d532dca502aeba1d9040aae7e6",
+      "upstream_size": 95033,
+      "version": 117
+    },
+    "documentaryarea": {
+      "etag": "W/\"8c0e030f8752e98ed19d7848a65285148db89eb987e3fe090298eb41b23e4156\"",
+      "patched_sha256": "021886e32fcf3b9b9de3354d568fca7654547d25192c35ae2628074461dba083",
+      "patcher_rev": 5,
+      "rules_rev": 4,
+      "upstream_sha256": "021886e32fcf3b9b9de3354d568fca7654547d25192c35ae2628074461dba083",
+      "upstream_size": 15657,
+      "version": 2
+    },
+    "eclipsia": {
+      "patched_sha256": "69f672f7b2e63f61240bbe5e08d5b87987c6f6ce9df25a74016beb2ca6699d71",
+      "patcher_rev": 5,
+      "rules_rev": 4,
+      "version": 25
+    },
+    "eclipsiaanime": {
+      "patched_sha256": "8612a56dedd82fa012e42da70df5436d9735ce9eb9fbe8ec4ce01ac53c687168",
+      "patcher_rev": 5,
+      "rules_rev": 4,
+      "version": 16
+    },
+    "elitestreams": {
+      "etag": "W/\"717ddee060f8e274831df7d02a74fa8e67d7e6b9bc043382a0070b0c7313a254\"",
+      "patched_sha256": "57c2a39b59ad9254d29679b9beeac844981c31d1b0652f15567ab0a3a0da6606",
+      "patcher_rev": 5,
+      "rules_rev": 4,
+      "upstream_sha256": "173be8ec087d6af8b62f796e049d022b19669dbbaf36fe2cfca2a382f330771b",
+      "upstream_size": 63215,
+      "version": 12
+    },
+    "hdhub4u": {
+      "etag": "W/\"e7fdc0f3ade53f5806772e6f86024caf31ceb6b45151617f1fdb0abce87e9725\"",
+      "patched_sha256": "b547e99b59c8e7292699b74e863185748f0dc957b4f50bf76236c3905e56b801",
+      "patcher_rev": 5,
+      "rules_rev": 4,
+      "upstream_sha256": "263e5c8622a5b962f55dc1cbd8f5cc1047dc63f4461e53dda9f14aef2e7b3272",
+      "upstream_size": 90532,
+      "version": 4
+    },
+    "hianime": {
+      "etag": "W/\"4ff8dd546d6c55b2f8048272de172042a67cb36936f4220f5fbb6393e0635b18\"",
+      "patched_sha256": "2f4279d40d360a131fefdb575a6051a00bb9c8c42f6e9c16ed26ef2a25ea3e57",
+      "patcher_rev": 5,
+      "rules_rev": 4,
+      "upstream_sha256": "53f7bb68b8983202473a7e2ee145416da36c00f074151f188befd303899d959b",
+      "upstream_size": 218915,
+      "version": 5
+    },
+    "indstream": {
+      "etag": "W/\"92b71d6520fe0d150b082a6d6270ba1a11efeb21bde0b8b190b9643e251b2f9e\"",
+      "patched_sha256": "15851c073bd1a20457a7a3d5db54fc019d1d44cad0c06c0a486c38f94904c1bf",
+      "patcher_rev": 5,
+      "rules_rev": 4,
+      "upstream_sha256": "d5c0a65994ab8f49df4ac52904c4b19ccffe82657d218fb022cd8e15b65c239d",
+      "upstream_size": 557364,
+      "version": 151
+    },
+    "jiotv": {
+      "etag": "W/\"1d1a438f26f2ab0001ce7a76ccc30487b910c181ee14a44e36a1570172ed5552\"",
+      "patched_sha256": "fe789517b41e805b76867262ebb65ac00abc982570379bf278f0301376a7e36b",
+      "patcher_rev": 5,
+      "rules_rev": 4,
+      "upstream_sha256": "c33f65a6a0d52068bae34e9ca4d52ce625df3279eacea0bbb7daf9d15bc2944e",
+      "upstream_size": 108511,
+      "version": 52
+    },
+    "jiotvplusprovider": {
+      "etag": "W/\"ff09cf619b6918f21de57e424dfb286efd38970ea801214854888196631197ab\"",
+      "patched_sha256": "e8932b2a88d330390bc0c79258da7e6a8bfe6bc8025678924063f27f68a268a3",
+      "patcher_rev": 5,
+      "rules_rev": 4,
+      "upstream_sha256": "1bd6a043a951bf5988bbbee6f18ffc10805ddc66a90a51eb5c04955ba262d8a8",
+      "upstream_size": 60612,
+      "version": 2
+    },
+    "kmmovies": {
+      "etag": "W/\"5302bd98b9217303fccaac255b6d4b93852a9f571c706a580c755b53cf96810c\"",
+      "patched_sha256": "d9684163be0602469373986e6b0c97a18521280441eadc7344a9efa95764d422",
+      "patcher_rev": 5,
+      "rules_rev": 4,
+      "upstream_sha256": "bdc79c2aa872e9ac5337bcb63044950a15444153968dd2c2fb24ec2f4c3aeedb",
+      "upstream_size": 97133,
+      "version": 6
+    },
+    "moviebox_cnc": {
+      "etag": "W/\"5979d10b8bb2f521dfcbbfd052b916b1fef29e66823393ba10ec632d98489c80\"",
+      "patched_sha256": "0ecdd20c22a35105418ce5f38378a51d093ac4d151d2eb3d685ab8a71ec64508",
+      "patcher_rev": 5,
+      "rules_rev": 4,
+      "upstream_sha256": "33e5375e2ab72bbac7d8cad431157c829155a417aab79439bbd6d926d24aaf6d",
+      "upstream_size": 93561,
+      "version": 58
+    },
+    "moviebox_desi": {
+      "etag": "W/\"06f9800419900b297f5bf0eb034c5824e8ef3aa74d4a861808ab0307d2838b4b\"",
+      "patched_sha256": "e5ffa421fce859891ce021dac64db4aaa39b5e1fe0bac73c9395e8d76d39b997",
+      "patcher_rev": 5,
+      "rules_rev": 4,
+      "upstream_sha256": "5829545b97ad1463934d88db8ba42b77d4683fcd7c02fe3d10bc8efa68182972",
+      "upstream_size": 117752,
+      "version": 14
+    },
+    "moviebox_phisher": {
+      "etag": "W/\"c055163d788df221e0098a79224f7a152824fc2a44a13f8b552b4a28c906b963\"",
+      "patched_sha256": "2f8129acf386a0b8b963bb8f6cf716fbe000914dbe383f4434efcb582ae83109",
+      "patcher_rev": 5,
+      "rules_rev": 4,
+      "upstream_sha256": "5639dcf0ee4c0767f653026b0a2f1145c37b673d69605b917ae0ece9a6f56f6f",
+      "upstream_size": 376474,
+      "version": 51
+    },
+    "moviesdrive": {
+      "etag": "W/\"646361270a5ce487df6857d6d1a7628e98e7405d95436c90de8878a72c52e367\"",
+      "patched_sha256": "52758210caa1cf0a6dc929d0f73fec5919e0ab66e5eddf6386ed30f7c771980a",
+      "patcher_rev": 5,
+      "rules_rev": 4,
+      "upstream_sha256": "52758210caa1cf0a6dc929d0f73fec5919e0ab66e5eddf6386ed30f7c771980a",
+      "upstream_size": 47290,
+      "version": 33
+    },
+    "movieshunt": {
+      "etag": "W/\"618b6b78543ddb1aaa7828b790d5b40f3a94658ec9aa3a98f98e5c336672ce93\"",
+      "patched_sha256": "14e8fad5948ee79d50d82880af85b126d132d86ed488c057358e853dfe0bac92",
+      "patcher_rev": 5,
+      "rules_rev": 4,
+      "upstream_sha256": "8c65f98015a1f3b6bdeab33052cb4610074a13d5863fed952f0f57d37dcfb093",
+      "upstream_size": 72745,
+      "version": 4
+    },
+    "moviesmod": {
+      "etag": "W/\"a7c3f2bd76f4a7d7c9b5d1f93ed1c22c4d772173903c1954b66fdaa2c552a878\"",
+      "patched_sha256": "9433fd970480a53f52f3ec4b49d3213c7bda5a26b109dc80ef82cd2ec13a37a7",
+      "patcher_rev": 5,
+      "rules_rev": 4,
+      "upstream_sha256": "9433fd970480a53f52f3ec4b49d3213c7bda5a26b109dc80ef82cd2ec13a37a7",
+      "upstream_size": 44518,
+      "version": 33
+    },
+    "multimovies": {
+      "patched_sha256": "17bdbf60fc64f0dce7bc7816f6ce7326533af01368d6b07f05b750b8114e4144",
+      "patcher_rev": 5,
+      "rules_rev": 4,
+      "version": 52
+    },
+    "netmirror": {
+      "patched_sha256": "29324a9b82d300ec4e52238d17e158a56aa8b241381630a214e886ddb21702bf",
+      "patcher_rev": 5,
+      "rules_rev": 4,
+      "version": 12
+    },
+    "onshort": {
+      "etag": "W/\"d7eb24afb7d8fe0a2f464b1b0def7682aa426eda1e5b69dd746bca8150595d06\"",
+      "patched_sha256": "ce7f50c2caf1eff1cf39b13589e68a434bda258fc252aa8a6fd36be340124c7f",
+      "patcher_rev": 5,
+      "rules_rev": 4,
+      "upstream_sha256": "ce7f50c2caf1eff1cf39b13589e68a434bda258fc252aa8a6fd36be340124c7f",
+      "upstream_size": 18101,
+      "version": 4
+    },
+    "streamhubone": {
+      "etag": "W/\"b90d98b8dbf9d469b53fcef3d8ceaa6b09be6a8520eaa2ec7545f2a8945fe4f2\"",
+      "patched_sha256": "c6c9efda832d43163373f67d0cc607c80135e438419851f97bd7fc5bedc55ba9",
+      "patcher_rev": 5,
+      "rules_rev": 4,
+      "upstream_sha256": "0a490b71ee11304858d938d8542585f22ba2df530b8741aba430526c13d49cbc",
+      "upstream_size": 1841088,
+      "version": 109
+    },
+    "streamplay": {
+      "etag": "W/\"eeb740bd1960af5f1cf893b4de7eb7989499e0569e74d17b8e8508163fe74c31\"",
+      "patched_sha256": "3dd2a8c3b69ec291d8e30f3e0a379b56af1b60bf5fe2df36d1433cfebeaef1fb",
+      "patcher_rev": 5,
+      "rules_rev": 4,
+      "upstream_sha256": "1d9c31290ec116bb7c2f9bad2c09147757fdbab46b6284ed9982d64516b188fb",
+      "upstream_size": 2498514,
+      "version": 771
+    },
+    "superstream": {
+      "etag": "W/\"77ca93a40d904e85410d70e63ad470c8345eaee52578bcc39ce4da898fcde781\"",
+      "patched_sha256": "a705d86ad822a37315327c74dc6a9cff5b870675bf69db07d071aac100f72574",
+      "patcher_rev": 5,
+      "rules_rev": 4,
+      "upstream_sha256": "dee656a8dccf3a2b8ab715be1bdebb73f3e6037d59e79f381f52e6c75b134910",
+      "upstream_size": 352475,
+      "version": 60
+    },
+    "uhdmovies": {
+      "etag": "W/\"78feb4180759fa8e8186e31ed2ce598e60195916c64b5cc24289e0fa41fb1574\"",
+      "patched_sha256": "7aa0d13a702881ee59ae2e24a3e34c1fd3dd6b38d0813fa0582a96378a7b863d",
+      "patcher_rev": 5,
+      "rules_rev": 4,
+      "upstream_sha256": "80413b3cb1220dcb287bd81ed1d05e733013ff160539eba626e5db3efad4dce5",
+      "upstream_size": 279800,
+      "version": 54
+    },
+    "vegamovies_desi": {
+      "etag": "W/\"b6d81d497f33f20997db98f63245a002ab7ab3a74436ed94e94801dfbacba0ba\"",
+      "patched_sha256": "3bf598407fd744b548db845ad778dbd5ffeb564ba574a8ea288c89ffcbec6225",
+      "patcher_rev": 5,
+      "rules_rev": 4,
+      "upstream_sha256": "f89bcb38b57816f0b186a0bdc69b541f849b26bb799f4fdce499d33bf64fd2a4",
+      "upstream_size": 99765,
+      "version": 21
+    },
+    "vegamovies_phisher": {
+      "etag": "W/\"5dae45932da4c9a8253b4a7345302752be67e14e272de4e4dea3dd2214b3b433\"",
+      "patched_sha256": "2b323533ad3604f6381be0a9f719440904de24f5868dc2f24179e8ed3145a81e",
+      "patcher_rev": 5,
+      "rules_rev": 4,
+      "upstream_sha256": "275bb00e2e9bdae7e1cb3dcc3ef8e5dfee2b8e08a913a7fbc86fa7e6dacb09da",
+      "upstream_size": 302826,
+      "version": 90
+    },
+    "vegamovies_raghav": {
+      "etag": "W/\"82c6219d76e9a7fb172366b5232139aab776705959cbab7693b97b294d9b316c\"",
+      "patched_sha256": "2c016994c7aa73ac26a3c5663deb789d301585157aada721b56dee41d27d8a80",
+      "patcher_rev": 5,
+      "rules_rev": 4,
+      "upstream_sha256": "566daecae653df761a199c36bafd8aeff8327c3d2c2e9632bec658ef03334158",
+      "upstream_size": 93056,
+      "version": 11
+    },
+    "watchdrama": {
+      "etag": "W/\"3e21322e44781da509779a93309948193a2c6f1c259a4ecf9c085b9362bd3c7a\"",
+      "patched_sha256": "63c356a055108d5e0974a70f2bc0a3d11aace5d89d0f9d09229174796f264f27",
+      "patcher_rev": 5,
+      "rules_rev": 4,
+      "upstream_sha256": "2461b8ad5f97bf08be5878ce0a4fe5da83949dc52020aba2adec5a9117025d04",
+      "upstream_size": 60896,
+      "version": 1
+    }
+  },
+  "rules_rev": 4,
+  "schema_version": 2
+}
