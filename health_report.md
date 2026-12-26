@@ -1,8 +1,8 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-12-26 03:40 UTC
+- **Last Sync:** 2026-12-26 12:02 UTC
 - **Active Clean Mirrored Plugins:** 35 / 35
 - **Smali Fortress Revision:** v5 (Smali 3.0.10 | Rules v4)
-- **Sync Breakdown:** Updated `2` | Hotfixes `4` | Neutralized `12` sinks across `6` plugins | Anti-Downgrade `3` | Quarantined `0` | Cached `25` | Fallbacks `1`
+- **Sync Breakdown:** Updated `1` | Hotfixes `0` | Neutralized `2` sinks across `1` plugins | Anti-Downgrade `3` | Quarantined `0` | Cached `30` | Fallbacks `1`
 
 ## Active Extensions
 - `4khdHub` (v4, `hi`, 94 KB)
@@ -23,7 +23,7 @@
 - `JioTVPlusProvider` (v2, `ta`, 58 KB)
 - `JustPlay` (v65, `en`, 712 KB)
 - `KmMovies` (v6, `hi`, 94 KB)
-- `MovieBox (A)` (v59, `ta`, 89 KB)
+- `MovieBox (A)` (v60, `ta`, 91 KB)
 - `MovieBox (B)` (v14, `hi`, 113 KB)
 - `MovieBox (C)` (v54, `hi`, 384 KB)
 - `MoviesDrive` (v33, `hi`, 46 KB)
@@ -44,17 +44,8 @@
 ## Neutralization, Hotfix & Anti-Downgrade Events
 - `Eclipsia`: blocked upstream downgrade (upstream v22 < cached v25); kept v25
 - `EclipsiaAnime`: blocked upstream downgrade (upstream v15 < cached v16); kept v16
-- `HiAnime` (v5): neutralized 2 sink(s) [buymeacoffee, goal missed, keep it alive, monthly goal]
-- `HiAnime` (v5): silent same-version hotfix synced
-- `MovieBox (C)` (v54): neutralized 2 sink(s) [buymeacoffee, goal missed, keep it alive, monthly goal]
-- `MovieBox (C)` (v54): silent same-version hotfix synced
+- `MovieBox (A)` (v60): neutralized 2 sink(s) [keep it alive, monthly goal, watch an ad to support]
 - `NetMirror`: blocked upstream downgrade (upstream v11 < cached v12); kept v12
-- `StreamPlay` (v778): neutralized 2 sink(s) [buymeacoffee, goal missed, keep it alive, monthly goal]
-- `SuperStream` (v62): neutralized 2 sink(s) [buymeacoffee, goal missed, keep it alive, monthly goal]
-- `SuperStream` (v62): silent same-version hotfix synced
-- `UHDmoviesProvider` (v56): neutralized 2 sink(s) [buymeacoffee, goal missed, keep it alive, monthly goal]
-- `UHDmoviesProvider` (v56): silent same-version hotfix synced
-- `VegaMovies (B)` (v93): neutralized 2 sink(s) [buymeacoffee, goal missed, keep it alive, monthly goal]
 
 ## Plugin Fallbacks & Warnings
 - `Multimovies`: preserved cache (missing in upstream repo 'indflix')
