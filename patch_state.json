@@ -158,13 +158,13 @@
       "version": 6
     },
     "moviebox_cnc": {
-      "etag": "W/\"48667fb9b048eab4de3f43972dad7477ffd44aded614c4a4d049480edfc4495b\"",
-      "patched_sha256": "28b724e57b2e4929c23184727ea0136f41aa95caf48576287a15ec1d1ce59487",
+      "etag": "W/\"ffe7e59be3230bb678663662833b1396d7eca141cea78802941fb226b6bc3a71\"",
+      "patched_sha256": "315a64fe4d40bec5aea16b544166a2d0888ce435419f0bd7b5c4849d9db155f1",
       "patcher_rev": 5,
       "rules_rev": 4,
-      "upstream_sha256": "3a2c5f787b485f035c551e1deb40f0b04e22221c121783cb145ef5f967089217",
-      "upstream_size": 91776,
-      "version": 59
+      "upstream_sha256": "fa3d0c934fe4b982079a505752178d4800b6a8da533e9ea717bf9890752cc7a1",
+      "upstream_size": 94001,
+      "version": 60
     },
     "moviebox_desi": {
       "etag": "W/\"2e2ab2edc91ef94bc23ad4f2efdc4b1e4051e7919e46df4dda4105d30fecc27f\"",
