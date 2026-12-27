@@ -1,8 +1,8 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-12-26 21:10 UTC
+- **Last Sync:** 2026-12-27 03:11 UTC
 - **Active Clean Mirrored Plugins:** 35 / 35
 - **Smali Fortress Revision:** v5 (Smali 3.0.10 | Rules v4)
-- **Sync Breakdown:** Updated `3` | Hotfixes `1` | Neutralized `15` sinks across `4` plugins | Anti-Downgrade `1` | Quarantined `0` | Cached `29` | Fallbacks `1`
+- **Sync Breakdown:** Updated `1` | Hotfixes `0` | Neutralized `5` sinks across `1` plugins | Anti-Downgrade `1` | Quarantined `0` | Cached `32` | Fallbacks `1`
 
 ## Active Extensions
 - `4khdHub` (v4, `hi`, 94 KB)
@@ -24,7 +24,7 @@
 - `JustPlay` (v66, `en`, 722 KB)
 - `KmMovies` (v6, `hi`, 94 KB)
 - `MovieBox (A)` (v60, `ta`, 91 KB)
-- `MovieBox (B)` (v14, `hi`, 123 KB)
+- `MovieBox (B)` (v15, `hi`, 124 KB)
 - `MovieBox (C)` (v54, `hi`, 384 KB)
 - `MoviesDrive` (v33, `hi`, 46 KB)
 - `MoviesHunt` (v4, `hi`, 70 KB)
@@ -43,11 +43,7 @@
 
 ## Neutralization, Hotfix & Anti-Downgrade Events
 - `Eclipsia`: blocked upstream downgrade (upstream v24 < cached v25); kept v25
-- `EclipsiaAnime` (v17): neutralized 2 sink(s) [coinsend]
-- `JustPlay` (v66): neutralized 2 sink(s) [buymeacoffee, discord.gg/, join discord, monthly goal]
-- `MovieBox (B)` (v14): neutralized 9 sink(s) [buy me a coffee, buymeacoffee, discord.gg/, join desi repo]
-- `MovieBox (B)` (v14): silent same-version hotfix synced
-- `NetMirror` (v12): neutralized 2 sink(s) [coinsend]
+- `MovieBox (B)` (v15): neutralized 5 sink(s) [buy me a coffee, buymeacoffee, discord.gg/, t.me/]
 
 ## Plugin Fallbacks & Warnings
 - `Multimovies`: preserved cache (missing in upstream repo 'indflix')
