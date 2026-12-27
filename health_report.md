@@ -1,8 +1,8 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-12-27 12:17 UTC
+- **Last Sync:** 2026-12-27 21:40 UTC
 - **Active Clean Mirrored Plugins:** 35 / 35
 - **Smali Fortress Revision:** v5 (Smali 3.0.10 | Rules v4)
-- **Sync Breakdown:** Updated `6` | Hotfixes `0` | Neutralized `12` sinks across `6` plugins | Anti-Downgrade `0` | Quarantined `0` | Cached `28` | Fallbacks `1`
+- **Sync Breakdown:** Updated `0` | Hotfixes `0` | Neutralized `0` sinks across `0` plugins | Anti-Downgrade `0` | Quarantined `0` | Cached `29` | Fallbacks `6`
 
 ## Active Extensions
 - `4khdHub` (v4, `hi`, 94 KB)
@@ -41,13 +41,10 @@
 - `VegaMovies (C)` (v11, `en`, 89 KB)
 - `WatchDrama` (v1, `en`, 58 KB)
 
-## Neutralization, Hotfix & Anti-Downgrade Events
-- `Eclipsia` (v25): neutralized 2 sink(s) [coinsend]
-- `EclipsiaAnime` (v18): neutralized 2 sink(s) [coinsend]
-- `JustPlay` (v67): neutralized 2 sink(s) [buymeacoffee, discord.gg/, join discord, monthly goal]
-- `StreamPlay` (v779): neutralized 2 sink(s) [buymeacoffee, goal missed, keep it alive, monthly goal]
-- `UHDmoviesProvider` (v57): neutralized 2 sink(s) [buymeacoffee, goal missed, keep it alive, monthly goal]
-- `VegaMovies (B)` (v94): neutralized 2 sink(s) [buymeacoffee, goal missed, keep it alive, monthly goal]
-
 ## Plugin Fallbacks & Warnings
+- `Anizone`: preserved cache (HTTP Error 503: Backend.max_conn reached)
+- `CastleTvProvider`: preserved cache (HTTP Error 503: Backend.max_conn reached)
 - `Multimovies`: preserved cache (missing in upstream repo 'indflix')
+- `OnShort`: preserved cache (HTTP Error 503: Backend.max_conn reached)
+- `SuperStream`: preserved cache (HTTP Error 503: Backend.max_conn reached)
+- `VegaMovies (C)`: preserved cache (HTTP Error 503: Backend.max_conn reached)
