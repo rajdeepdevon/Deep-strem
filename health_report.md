@@ -1,8 +1,8 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-12-28 03:43 UTC
+- **Last Sync:** 2026-12-28 14:59 UTC
 - **Active Clean Mirrored Plugins:** 35 / 35
 - **Smali Fortress Revision:** v5 (Smali 3.0.10 | Rules v4)
-- **Sync Breakdown:** Updated `2` | Hotfixes `0` | Neutralized `4` sinks across `2` plugins | Anti-Downgrade `0` | Quarantined `0` | Cached `32` | Fallbacks `1`
+- **Sync Breakdown:** Updated `4` | Hotfixes `0` | Neutralized `8` sinks across `4` plugins | Anti-Downgrade `0` | Quarantined `0` | Cached `30` | Fallbacks `1`
 
 ## Active Extensions
 - `4khdHub` (v4, `hi`, 94 KB)
@@ -11,10 +11,10 @@
 - `Bollyflix` (v33, `hi`, 37 KB)
 - `CastleTvProvider` (v48, `ta`, 84 KB)
 - `CineStream` (v487, `en`, 678 KB)
-- `CNC Verse` (v117, `ta`, 91 KB)
+- `CNC Verse` (v118, `ta`, 93 KB)
 - `DocumentaryArea` (v2, `en`, 15 KB)
-- `Eclipsia` (v26, `en`, 1126 KB)
-- `EclipsiaAnime` (v20, `en`, 1091 KB)
+- `Eclipsia` (v27, `en`, 1126 KB)
+- `EclipsiaAnime` (v21, `en`, 1091 KB)
 - `EliteStreams` (v12, `hi`, 60 KB)
 - `Hdhub4u` (v4, `hi`, 87 KB)
 - `HiAnime` (v5, `en`, 219 KB)
@@ -30,7 +30,7 @@
 - `MoviesHunt` (v4, `hi`, 70 KB)
 - `Moviesmod` (v33, `hi`, 43 KB)
 - `Multimovies` (v52, `hi`, 132 KB)
-- `NetMirror` (v12, `en`, 773 KB)
+- `NetMirror` (v14, `en`, 773 KB)
 - `OnShort` (v4, `en`, 17 KB)
 - `StreamHubOne` (v109, `hi`, 1757 KB)
 - `StreamPlay` (v779, `en`, 2479 KB)
@@ -42,8 +42,10 @@
 - `WatchDrama` (v1, `en`, 58 KB)
 
 ## Neutralization, Hotfix & Anti-Downgrade Events
-- `Eclipsia` (v26): neutralized 2 sink(s) [coinsend]
-- `EclipsiaAnime` (v20): neutralized 2 sink(s) [coinsend]
+- `CNC Verse` (v118): neutralized 2 sink(s) [keep it alive, monthly goal, watch an ad to support]
+- `Eclipsia` (v27): neutralized 2 sink(s) [coinsend]
+- `EclipsiaAnime` (v21): neutralized 2 sink(s) [coinsend]
+- `NetMirror` (v14): neutralized 2 sink(s) [coinsend]
 
 ## Plugin Fallbacks & Warnings
 - `Multimovies`: preserved cache (missing in upstream repo 'indflix')
