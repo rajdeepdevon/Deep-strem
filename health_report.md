@@ -1,8 +1,8 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-12-27 21:40 UTC
+- **Last Sync:** 2026-12-28 03:43 UTC
 - **Active Clean Mirrored Plugins:** 35 / 35
 - **Smali Fortress Revision:** v5 (Smali 3.0.10 | Rules v4)
-- **Sync Breakdown:** Updated `0` | Hotfixes `0` | Neutralized `0` sinks across `0` plugins | Anti-Downgrade `0` | Quarantined `0` | Cached `29` | Fallbacks `6`
+- **Sync Breakdown:** Updated `2` | Hotfixes `0` | Neutralized `4` sinks across `2` plugins | Anti-Downgrade `0` | Quarantined `0` | Cached `32` | Fallbacks `1`
 
 ## Active Extensions
 - `4khdHub` (v4, `hi`, 94 KB)
@@ -13,8 +13,8 @@
 - `CineStream` (v487, `en`, 678 KB)
 - `CNC Verse` (v117, `ta`, 91 KB)
 - `DocumentaryArea` (v2, `en`, 15 KB)
-- `Eclipsia` (v25, `en`, 1121 KB)
-- `EclipsiaAnime` (v18, `en`, 1082 KB)
+- `Eclipsia` (v26, `en`, 1126 KB)
+- `EclipsiaAnime` (v20, `en`, 1091 KB)
 - `EliteStreams` (v12, `hi`, 60 KB)
 - `Hdhub4u` (v4, `hi`, 87 KB)
 - `HiAnime` (v5, `en`, 219 KB)
@@ -41,10 +41,9 @@
 - `VegaMovies (C)` (v11, `en`, 89 KB)
 - `WatchDrama` (v1, `en`, 58 KB)
 
+## Neutralization, Hotfix & Anti-Downgrade Events
+- `Eclipsia` (v26): neutralized 2 sink(s) [coinsend]
+- `EclipsiaAnime` (v20): neutralized 2 sink(s) [coinsend]
+
 ## Plugin Fallbacks & Warnings
-- `Anizone`: preserved cache (HTTP Error 503: Backend.max_conn reached)
-- `CastleTvProvider`: preserved cache (HTTP Error 503: Backend.max_conn reached)
 - `Multimovies`: preserved cache (missing in upstream repo 'indflix')
-- `OnShort`: preserved cache (HTTP Error 503: Backend.max_conn reached)
-- `SuperStream`: preserved cache (HTTP Error 503: Backend.max_conn reached)
-- `VegaMovies (C)`: preserved cache (HTTP Error 503: Backend.max_conn reached)
