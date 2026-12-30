@@ -168,14 +168,14 @@
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/eclipsia.cs3",
     "status": 1,
-    "version": 29,
+    "version": 30,
     "name": "Eclipsia",
     "internalName": "Eclipsia",
     "authors": [
       "Sandy"
     ],
     "description": "Curated collection of Providers",
-    "fileSize": 1161857,
+    "fileSize": 1162636,
     "language": "en",
     "tvTypes": [
       "Movie",
@@ -183,19 +183,19 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
-    "fileHash": "sha256-74f9289f71ce7c741ec74dfc753b99858b5880cf03d53e5913dc7637c3529e84"
+    "fileHash": "sha256-a1bf149c8d2523a021bd079e929864d1eba561d35bfb215e0cded2df01b86040"
   },
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/eclipsiaanime.cs3",
     "status": 1,
-    "version": 22,
+    "version": 23,
     "name": "EclipsiaAnime",
     "internalName": "EclipsiaAnime",
     "authors": [
       "Sandy"
     ],
     "description": "AniList & Kitsu Catalog with Anime Providers",
-    "fileSize": 1117565,
+    "fileSize": 1121409,
     "language": "en",
     "tvTypes": [
       "Anime",
@@ -204,7 +204,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
-    "fileHash": "sha256-06a7fb41f07df72f1e07a89059604395c48bf91faba2a9fab8e50cac65aa9606"
+    "fileHash": "sha256-1542d9877fac64e6e3d83807ae58452a55df5af77d7107d3b352791748e2fb59"
   },
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/EliteStreams.cs3",
@@ -328,14 +328,14 @@
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/JustPlay.cs3",
     "status": 1,
-    "version": 71,
+    "version": 72,
     "name": "JustPlay",
     "internalName": "JustPlay",
     "authors": [
       "Sandy"
     ],
     "description": "Movies, series and live sports from multiple sources all in one collection of best sources with stream and download support ",
-    "fileSize": 754142,
+    "fileSize": 754777,
     "language": "en",
     "tvTypes": [
       "Movie",
@@ -343,7 +343,7 @@
     ],
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSknDTJSN2AhrHzfxF75gr9-qG4x-JzwHRnvPDjZP2aa-93KRaXPF1_ZQdm&s=10",
     "apiVersion": 1,
-    "fileHash": "sha256-aa47c9caf248eb1cea8bc15037fd0de73847939a2e3c2c3b8abf7498fb077e3c"
+    "fileHash": "sha256-13e2940a35940e6d506cbc24f2f7dbad3d46366202f8c8054f2e8f401f87f22e"
   },
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/kmmovies.cs3",
@@ -580,14 +580,14 @@
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/StreamPlay.cs3",
     "status": 1,
-    "version": 780,
+    "version": 781,
     "name": "StreamPlay",
     "internalName": "StreamPlay",
     "authors": [
       "Sandy"
     ],
     "description": "#1 best extension based on MultiAPI",
-    "fileSize": 2545297,
+    "fileSize": 2631367,
     "language": "en",
     "tvTypes": [
       "AsianDrama",
@@ -599,7 +599,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Streamplay.png",
     "apiVersion": 1,
-    "fileHash": "sha256-571058db1b4c75aa015314e0afa3841d246c1a032eede12465c385d96b5f3af9"
+    "fileHash": "sha256-f6eefbf26069fe7aa1614419c5755427774e9766ab9442c8402323a03c0c7238"
   },
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/SuperStream.cs3",
