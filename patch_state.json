@@ -92,13 +92,13 @@
       "version": 22
     },
     "elitestreams": {
-      "etag": "W/\"717ddee060f8e274831df7d02a74fa8e67d7e6b9bc043382a0070b0c7313a254\"",
-      "patched_sha256": "57c2a39b59ad9254d29679b9beeac844981c31d1b0652f15567ab0a3a0da6606",
+      "etag": "W/\"528e17015f54acf8dd6e94a4e191d5a55e7b0614c929daa86d99de91643a13fb\"",
+      "patched_sha256": "cd8e2b04415c4771c769af3a20b1ec888cbaa71daf71528d4225d56a17079ef2",
       "patcher_rev": 5,
       "rules_rev": 4,
-      "upstream_sha256": "173be8ec087d6af8b62f796e049d022b19669dbbaf36fe2cfca2a382f330771b",
-      "upstream_size": 63215,
-      "version": 12
+      "upstream_sha256": "4a251f7816511095a749f56780a43644cde5740e37d36c451284faf78ed18e65",
+      "upstream_size": 63710,
+      "version": 15
     },
     "hdhub4u": {
       "etag": "W/\"63df93ced834e070171b81e2e4855ee1e4afc436deb2800ef1b8585e56fdafa2\"",
@@ -146,13 +146,13 @@
       "version": 2
     },
     "justplay": {
-      "etag": "W/\"8f19d8c9f09f2a8d483d4ae4efdf13624f459163d8e0a3c30fd8a43d0ff00a73\"",
-      "patched_sha256": "8c466801242c106eee48a29d4e8fb1f99c4febd6df12e5ae59c715a1a1c52873",
+      "etag": "W/\"04d0e18543ed2c3ec23c5ff98afe910e55c2facab838be1885a3daa995622eba\"",
+      "patched_sha256": "aa47c9caf248eb1cea8bc15037fd0de73847939a2e3c2c3b8abf7498fb077e3c",
       "patcher_rev": 5,
       "rules_rev": 4,
-      "upstream_sha256": "8d07cf6322bddf25027c97876e36513aaec7d58127468e119363631d5e27da37",
-      "upstream_size": 770604,
-      "version": 69
+      "upstream_sha256": "1eac657f5edcd27b05bdaa0830315cef5acfdcd723692829fa8e72fb229c215d",
+      "upstream_size": 770186,
+      "version": 71
     },
     "kmmovies": {
       "etag": "W/\"c1fb9661f98169a278705046547ed351cdd59ee2d618b3cc1f7d374724b3e8a7\"",
@@ -296,13 +296,13 @@
       "version": 94
     },
     "vegamovies_raghav": {
-      "etag": "W/\"82c6219d76e9a7fb172366b5232139aab776705959cbab7693b97b294d9b316c\"",
-      "patched_sha256": "2c016994c7aa73ac26a3c5663deb789d301585157aada721b56dee41d27d8a80",
+      "etag": "W/\"f24c60d82f8feee418d55983a6872316b6d1ba6670114e115f9cb44d401adf32\"",
+      "patched_sha256": "610b2830922833372dc1170bd41d74a0223a9272d80c776805331e757ee25f9d",
       "patcher_rev": 5,
       "rules_rev": 4,
-      "upstream_sha256": "566daecae653df761a199c36bafd8aeff8327c3d2c2e9632bec658ef03334158",
-      "upstream_size": 93056,
-      "version": 11
+      "upstream_sha256": "0e325094229f1dec2792d4bf5a2ccce76e5fac0841a2ce7c996156bf2c7723b1",
+      "upstream_size": 93652,
+      "version": 13
     },
     "watchdrama": {
       "etag": "W/\"87ee1b585da4c801df52dd490bb0f1c52be1efd4ef4b07567f555f59b920604d\"",

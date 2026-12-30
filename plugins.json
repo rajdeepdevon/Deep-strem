@@ -209,21 +209,21 @@
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/EliteStreams.cs3",
     "status": 1,
-    "version": 12,
+    "version": 15,
     "name": "EliteStreams",
     "internalName": "EliteStreams",
     "authors": [
       "Sandy"
     ],
     "description": "Live sports and TV channels from JioTV+, Jio Hotstar, Sony LIV and FanCode",
-    "fileSize": 61932,
+    "fileSize": 62503,
     "language": "hi",
     "tvTypes": [
       "Live"
     ],
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSvjVrQOYj-sTUXwbXmmIso7vR3mqtH_sxhXF69vtY5FXAK4M4iCaeLoatA&s=10",
     "apiVersion": 1,
-    "fileHash": "sha256-57c2a39b59ad9254d29679b9beeac844981c31d1b0652f15567ab0a3a0da6606"
+    "fileHash": "sha256-cd8e2b04415c4771c769af3a20b1ec888cbaa71daf71528d4225d56a17079ef2"
   },
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/hdhub4u.cs3",
@@ -328,14 +328,14 @@
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/JustPlay.cs3",
     "status": 1,
-    "version": 69,
+    "version": 71,
     "name": "JustPlay",
     "internalName": "JustPlay",
     "authors": [
       "Sandy"
     ],
     "description": "Movies, series and live sports from multiple sources all in one collection of best sources with stream and download support ",
-    "fileSize": 754363,
+    "fileSize": 754142,
     "language": "en",
     "tvTypes": [
       "Movie",
@@ -343,7 +343,7 @@
     ],
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSknDTJSN2AhrHzfxF75gr9-qG4x-JzwHRnvPDjZP2aa-93KRaXPF1_ZQdm&s=10",
     "apiVersion": 1,
-    "fileHash": "sha256-8c466801242c106eee48a29d4e8fb1f99c4febd6df12e5ae59c715a1a1c52873"
+    "fileHash": "sha256-aa47c9caf248eb1cea8bc15037fd0de73847939a2e3c2c3b8abf7498fb077e3c"
   },
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/kmmovies.cs3",
@@ -691,14 +691,14 @@
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/vegamovies_raghav.cs3",
     "status": 1,
-    "version": 11,
+    "version": 13,
     "name": "VegaMovies (C)",
     "internalName": "VegaMovies",
     "authors": [
       "Sandy"
     ],
     "description": "Movies and series from Vegamovies and Rogmovies in one place",
-    "fileSize": 91985,
+    "fileSize": 92605,
     "language": "en",
     "tvTypes": [
       "Movie",
@@ -706,7 +706,7 @@
     ],
     "iconUrl": "https://play-lh.googleusercontent.com/rU_X9wYHWc1V4OeSodaIhDRJF3cf7VNtc9zRcpP9Y2vHgAOttPcDqnbChe_Nx7M7KDt1oJ4hva6WXGjnPurQcuc",
     "apiVersion": 1,
-    "fileHash": "sha256-2c016994c7aa73ac26a3c5663deb789d301585157aada721b56dee41d27d8a80"
+    "fileHash": "sha256-610b2830922833372dc1170bd41d74a0223a9272d80c776805331e757ee25f9d"
   },
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/WatchDrama.cs3",
