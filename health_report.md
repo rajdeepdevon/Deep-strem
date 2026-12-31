@@ -1,8 +1,8 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-12-31 04:07 UTC
+- **Last Sync:** 2026-12-31 13:37 UTC
 - **Active Clean Mirrored Plugins:** 35 / 35
 - **Smali Fortress Revision:** v5 (Smali 3.0.10 | Rules v4)
-- **Sync Breakdown:** Updated `1` | Hotfixes `0` | Neutralized `2` sinks across `1` plugins | Anti-Downgrade `0` | Quarantined `0` | Cached `33` | Fallbacks `1`
+- **Sync Breakdown:** Updated `4` | Hotfixes `0` | Neutralized `8` sinks across `4` plugins | Anti-Downgrade `0` | Quarantined `0` | Cached `30` | Fallbacks `1`
 
 ## Active Extensions
 - `4khdHub` (v4, `hi`, 94 KB)
@@ -25,7 +25,7 @@
 - `KmMovies` (v6, `hi`, 94 KB)
 - `MovieBox (A)` (v60, `ta`, 91 KB)
 - `MovieBox (B)` (v15, `hi`, 124 KB)
-- `MovieBox (C)` (v54, `hi`, 384 KB)
+- `MovieBox (C)` (v56, `hi`, 452 KB)
 - `MoviesDrive` (v33, `hi`, 46 KB)
 - `MoviesHunt` (v4, `hi`, 70 KB)
 - `Moviesmod` (v33, `hi`, 43 KB)
@@ -33,16 +33,19 @@
 - `NetMirror` (v14, `en`, 773 KB)
 - `OnShort` (v4, `en`, 17 KB)
 - `StreamHubOne` (v109, `hi`, 1757 KB)
-- `StreamPlay` (v782, `en`, 2572 KB)
+- `StreamPlay` (v785, `en`, 2602 KB)
 - `SuperStream` (v62, `en`, 350 KB)
-- `UHDmoviesProvider` (v57, `en`, 285 KB)
+- `UHDmoviesProvider` (v58, `en`, 289 KB)
 - `VegaMovies (A)` (v21, `hi`, 96 KB)
-- `VegaMovies (B)` (v94, `hi`, 314 KB)
+- `VegaMovies (B)` (v96, `hi`, 319 KB)
 - `VegaMovies (C)` (v13, `en`, 90 KB)
 - `WatchDrama` (v1, `en`, 58 KB)
 
 ## Neutralization, Hotfix & Anti-Downgrade Events
-- `StreamPlay` (v782): neutralized 2 sink(s) [buymeacoffee, goal missed, keep it alive, monthly goal]
+- `MovieBox (C)` (v56): neutralized 2 sink(s) [buymeacoffee, goal missed, keep it alive, monthly goal]
+- `StreamPlay` (v785): neutralized 2 sink(s) [buymeacoffee, goal missed, keep it alive, monthly goal]
+- `UHDmoviesProvider` (v58): neutralized 2 sink(s) [buymeacoffee, goal missed, keep it alive, monthly goal]
+- `VegaMovies (B)` (v96): neutralized 2 sink(s) [buymeacoffee, goal missed, keep it alive, monthly goal]
 
 ## Plugin Fallbacks & Warnings
 - `Multimovies`: preserved cache (missing in upstream repo 'indflix')
