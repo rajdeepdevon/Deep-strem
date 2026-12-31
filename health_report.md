@@ -1,8 +1,8 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2026-12-31 13:37 UTC
+- **Last Sync:** 2026-12-31 22:55 UTC
 - **Active Clean Mirrored Plugins:** 35 / 35
 - **Smali Fortress Revision:** v5 (Smali 3.0.10 | Rules v4)
-- **Sync Breakdown:** Updated `4` | Hotfixes `0` | Neutralized `8` sinks across `4` plugins | Anti-Downgrade `0` | Quarantined `0` | Cached `30` | Fallbacks `1`
+- **Sync Breakdown:** Updated `1` | Hotfixes `0` | Neutralized `0` sinks across `0` plugins | Anti-Downgrade `0` | Quarantined `0` | Cached `33` | Fallbacks `1`
 
 ## Active Extensions
 - `4khdHub` (v4, `hi`, 94 KB)
@@ -18,7 +18,7 @@
 - `EliteStreams` (v15, `hi`, 61 KB)
 - `Hdhub4u` (v4, `hi`, 87 KB)
 - `HiAnime` (v5, `en`, 219 KB)
-- `IndStream` (v152, `hi`, 541 KB)
+- `IndStream` (v153, `hi`, 507 KB)
 - `JioTV` (v52, `hi`, 104 KB)
 - `JioTVPlusProvider` (v2, `ta`, 58 KB)
 - `JustPlay` (v72, `en`, 737 KB)
@@ -40,12 +40,6 @@
 - `VegaMovies (B)` (v96, `hi`, 319 KB)
 - `VegaMovies (C)` (v13, `en`, 90 KB)
 - `WatchDrama` (v1, `en`, 58 KB)
-
-## Neutralization, Hotfix & Anti-Downgrade Events
-- `MovieBox (C)` (v56): neutralized 2 sink(s) [buymeacoffee, goal missed, keep it alive, monthly goal]
-- `StreamPlay` (v785): neutralized 2 sink(s) [buymeacoffee, goal missed, keep it alive, monthly goal]
-- `UHDmoviesProvider` (v58): neutralized 2 sink(s) [buymeacoffee, goal missed, keep it alive, monthly goal]
-- `VegaMovies (B)` (v96): neutralized 2 sink(s) [buymeacoffee, goal missed, keep it alive, monthly goal]
 
 ## Plugin Fallbacks & Warnings
 - `Multimovies`: preserved cache (missing in upstream repo 'indflix')
