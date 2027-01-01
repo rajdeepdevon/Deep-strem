@@ -1,8 +1,8 @@
 # Deep Stream Auto-Audit Report
-- **Last Sync:** 2027-01-01 14:05 UTC
+- **Last Sync:** 2027-01-01 22:58 UTC
 - **Active Clean Mirrored Plugins:** 35 / 35
 - **Smali Fortress Revision:** v5 (Smali 3.0.10 | Rules v4)
-- **Sync Breakdown:** Updated `1` | Hotfixes `0` | Neutralized `2` sinks across `1` plugins | Anti-Downgrade `0` | Quarantined `0` | Cached `33` | Fallbacks `1`
+- **Sync Breakdown:** Updated `1` | Hotfixes `2` | Neutralized `6` sinks across `3` plugins | Anti-Downgrade `0` | Quarantined `0` | Cached `31` | Fallbacks `1`
 
 ## Active Extensions
 - `4khdHub` (v4, `hi`, 94 KB)
@@ -15,13 +15,13 @@
 - `DocumentaryArea` (v2, `en`, 15 KB)
 - `Eclipsia` (v30, `en`, 1135 KB)
 - `EclipsiaAnime` (v23, `en`, 1095 KB)
-- `EliteStreams` (v15, `hi`, 61 KB)
+- `EliteStreams` (v15, `hi`, 60 KB)
 - `Hdhub4u` (v4, `hi`, 87 KB)
 - `HiAnime` (v5, `en`, 219 KB)
 - `IndStream` (v153, `hi`, 507 KB)
 - `JioTV` (v52, `hi`, 104 KB)
 - `JioTVPlusProvider` (v2, `ta`, 58 KB)
-- `JustPlay` (v72, `en`, 737 KB)
+- `JustPlay` (v77, `en`, 775 KB)
 - `KmMovies` (v6, `hi`, 94 KB)
 - `MovieBox (A)` (v60, `ta`, 91 KB)
 - `MovieBox (B)` (v15, `hi`, 124 KB)
@@ -42,7 +42,11 @@
 - `WatchDrama` (v1, `en`, 58 KB)
 
 ## Neutralization, Hotfix & Anti-Downgrade Events
-- `StreamPlay` (v786): neutralized 2 sink(s) [buymeacoffee, goal missed, keep it alive, monthly goal]
+- `EliteStreams` (v15): neutralized 2 sink(s) [buymeacoffee, discord.gg/, join discord, monthly goal]
+- `EliteStreams` (v15): silent same-version hotfix synced
+- `JustPlay` (v77): neutralized 2 sink(s) [buymeacoffee, discord.gg/, join discord, monthly goal]
+- `VegaMovies (C)` (v13): neutralized 2 sink(s) [buymeacoffee, discord.gg/, join discord, monthly goal]
+- `VegaMovies (C)` (v13): silent same-version hotfix synced
 
 ## Plugin Fallbacks & Warnings
 - `Multimovies`: preserved cache (missing in upstream repo 'indflix')
