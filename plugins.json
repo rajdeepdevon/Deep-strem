@@ -580,14 +580,14 @@
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/StreamPlay.cs3",
     "status": 1,
-    "version": 785,
+    "version": 786,
     "name": "StreamPlay",
     "internalName": "StreamPlay",
     "authors": [
       "Sandy"
     ],
     "description": "#1 best extension based on MultiAPI",
-    "fileSize": 2664600,
+    "fileSize": 2664494,
     "language": "en",
     "tvTypes": [
       "AsianDrama",
@@ -599,7 +599,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Streamplay.png",
     "apiVersion": 1,
-    "fileHash": "sha256-838aeb798edf6e137adbf104b13c35773915d86539338271b7f001dcaabb54ab"
+    "fileHash": "sha256-17b7ece6deabf975d7e6c3845f21cbcedfa0fd2d5b555b6202c6b37f40497745"
   },
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/SuperStream.cs3",
