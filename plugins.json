@@ -216,14 +216,14 @@
       "Sandy"
     ],
     "description": "Live sports and TV channels from JioTV+, Jio Hotstar, Sony LIV and FanCode",
-    "fileSize": 62503,
+    "fileSize": 62298,
     "language": "hi",
     "tvTypes": [
       "Live"
     ],
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSvjVrQOYj-sTUXwbXmmIso7vR3mqtH_sxhXF69vtY5FXAK4M4iCaeLoatA&s=10",
     "apiVersion": 1,
-    "fileHash": "sha256-cd8e2b04415c4771c769af3a20b1ec888cbaa71daf71528d4225d56a17079ef2"
+    "fileHash": "sha256-20e6ea18bedc909c4b10f18990c6f50d82e5164deda57396b54fd72ab32676c9"
   },
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/hdhub4u.cs3",
@@ -328,14 +328,14 @@
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/JustPlay.cs3",
     "status": 1,
-    "version": 72,
+    "version": 77,
     "name": "JustPlay",
     "internalName": "JustPlay",
     "authors": [
       "Sandy"
     ],
     "description": "Movies, series and live sports from multiple sources all in one collection of best sources with stream and download support ",
-    "fileSize": 754777,
+    "fileSize": 794556,
     "language": "en",
     "tvTypes": [
       "Movie",
@@ -343,7 +343,7 @@
     ],
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSknDTJSN2AhrHzfxF75gr9-qG4x-JzwHRnvPDjZP2aa-93KRaXPF1_ZQdm&s=10",
     "apiVersion": 1,
-    "fileHash": "sha256-13e2940a35940e6d506cbc24f2f7dbad3d46366202f8c8054f2e8f401f87f22e"
+    "fileHash": "sha256-812a394d9a0027fcdfd1e13b0b72ba00b39b3d263000592c3fb39dd618adb322"
   },
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/kmmovies.cs3",
@@ -698,7 +698,7 @@
       "Sandy"
     ],
     "description": "Movies and series from Vegamovies and Rogmovies in one place",
-    "fileSize": 92605,
+    "fileSize": 92451,
     "language": "en",
     "tvTypes": [
       "Movie",
@@ -706,7 +706,7 @@
     ],
     "iconUrl": "https://play-lh.googleusercontent.com/rU_X9wYHWc1V4OeSodaIhDRJF3cf7VNtc9zRcpP9Y2vHgAOttPcDqnbChe_Nx7M7KDt1oJ4hva6WXGjnPurQcuc",
     "apiVersion": 1,
-    "fileHash": "sha256-610b2830922833372dc1170bd41d74a0223a9272d80c776805331e757ee25f9d"
+    "fileHash": "sha256-d70f280c1a667423e86da5d81be55d8d5715b6a100eac98abc609611ce7c364a"
   },
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/WatchDrama.cs3",
