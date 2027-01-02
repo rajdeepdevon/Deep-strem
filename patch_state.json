@@ -242,13 +242,13 @@
       "version": 4
     },
     "streamhubone": {
-      "etag": "W/\"257a49372c6c1b0b0f0323dea7c78c9523f8b826a6d643749cdd711da9fa17fb\"",
-      "patched_sha256": "397bb861ff0fdd837aed688e00941fef97adf3a931489cec801719737b30f2ce",
+      "etag": "W/\"80eb746cd78832665c083d21f5907975e0f2c8d85699d94a496f03600fb3dab7\"",
+      "patched_sha256": "a81379c7cb93ba0082d7f75a271b8d5228eb8274d0781e1bcfabf079053fe681",
       "patcher_rev": 5,
       "rules_rev": 4,
-      "upstream_sha256": "87e9e4ef6fa699cd911cf7ef422348862e63951db04a5d57b2dba902978bb5c4",
-      "upstream_size": 1841437,
-      "version": 109
+      "upstream_sha256": "70594261ccfd0496140c13478790c5b74e65feb5aa397877c9deb8f34f5a3c90",
+      "upstream_size": 2128052,
+      "version": 110
     },
     "streamplay": {
       "etag": "W/\"33382b9ae7a44809212eeefd9facac24eb81c2695319cbe14fe46fd9c71bb89d\"",

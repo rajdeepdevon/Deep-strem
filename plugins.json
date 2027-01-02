@@ -557,14 +557,14 @@
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/streamhubone.cs3",
     "status": 1,
-    "version": 109,
+    "version": 110,
     "name": "StreamHubOne",
     "internalName": "StreamHubOne",
     "authors": [
       "Sandy"
     ],
     "description": "StreamHub -  Multilingual provider Non-Stop Solution For Streaming Movies/Tv series & Anime ",
-    "fileSize": 1800095,
+    "fileSize": 2079839,
     "language": "hi",
     "tvTypes": [
       "Movie",
@@ -575,7 +575,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/images%20(1).jpeg",
     "apiVersion": 1,
-    "fileHash": "sha256-397bb861ff0fdd837aed688e00941fef97adf3a931489cec801719737b30f2ce"
+    "fileHash": "sha256-a81379c7cb93ba0082d7f75a271b8d5228eb8274d0781e1bcfabf079053fe681"
   },
   {
     "url": "https://raw.githubusercontent.com/rajdeepdevon/Deep-strem/builds/StreamPlay.cs3",
